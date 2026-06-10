@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Library — Librarian Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f1117;
+    --surface: #1a1d27;
+    --surface2: #22263a;
+    --border: #2e3347;
+    --accent: #4f8ef7;
+    --accent2: #f7c04f;
+    --danger: #f75f5f;
+    --success: #4fcc8e;
+    --warning: #f7944f;
+    --text: #e8eaf6;
+    --muted: #6b7280;
+    --font-head: 'DM Serif Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    min-height: 100vh;
+    display: flex;
+  }
+
+  /* SIDEBAR */
+  .sidebar {
+    width: 240px;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    padding: 24px 0;
+    position: fixed;
+    height: 100vh;
+    z-index: 100;
+  }
+
+  .sidebar-logo {
+    padding: 0 24px 32px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .sidebar-logo h1 {
+    font-family: var(--font-head);
+    font-size: 22px;
+    color: var(--accent);
+    line-height: 1.2;
+  }
+
+  .sidebar-logo p {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 4px;
+    letter-spacing: 0.5px;
+  }
+
+  .nav-section {
+    padding: 20px 12px 8px;
+  }
+
+  .nav-label {
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 0 12px;
+    margin-bottom: 8px;
+  }
+
+  .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    color: var(--muted);
+    transition: all 0.2s;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: left;
+  }
+
+  .nav-item:hover { background: var(--surface2); color: var(--text); }
+  .nav-item.active { background: rgba(79,142,247,0.15); color: var(--accent); }
+
+  .nav-item .icon { font-size: 18px; width: 24px; text-align: center; }
+
+  .badge {
+    margin-left: auto;
+    background: var(--danger);
+    color: white;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-weight: 600;
+  }
+
+  /* MAIN */
+  .main {
+    margin-left: 240px;
+    flex: 1;
+    padding: 32px;
+    min-height: 100vh;
+  }
+
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* HEADER */
+  .page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+  }
+
+  .page-title {
+    font-family: var(--font-head);
+    font-size: 32px;
+    color: var(--text);
+  }
+
+  .page-subtitle {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  .refresh-btn {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 13px;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .refresh-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* STAT CARDS */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s;
+  }
+
+  .stat-card:hover { transform: translateY(-2px); }
+
+  .stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+  }
+
+  .stat-card.blue::before { background: var(--accent); }
+  .stat-card.yellow::before { background: var(--accent2); }
+  .stat-card.green::before { background: var(--success); }
+  .stat-card.red::before { background: var(--danger); }
+  .stat-card.orange::before { background: var(--warning); }
+  .stat-card.purple::before { background: #a78bfa; }
+
+  .stat-icon { font-size: 28px; margin-bottom: 12px; }
+  .stat-value {
+    font-family: var(--font-head);
+    font-size: 36px;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .stat-card.blue .stat-value { color: var(--accent); }
+  .stat-card.yellow .stat-value { color: var(--accent2); }
+  .stat-card.green .stat-value { color: var(--success); }
+  .stat-card.red .stat-value { color: var(--danger); }
+  .stat-card.orange .stat-value { color: var(--warning); }
+  .stat-card.purple .stat-value { color: #a78bfa; }
+
+  .stat-label { font-size: 12px; color: var(--muted); }
+
+  /* TABLE */
+  .table-container {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 24px;
+  }
+
+  .table-header {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .table-title {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .table-count {
+    font-size: 12px;
+    color: var(--muted);
+    background: var(--surface2);
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+
+  th {
+    background: var(--surface2);
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  td {
+    padding: 14px 16px;
+    border-top: 1px solid var(--border);
+    vertical-align: middle;
+  }
+
+  tr:hover td { background: rgba(255,255,255,0.02); }
+
+  /* BADGES */
+  .status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+
+  .status-badge.borrowed { background: rgba(79,142,247,0.15); color: var(--accent); }
+  .status-badge.overdue { background: rgba(247,95,95,0.15); color: var(--danger); }
+  .status-badge.returned { background: rgba(79,204,142,0.15); color: var(--success); }
+  .status-badge.pending { background: rgba(247,148,79,0.15); color: var(--warning); }
+  .status-badge.paid { background: rgba(79,204,142,0.15); color: var(--success); }
+
+  /* BUTTONS */
+  .btn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    border: none;
+    font-family: var(--font-body);
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+
+  .btn-primary { background: var(--accent); color: white; }
+  .btn-primary:hover { opacity: 0.85; }
+  .btn-success { background: var(--success); color: #0f1117; }
+  .btn-success:hover { opacity: 0.85; }
+  .btn-danger { background: var(--danger); color: white; }
+  .btn-danger:hover { opacity: 0.85; }
+  .btn-warning { background: var(--warning); color: #0f1117; }
+  .btn-warning:hover { opacity: 0.85; }
+  .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+  /* SEARCH BAR */
+  .search-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .search-input {
+    flex: 1;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .search-input:focus { border-color: var(--accent); }
+  .search-input::placeholder { color: var(--muted); }
+
+  /* STUDENT CARD */
+  .student-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    display: none;
+  }
+
+  .student-card.visible { display: block; }
+
+  .student-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+
+  .info-item { }
+  .info-label { font-size: 11px; color: var(--muted); margin-bottom: 4px; }
+  .info-value { font-size: 15px; font-weight: 500; }
+
+  .fine-alert {
+    background: rgba(247,95,95,0.1);
+    border: 1px solid rgba(247,95,95,0.3);
+    border-radius: 8px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+
+  .fine-alert-text { color: var(--danger); font-weight: 600; }
+
+  /* QR VERIFY */
+  .verify-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 40px;
+    max-width: 480px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .verify-icon { font-size: 64px; margin-bottom: 20px; }
+  .verify-title { font-family: var(--font-head); font-size: 28px; margin-bottom: 8px; }
+  .verify-subtitle { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+
+  .verify-result {
+    margin-top: 24px;
+    padding: 20px;
+    border-radius: 10px;
+    display: none;
+  }
+
+  .verify-result.success { background: rgba(79,204,142,0.1); border: 1px solid rgba(79,204,142,0.3); }
+  .verify-result.error { background: rgba(247,95,95,0.1); border: 1px solid rgba(247,95,95,0.3); }
+  .verify-result.visible { display: block; }
+
+  .verify-result-icon { font-size: 40px; margin-bottom: 12px; }
+  .verify-result-title { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+  .verify-result-detail { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+  /* LOADING */
+  .loading {
+    text-align: center;
+    padding: 40px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .spinner {
+    display: inline-block;
+    width: 20px; height: 20px;
+    border: 2px solid var(--border);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin-right: 8px;
+    vertical-align: middle;
+  }
+
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* EMPTY STATE */
+  .empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--muted);
+  }
+
+  .empty-state .icon { font-size: 48px; margin-bottom: 12px; }
+  .empty-state p { font-size: 14px; }
+
+  /* FINE AMOUNT */
+  .fine-amount { color: var(--danger); font-weight: 600; }
+  .fine-paid-amount { color: var(--success); font-weight: 600; }
+
+  /* TOAST */
+  .toast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 20px;
+    font-size: 14px;
+    z-index: 9999;
+    transform: translateY(100px);
+    opacity: 0;
+    transition: all 0.3s;
+    max-width: 320px;
+  }
+
+  .toast.show { transform: translateY(0); opacity: 1; }
+  .toast.success { border-color: var(--success); color: var(--success); }
+  .toast.error { border-color: var(--danger); color: var(--danger); }
+
+  /* CONFIRM MODAL */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+  }
+
+  .modal-overlay.show {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .modal {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 32px;
+    max-width: 420px;
+    width: 90%;
+    text-align: center;
+    transform: translateY(20px);
+    transition: transform 0.2s;
+  }
+
+  .modal-overlay.show .modal { transform: translateY(0); }
+
+  .modal-icon { font-size: 48px; margin-bottom: 16px; }
+  .modal-title { font-family: var(--font-head); font-size: 22px; margin-bottom: 8px; }
+  .modal-desc { font-size: 13px; color: var(--muted); line-height: 1.6; margin-bottom: 24px; }
+
+  .modal-info-box {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 24px;
+    text-align: left;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .modal-info-box strong { color: var(--accent); }
+
+  .modal-actions { display: flex; gap: 12px; justify-content: center; }
+
+  .modal-actions .btn {
+    padding: 10px 24px;
+    font-size: 14px;
+    min-width: 120px;
+  }
+
+  .btn-outline {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+  }
+
+  .btn-outline:hover { border-color: var(--text); color: var(--text); }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .sidebar { width: 60px; }
+    .sidebar-logo, .nav-label, .nav-item span { display: none; }
+    .main { margin-left: 60px; padding: 16px; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .student-info-grid { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <h1>📚 SmartLib</h1>
+    <p>LIBRARIAN PORTAL</p>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Main</div>
+    <button class="nav-item active" onclick="showPage('overview')">
+      <span class="icon">🏠</span>
+      <span>Overview</span>
+    </button>
+    <button class="nav-item" onclick="showPage('borrowed')">
+      <span class="icon">📖</span>
+      <span>Borrowed Books</span>
+      <span class="badge" id="borrowed-badge">0</span>
+    </button>
+    <button class="nav-item" onclick="showPage('overdue')">
+      <span class="icon">⚠️</span>
+      <span>Overdue</span>
+      <span class="badge" id="overdue-badge">0</span>
+    </button>
+    <button class="nav-item" onclick="showPage('reservations')">
+      <span class="icon">🔖</span>
+      <span>Reservations</span>
+    </button>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Tools</div>
+    <button class="nav-item" onclick="showPage('student')">
+      <span class="icon">👤</span>
+      <span>Student Lookup</span>
+    </button>
+    <button class="nav-item" onclick="showPage('verify')">
+      <span class="icon">📱</span>
+      <span>Verify QR</span>
+    </button>
+  </div>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main">
+
+  <!-- OVERVIEW PAGE -->
+  <div class="page active" id="page-overview">
+    <div class="page-header">
+      <div>
+        <div class="page-title">Dashboard Overview</div>
+        <div class="page-subtitle" id="last-updated">Loading...</div>
+      </div>
+      <button class="refresh-btn" onclick="loadAll()">🔄 Refresh</button>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card blue">
+        <div class="stat-icon">📚</div>
+        <div class="stat-value" id="stat-books">—</div>
+        <div class="stat-label">Total Books</div>
+      </div>
+      <div class="stat-card green">
+        <div class="stat-icon">👥</div>
+        <div class="stat-value" id="stat-students">—</div>
+        <div class="stat-label">Total Students</div>
+      </div>
+      <div class="stat-card yellow">
+        <div class="stat-icon">📖</div>
+        <div class="stat-value" id="stat-borrowed">—</div>
+        <div class="stat-label">Currently Borrowed</div>
+      </div>
+      <div class="stat-card red">
+        <div class="stat-icon">⚠️</div>
+        <div class="stat-value" id="stat-overdue">—</div>
+        <div class="stat-label">Overdue Books</div>
+      </div>
+      <div class="stat-card orange">
+        <div class="stat-icon">💰</div>
+        <div class="stat-value" id="stat-fines">—</div>
+        <div class="stat-label">Pending Fines (PKR)</div>
+      </div>
+      <div class="stat-card purple">
+        <div class="stat-icon">🔖</div>
+        <div class="stat-value" id="stat-reservations">—</div>
+        <div class="stat-label">Pending Reservations</div>
+      </div>
+    </div>
+
+    <!-- Recent Overdue Preview -->
+    <div class="table-container">
+      <div class="table-header">
+        <div class="table-title">⚠️ Recent Overdue Books</div>
+        <button class="btn btn-primary" onclick="showPage('overdue')">View All</button>
+      </div>
+      <div id="overview-overdue-table">
+        <div class="loading"><span class="spinner"></span>Loading...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BORROWED PAGE -->
+  <div class="page" id="page-borrowed">
+    <div class="page-header">
+      <div>
+        <div class="page-title">Borrowed Books</div>
+        <div class="page-subtitle">All currently borrowed books</div>
+      </div>
+      <button class="refresh-btn" onclick="loadBorrowed()">🔄 Refresh</button>
+    </div>
+    <div class="table-container">
+      <div class="table-header">
+        <div class="table-title">Active Borrowings</div>
+        <span class="table-count" id="borrowed-count">0 records</span>
+      </div>
+      <div id="borrowed-table">
+        <div class="loading"><span class="spinner"></span>Loading...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OVERDUE PAGE -->
+  <div class="page" id="page-overdue">
+    <div class="page-header">
+      <div>
+        <div class="page-title">Overdue Books</div>
+        <div class="page-subtitle">Books past their return date</div>
+      </div>
+      <button class="refresh-btn" onclick="loadOverdue()">🔄 Refresh</button>
+    </div>
+    <div class="table-container">
+      <div class="table-header">
+        <div class="table-title">⚠️ Overdue Records</div>
+        <span class="table-count" id="overdue-count">0 records</span>
+      </div>
+      <div id="overdue-table">
+        <div class="loading"><span class="spinner"></span>Loading...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESERVATIONS PAGE -->
+  <div class="page" id="page-reservations">
+    <div class="page-header">
+      <div>
+        <div class="page-title">Reservations</div>
+        <div class="page-subtitle">Pending book reservation requests</div>
+      </div>
+      <button class="refresh-btn" onclick="loadReservations()">🔄 Refresh</button>
+    </div>
+    <div class="table-container">
+      <div class="table-header">
+        <div class="table-title">🔖 Pending Reservations</div>
+        <span class="table-count" id="reservation-count">0 records</span>
+      </div>
+      <div id="reservations-table">
+        <div class="loading"><span class="spinner"></span>Loading...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDENT LOOKUP PAGE -->
+  <div class="page" id="page-student">
+    <div class="page-header">
+      <div>
+        <div class="page-title">Student Lookup</div>
+        <div class="page-subtitle">Search student by registration number</div>
+      </div>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" class="search-input" id="student-search"
+        placeholder="Enter registration number e.g. FA20-SE-001"
+        onkeypress="if(event.key==='Enter') searchStudent()">
+      <button class="btn btn-primary" onclick="searchStudent()" style="padding:10px 24px;font-size:14px;">
+        🔍 Search
+      </button>
+    </div>
+
+    <div class="student-card" id="student-card">
+      <div class="student-info-grid" id="student-info"></div>
+      <div id="student-fine-alert"></div>
+      <div class="table-container" style="margin:0">
+        <div class="table-header">
+          <div class="table-title">📖 Borrowed Books</div>
+        </div>
+        <div id="student-books-table"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QR VERIFY PAGE -->
+  <div class="page" id="page-verify">
+    <div class="page-header">
+      <div>
+        <div class="page-title">QR Code Verification</div>
+        <div class="page-subtitle">Verify student borrow/return tokens</div>
+      </div>
+    </div>
+
+    <div class="verify-box">
+      <div class="verify-icon">📱</div>
+      <div class="verify-title">Scan QR Token</div>
+      <div class="verify-subtitle">Enter the QR token shown by the student to process their borrow or return request</div>
+
+      <div class="search-bar" style="margin-bottom:0">
+        <input type="text" class="search-input" id="qr-input"
+          placeholder="Enter token e.g. LIB-X7K2M9"
+          onkeypress="if(event.key==='Enter') verifyQR()"
+          style="text-transform:uppercase;letter-spacing:2px;font-size:16px;text-align:center">
+      </div>
+      <button class="btn btn-primary" onclick="verifyQR()"
+        style="width:100%;margin-top:12px;padding:12px;font-size:15px;">
+        ✅ Verify Token
+      </button>
+
+      <div class="verify-result" id="verify-result">
+        <div class="verify-result-icon" id="verify-icon"></div>
+        <div class="verify-result-title" id="verify-title"></div>
+        <div class="verify-result-detail" id="verify-detail"></div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- ============================================================
+     FINE PAID CONFIRMATION MODAL
+     (Option A: paying fine also marks book as returned)
+     ============================================================ -->
+<div class="modal-overlay" id="fine-modal">
+  <div class="modal">
+    <div class="modal-icon">💰</div>
+    <div class="modal-title">Confirm Fine Payment</div>
+    <div class="modal-desc">
+      Marking the fine as paid will also <strong style="color:var(--warning)">mark this book as returned</strong>.
+      Please confirm the student has paid at the accounts office and returned the book.
+    </div>
+    <div class="modal-info-box" id="fine-modal-info">
+      <!-- Populated dynamically -->
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-outline" onclick="closeModal()">Cancel</button>
+      <button class="btn btn-warning" id="fine-modal-confirm-btn" onclick="confirmFinePaid()">
+        ✅ Confirm & Close Record
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  const API = 'http://localhost:5000';
+
+  // Pending fine payment state
+  let pendingFineTxId = null;
+  let pendingFineAmount = 0;
+  let pendingFineStudent = '';
+  let pendingFineBook = '';
+
+  // ============================================================
+  // NAVIGATION
+  // ============================================================
+  function showPage(page) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+    document.getElementById('page-' + page).classList.add('active');
+    event.currentTarget.classList.add('active');
+
+    if (page === 'overview') loadAll();
+    else if (page === 'borrowed') loadBorrowed();
+    else if (page === 'overdue') loadOverdue();
+    else if (page === 'reservations') loadReservations();
+  }
+
+  // ============================================================
+  // TOAST
+  // ============================================================
+  function showToast(msg, type = 'success') {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.className = 'toast ' + type + ' show';
+    setTimeout(() => t.classList.remove('show'), 3500);
+  }
+
+  // ============================================================
+  // MODAL
+  // ============================================================
+  function openFinePaidModal(txId, fineAmount, studentName, bookId) {
+    pendingFineTxId   = txId;
+    pendingFineAmount = fineAmount;
+    pendingFineStudent = studentName;
+    pendingFineBook    = bookId;
+
+    document.getElementById('fine-modal-info').innerHTML = `
+      <strong>Student:</strong> ${studentName}<br>
+      <strong>Book ID:</strong> ${bookId}<br>
+      <strong>Fine Amount:</strong> <span style="color:var(--danger);font-weight:700">PKR ${fineAmount}</span><br>
+      <strong>Action:</strong> <span style="color:var(--warning)">Fine paid + Book returned</span>
+    `;
+    document.getElementById('fine-modal').classList.add('show');
+  }
+
+  function closeModal() {
+    document.getElementById('fine-modal').classList.remove('show');
+    pendingFineTxId   = null;
+    pendingFineAmount = 0;
+    pendingFineStudent = '';
+    pendingFineBook    = '';
+  }
+
+  // Close modal when clicking overlay background
+  document.getElementById('fine-modal').addEventListener('click', function(e) {
+    if (e.target === this) closeModal();
+  });
+
+  // ============================================================
+  // LOAD ALL (OVERVIEW)
+  // ============================================================
+  async function loadAll() {
+    try {
+      const res = await fetch(API + '/dashboard/stats');
+      const data = await res.json();
+
+      document.getElementById('stat-books').textContent        = data.total_books?.toLocaleString()        || '—';
+      document.getElementById('stat-students').textContent     = data.total_students?.toLocaleString()     || '—';
+      document.getElementById('stat-borrowed').textContent     = data.total_borrowed?.toLocaleString()     || '—';
+      document.getElementById('stat-overdue').textContent      = data.overdue_books?.toLocaleString()      || '—';
+      document.getElementById('stat-fines').textContent        = data.total_fines_pkr?.toLocaleString()    || '—';
+      document.getElementById('stat-reservations').textContent = data.total_reservations?.toLocaleString() || '—';
+
+      document.getElementById('borrowed-badge').textContent = data.total_borrowed || 0;
+      document.getElementById('overdue-badge').textContent  = data.overdue_books  || 0;
+
+      const now = new Date().toLocaleString('en-PK', { timeZone: 'Asia/Karachi' });
+      document.getElementById('last-updated').textContent = 'Last updated: ' + now;
+
+      loadOverduePreview();
+    } catch (e) {
+      document.getElementById('last-updated').textContent = '⚠️ Could not connect to backend';
+    }
+  }
+
+  async function loadOverduePreview() {
+    try {
+      const res  = await fetch(API + '/dashboard/overdue');
+      const data = await res.json();
+      const preview = data.slice(0, 5);
+      const el = document.getElementById('overview-overdue-table');
+      if (!preview.length) {
+        el.innerHTML = '<div class="empty-state"><div class="icon">✅</div><p>No overdue books!</p></div>';
+        return;
+      }
+      el.innerHTML = buildOverdueTable(preview);
+    } catch (e) {
+      document.getElementById('overview-overdue-table').innerHTML =
+        '<div class="loading">⚠️ Could not load data</div>';
+    }
+  }
+
+  // ============================================================
+  // BORROWED BOOKS
+  // ============================================================
+  async function loadBorrowed() {
+    try {
+      const res  = await fetch(API + '/dashboard/borrowed');
+      const raw  = await res.json();
+
+      // ── FIX: exclude records that are fully resolved (fine paid = returned) ──
+      const data = raw.filter(b => !b.fine_paid || b.fine_due > 0);
+
+      document.getElementById('borrowed-count').textContent = data.length + ' records';
+      const el = document.getElementById('borrowed-table');
+
+      if (!data.length) {
+        el.innerHTML = '<div class="empty-state"><div class="icon">📭</div><p>No borrowed books</p></div>';
+        return;
+      }
+
+      el.innerHTML = `
+        <table>
+          <thead>
+            <tr>
+              <th>Student</th>
+              <th>Reg No</th>
+              <th>Book ID</th>
+              <th>Issue Date</th>
+              <th>Due Date</th>
+              <th>Status</th>
+              <th>Fine</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${data.map(b => `
+              <tr>
+                <td>
+                  <strong>${b.student_name}</strong><br>
+                  <small style="color:var(--muted)">${b.department}</small>
+                </td>
+                <td>${b.reg_no}</td>
+                <td><code style="background:var(--surface2);padding:2px 6px;border-radius:4px">${b.book_id}</code></td>
+                <td>${b.issue_date || '—'}</td>
+                <td>${b.return_date || '—'}</td>
+                <td>
+                  ${b.overdue
+                    ? '<span class="status-badge overdue">⚠️ Overdue</span>'
+                    : '<span class="status-badge borrowed">📖 Borrowed</span>'}
+                </td>
+                <td>
+                  ${b.fine_paid
+                    ? '<span class="fine-paid-amount">✅ Paid</span>'
+                    : b.fine_due > 0
+                      ? `<span class="fine-amount">PKR ${b.fine_due}</span>`
+                      : '<span style="color:var(--muted)">None</span>'}
+                </td>
+                <td>
+                  <div style="display:flex;gap:6px;flex-wrap:wrap">
+                    <button class="btn btn-success" onclick="markReturned(${b.transaction_id})">
+                      ✅ Returned
+                    </button>
+                    ${b.fine_due > 0 && !b.fine_paid
+                      ? `<button class="btn btn-warning"
+                           onclick="openFinePaidModal(${b.transaction_id}, ${b.fine_due},
+                             '${(b.student_name || '').replace(/'/g,"\\'")}', '${b.book_id}')">
+                           💰 Fine Paid
+                         </button>`
+                      : ''}
+                  </div>
+                </td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>`;
+    } catch (e) {
+      document.getElementById('borrowed-table').innerHTML =
+        '<div class="loading">⚠️ Could not connect to backend at localhost:5000</div>';
+    }
+  }
+
+  // ============================================================
+  // OVERDUE BOOKS
+  // ============================================================
+  function buildOverdueTable(data) {
+    return `
+      <table>
+        <thead>
+          <tr>
+            <th>Student</th>
+            <th>Reg No</th>
+            <th>Book ID</th>
+            <th>Due Date</th>
+            <th>Days Overdue</th>
+            <th>Fine Due</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${data.map(b => `
+            <tr>
+              <td>
+                <strong>${b.student_name}</strong><br>
+                <small style="color:var(--muted)">${b.department}</small>
+              </td>
+              <td>${b.reg_no}</td>
+              <td><code style="background:var(--surface2);padding:2px 6px;border-radius:4px">${b.book_id}</code></td>
+              <td style="color:var(--danger)">${b.due_date || '—'}</td>
+              <td><span class="status-badge overdue">${b.days_overdue} days</span></td>
+              <td><span class="fine-amount">PKR ${b.fine_due}</span></td>
+              <td>
+                <div style="display:flex;gap:6px">
+                  <button class="btn btn-success" onclick="markReturned(${b.transaction_id})">
+                    ✅ Return
+                  </button>
+                  ${!b.fine_paid
+                    ? `<button class="btn btn-warning"
+                         onclick="openFinePaidModal(${b.transaction_id}, ${b.fine_due},
+                           '${(b.student_name || '').replace(/'/g,"\\'")}', '${b.book_id}')">
+                         💰 Paid
+                       </button>`
+                    : '<span class="status-badge paid">✅ Paid</span>'}
+                </div>
+              </td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>`;
+  }
+
+  async function loadOverdue() {
+    try {
+      const res  = await fetch(API + '/dashboard/overdue');
+      const data = await res.json();
+      document.getElementById('overdue-count').textContent = data.length + ' records';
+      const el = document.getElementById('overdue-table');
+      if (!data.length) {
+        el.innerHTML = '<div class="empty-state"><div class="icon">✅</div><p>No overdue books! Great job.</p></div>';
+        return;
+      }
+      el.innerHTML = buildOverdueTable(data);
+    } catch (e) {
+      document.getElementById('overdue-table').innerHTML =
+        '<div class="loading">⚠️ Could not connect to backend</div>';
+    }
+  }
+
+  // ============================================================
+  // RESERVATIONS
+  // ============================================================
+  async function loadReservations() {
+    try {
+      const res  = await fetch(API + '/dashboard/reservations');
+      const data = await res.json();
+      document.getElementById('reservation-count').textContent = data.length + ' records';
+      const el = document.getElementById('reservations-table');
+
+      if (!data.length) {
+        el.innerHTML = '<div class="empty-state"><div class="icon">🔖</div><p>No pending reservations</p></div>';
+        return;
+      }
+
+      // Group by book_id and calculate queue positions
+      const bookQueues = {};
+      data.forEach(r => {
+        if (!bookQueues[r.book_id]) bookQueues[r.book_id] = [];
+        bookQueues[r.book_id].push(r);
+      });
+
+      Object.keys(bookQueues).forEach(bookId => {
+        bookQueues[bookId].sort((a, b) =>
+          new Date(a.reservation_date) - new Date(b.reservation_date)
+        );
+      });
+
+      const dataWithQueue = data.map(r => {
+        const queue    = bookQueues[r.book_id];
+        const position = queue.findIndex(q => q.reservation_id === r.reservation_id) + 1;
+        return { ...r, queue_position: position, total_in_queue: queue.length };
+      });
+
+      dataWithQueue.sort((a, b) =>
+        a.book_id - b.book_id || a.queue_position - b.queue_position
+      );
+
+      function getQueueStyle(pos) {
+        if (pos === 1) return { bg: 'rgba(79,204,142,0.2)',  color: 'var(--success)', border: 'var(--success)', label: '🥇' };
+        if (pos === 2) return { bg: 'rgba(247,196,79,0.2)',  color: 'var(--accent2)', border: 'var(--accent2)', label: '🥈' };
+        if (pos === 3) return { bg: 'rgba(247,148,79,0.2)',  color: 'var(--warning)', border: 'var(--warning)', label: '🥉' };
+        return          { bg: 'rgba(79,142,247,0.15)', color: 'var(--accent)',  border: 'var(--border)',  label: '' };
+      }
+
+      el.innerHTML = `
+        <table>
+          <thead>
+            <tr>
+              <th>Queue #</th>
+              <th>Student</th>
+              <th>Reg No</th>
+              <th>Book ID</th>
+              <th>Book Title</th>
+              <th>Reserved On</th>
+              <th>Waiting</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${dataWithQueue.map(r => {
+              const style = getQueueStyle(r.queue_position);
+              return `
+                <tr>
+                  <td>
+                    <div style="display:flex;align-items:center;gap:6px">
+                      <span style="
+                        display:inline-flex;align-items:center;justify-content:center;
+                        width:34px;height:34px;border-radius:50%;font-weight:700;font-size:13px;
+                        background:${style.bg};color:${style.color};border:1px solid ${style.border};flex-shrink:0;
+                      ">#${r.queue_position}</span>
+                      <span style="font-size:16px">${style.label}</span>
+                    </div>
+                  </td>
+                  <td><strong>${r.student_name || '—'}</strong></td>
+                  <td>
+                    <span style="background:var(--surface2);padding:3px 8px;border-radius:6px;
+                      font-size:12px;font-family:monospace;color:var(--accent)">
+                      ${r.reg_no}
+                    </span>
+                  </td>
+                  <td>
+                    <code style="background:var(--surface2);padding:2px 6px;border-radius:4px;font-size:12px">
+                      ${r.book_id}
+                    </code>
+                  </td>
+                  <td><span style="font-weight:500;color:var(--text)">${r.book_title || '—'}</span></td>
+                  <td style="color:var(--muted);font-size:13px">
+                    ${r.reservation_date
+                      ? new Date(r.reservation_date).toLocaleDateString('en-PK', {
+                          day: '2-digit', month: 'short', year: 'numeric'
+                        })
+                      : '—'}
+                  </td>
+                  <td>
+                    <span style="font-size:12px;color:var(--muted);background:var(--surface2);
+                      padding:3px 8px;border-radius:12px">
+                      ${r.queue_position} of ${r.total_in_queue} waiting
+                    </span>
+                  </td>
+                  <td><span class="status-badge pending">⏳ ${r.status}</span></td>
+                </tr>`;
+            }).join('')}
+          </tbody>
+        </table>
+        <div style="padding:14px 20px;border-top:1px solid var(--border);display:flex;
+          align-items:center;gap:20px;font-size:12px;color:var(--muted)">
+          <span>🥇 Position 1 — Next to receive book</span>
+          <span>🥈 Position 2</span>
+          <span>🥉 Position 3</span>
+          <span style="margin-left:auto">Sorted by reservation time — earliest request gets highest priority</span>
+        </div>`;
+
+    } catch (e) {
+      document.getElementById('reservations-table').innerHTML =
+        '<div class="loading">⚠️ Could not connect to backend</div>';
+    }
+  }
+
+  // ============================================================
+  // STUDENT LOOKUP
+  // ============================================================
+  async function searchStudent() {
+    const regNo = document.getElementById('student-search').value.trim();
+    if (!regNo) { showToast('Please enter a registration number', 'error'); return; }
+
+    try {
+      const res = await fetch(API + '/dashboard/student/' + encodeURIComponent(regNo));
+      if (!res.ok) { showToast('Student not found', 'error'); return; }
+      const data = await res.json();
+
+      document.getElementById('student-card').classList.add('visible');
+      document.getElementById('student-info').innerHTML = `
+        <div class="info-item">
+          <div class="info-label">Full Name</div>
+          <div class="info-value">${data.student_name}</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">Reg No</div>
+          <div class="info-value">${data.reg_no}</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">Department</div>
+          <div class="info-value">${data.department || '—'}</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">Semester</div>
+          <div class="info-value">${data.semester || '—'}</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">Phone</div>
+          <div class="info-value">${data.phone || '—'}</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">Email</div>
+          <div class="info-value">${data.email || '—'}</div>
+        </div>`;
+
+      const fineEl = document.getElementById('student-fine-alert');
+      if (data.total_fine > 0) {
+        fineEl.innerHTML = `
+          <div class="fine-alert">
+            <div class="fine-alert-text">⚠️ Outstanding Fine: PKR ${data.total_fine}</div>
+            <span style="color:var(--muted);font-size:12px">Fine accruing at 10 PKR/day</span>
+          </div>`;
+      } else {
+        fineEl.innerHTML = '';
+      }
+
+      const booksEl = document.getElementById('student-books-table');
+      if (!data.borrowed_books || !data.borrowed_books.length) {
+        booksEl.innerHTML = '<div class="empty-state"><div class="icon">📭</div><p>No books currently borrowed</p></div>';
+      } else {
+        booksEl.innerHTML = `
+          <table>
+            <thead>
+              <tr>
+                <th>Book ID</th>
+                <th>Issue Date</th>
+                <th>Due Date</th>
+                <th>Status</th>
+                <th>Fine</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${data.borrowed_books.map(b => `
+                <tr>
+                  <td><code style="background:var(--surface2);padding:2px 6px;border-radius:4px">${b.book_id}</code></td>
+                  <td>${b.issue_date || '—'}</td>
+                  <td style="color:${b.overdue ? 'var(--danger)' : 'inherit'}">${b.due_date || '—'}</td>
+                  <td>
+                    ${b.overdue
+                      ? '<span class="status-badge overdue">⚠️ Overdue</span>'
+                      : '<span class="status-badge borrowed">📖 Active</span>'}
+                  </td>
+                  <td>
+                    ${b.fine_paid
+                      ? '<span class="fine-paid-amount">✅ Paid</span>'
+                      : b.fine_due > 0
+                        ? `<span class="fine-amount">PKR ${b.fine_due}</span>`
+                        : '<span style="color:var(--muted)">None</span>'}
+                  </td>
+                  <td>
+                    <div style="display:flex;gap:6px">
+                      <button class="btn btn-success" onclick="markReturned(${b.transaction_id})">
+                        ✅ Return
+                      </button>
+                      ${b.fine_due > 0 && !b.fine_paid
+                        ? `<button class="btn btn-warning"
+                             onclick="openFinePaidModal(${b.transaction_id}, ${b.fine_due},
+                               '${(data.student_name || '').replace(/'/g,"\\'")}', '${b.book_id}')">
+                             💰 Fine Paid
+                           </button>`
+                        : ''}
+                    </div>
+                  </td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>`;
+      }
+    } catch (e) {
+      showToast('Could not connect to backend', 'error');
+    }
+  }
+
+  // ============================================================
+  // ACTIONS
+  // ============================================================
+  async function markReturned(txId) {
+    if (!confirm('Mark this book as returned?')) return;
+    try {
+      const res  = await fetch(API + '/dashboard/return/' + txId, { method: 'POST' });
+      const data = await res.json();
+      showToast('✅ Book marked as returned' + (data.fine_due > 0 ? ` — Fine: PKR ${data.fine_due}` : ''));
+      refreshAllLists();
+    } catch (e) {
+      showToast('Error marking return', 'error');
+    }
+  }
+
+  // ── OPTION A: Fine Paid = also marks book as returned ──────────────────────
+  // Step 1: called by "💰 Fine Paid" button — opens confirmation modal
+  function markFinePaid(txId, fineAmount, studentName, bookId) {
+    openFinePaidModal(txId, fineAmount, studentName, bookId);
+  }
+
+  // Step 2: called when librarian clicks "Confirm & Close Record" in modal
+  async function confirmFinePaid() {
+    if (!pendingFineTxId) return;
+
+    const txId  = pendingFineTxId;
+    const amount = pendingFineAmount;
+    closeModal();
+
+    try {
+      // 1. Mark fine as paid
+      const fineRes  = await fetch(API + '/dashboard/pay-fine/' + txId, { method: 'POST' });
+      const fineData = await fineRes.json();
+
+      // 2. Also mark book as returned (Option A behaviour)
+      await fetch(API + '/dashboard/return/' + txId, { method: 'POST' });
+
+      showToast(`✅ Fine of PKR ${fineData.amount_paid ?? amount} paid & book marked as returned`);
+      refreshAllLists();
+    } catch (e) {
+      showToast('Error processing fine payment', 'error');
+    }
+  }
+
+  // Refresh overview + both tables so all counts update immediately
+  function refreshAllLists() {
+    loadAll();      // stats + overdue preview
+    loadBorrowed(); // borrowed page
+    loadOverdue();  // overdue page
+  }
+
+  // ============================================================
+  // QR VERIFY
+  // ============================================================
+  async function verifyQR() {
+    const token = document.getElementById('qr-input').value.trim().toUpperCase();
+    if (!token) { showToast('Please enter a token', 'error'); return; }
+
+    const resultEl = document.getElementById('verify-result');
+    resultEl.className = 'verify-result';
+    resultEl.classList.add('visible');
+
+    try {
+      const res  = await fetch(API + '/verify', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token })
+      });
+      const data = await res.json();
+
+      if (data.valid) {
+        resultEl.classList.add('success');
+        document.getElementById('verify-icon').textContent  = '✅';
+        document.getElementById('verify-title').textContent = data.action + ' Successful!';
+        document.getElementById('verify-detail').innerHTML  = `
+          <strong>Student:</strong> ${data.student}<br>
+          <strong>Book:</strong> ${data.book}<br>
+          <strong>Action:</strong> ${data.action}<br>
+          <strong>Time:</strong> ${new Date().toLocaleString()}`;
+        showToast('✅ QR Token verified successfully!');
+        document.getElementById('qr-input').value = '';
+      } else {
+        resultEl.classList.add('error');
+        document.getElementById('verify-icon').textContent  = '❌';
+        document.getElementById('verify-title').textContent = 'Verification Failed';
+        document.getElementById('verify-detail').textContent = data.error || 'Invalid token';
+      }
+    } catch (e) {
+      resultEl.classList.add('error');
+      document.getElementById('verify-icon').textContent  = '⚠️';
+      document.getElementById('verify-title').textContent = 'Connection Error';
+      document.getElementById('verify-detail').textContent = 'Could not connect to backend at localhost:5000';
+    }
+  }
+
+  // ============================================================
+  // AUTO REFRESH every 60 seconds
+  // ============================================================
+  setInterval(loadAll, 60000);
+
+  // Load on start
+  loadAll();
+</script>
+</body>
+</html>

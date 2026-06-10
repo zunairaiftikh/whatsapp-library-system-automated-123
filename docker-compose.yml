@@ -1,0 +1,72 @@
+version: "3.9"
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: smartlib-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: smartlibrary
+      MYSQL_USER: smartuser
+      MYSQL_PASSWORD: smartpass
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    # ✅ FIX 1: Add healthcheck so other services wait for MySQL to be TRULY ready
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-prootpass"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  adminer:
+    image: adminer
+    container_name: smartlib-adminer
+    restart: always
+    ports:
+      - "8080:8080"
+    depends_on:
+      mysql:
+        condition: service_healthy  # ✅ FIX 2: Wait for MySQL healthcheck to pass
+
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: smartlib-n8n
+    restart: always
+    ports:
+      - "5678:5678"
+    volumes:
+      - n8n_data:/home/node/.n8n
+    environment:
+      GENERIC_TIMEZONE: Asia/Karachi
+      DB_TYPE: sqlite
+      N8N_HOST: skiagraphical-jaunita-lymphocytic.ngrok-free.dev
+      N8N_PORT: 5678
+      N8N_PROTOCOL: https
+      WEBHOOK_URL: https://skiagraphical-jaunita-lymphocytic.ngrok-free.dev
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  backend:
+    build: ./backend
+    container_name: smartlib-backend
+    restart: always
+    ports:
+      - "5000:5000"
+    environment:
+      DB_HOST: mysql          # ✅ FIX 4: Use service name "mysql" not "localhost"
+      DB_USER: smartuser
+      DB_PASS: smartpass
+      DB_NAME: smartlibrary
+      DB_PORT: 3306
+    depends_on:
+      mysql:
+        condition: service_healthy  # ✅ Wait for MySQL to be ready before backend starts
+
+volumes:
+  mysql_data:
+  n8n_data:

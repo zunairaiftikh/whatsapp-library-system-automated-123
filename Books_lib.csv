@@ -1,0 +1,1001 @@
+id,title,author,publisher,year,category,rack_no,shelf_no,quantity
+1,Introduction to Algorithms,John Smith,Springer,2003,Design & Analysis of Algorithms,8,9,4
+2,Computer Networking: A Top-Down Approach,John Smith,MIT Press,2004,Networking,8,6,4
+3,Operating System Concepts,James Kurose,Springer,2014,Operating Systems,17,1,5
+4,Computer Organization and Design,Allen Downey,MIT Press,2002,Computer Organization,18,7,1
+5,Structure and Interpretation of Computer Programs,Andrew Ng,Pearson,2009,Programming,19,6,5
+6,Clean Code,Robert Martin,MIT Press,2014,Software Engineering,20,2,5
+7,The Pragmatic Programme,Andrew Ng,Oxford,2014,Software Engineering,19,6,3
+8,Artificial Intelligence: A Modern Approach,John Smith,Cambridge University Press,2007,AI,15,2,1
+9,Design Patterns: Elements of Reusable Object-Oriented Software,Mark Lutz,OUP Pakistan,2001,Software Engineering,3,6,1
+10,Database System Concepts,Allen Downey,Cambridge University Press,2023,Databases,7,7,4
+11,Modern Operating Systems,James Kurose,Springer,2023,Operating Systems,10,5,3
+12,Algorithms Unlocked,Robert Martin,Oxford,2011,Design & Analysis of Algorithms,15,5,4
+13,Code Complete,Andrew Ng,Oxford,2012,Software Engineering,4,5,3
+14,Software Engineering: A Practitioner’s Approach,James Kurose,Pearson,2002,Software Engineering,7,7,2
+15,"Compilers: Principles, Techniques, and Tools",John Smith,Pearson,2001,Compiler Construction,5,9,3
+16,Discrete Mathematics and Its Applications,Robert Martin,Pearson,2015,Mathematics,4,10,3
+17,Computer Graphics with OpenGL,Robert Martin,McGraw Hill,2018,Computer Graphics,11,6,3
+18, Machine Learning and More,Robert Martin,McGraw Hill,2005,Machine Learning,20,3,2
+19,Deep Learning,Mark Lutz,McGraw Hill,2023,Machine Learning,10,1,1
+20,Programming Pearls,Allen Downey,OUP Pakistan,2007,Programming,1,5,5
+21,Pattern Recognition and Machine Learning,Robert Martin,OUP Pakistan,2021,Machine Learning,13,9,2
+22,Introduction to the Theory of Computation,Mark Lutz,OUP Pakistan,2020,Theory of Computation,6,9,2
+23,Data Structures and Algorithms in Java,Allen Downey,Oxford,2006,Data Structures,16,10,5
+24,Data Structures Using C,Andrew Ng,Oxford,2009,Data Structures,10,10,3
+25,Python Crash Course,Thomas Anderson,McGraw Hill,2008,Programming,8,9,5
+26,Learning Python,Robert Martin,OUP Pakistan,2006,Programming,18,7,5
+27,Effective Java,James Kurose,Oxford,2020,Programming,1,8,1
+28,Head First Design Patterns,Robert Martin,MIT Press,2018,Software Engineering,7,10,1
+29,C Programming Language,Thomas Anderson,McGraw Hill,2013,Programming,12,3,2
+30,The Mythical Man-Month,Robert Martin,Cambridge University Press,2002,Software Engineering,15,1,1
+31,Code: The Hidden Language of Computer Hardware and Software,Allen Downey,Pearson,2024,Computer Organization,17,6,4
+32,Digital Design and Computer Architecture,Allen Downey,Cambridge University Press,2009,Computer Architecture,2,8,5
+33,Computer Architecture: A Quantitative Approach,John Smith,Cambridge University Press,2007,Computer Architecture,3,9,5
+34,Theory of Computation,James Kurose,McGraw Hill,2016,Theory of Computation,10,2,4
+35,Cryptography and Network Security,Mark Lutz,OUP Pakistan,2015,Cryptography,4,4,5
+36,Network Security Essentials,Allen Downey,Cambridge University Press,2016,Networks,6,10,1
+37,Web Development with Node and Express,Allen Downey,Cambridge University Press,2014,Web Development,15,3,1
+38,You Don’t Know JS,Thomas Anderson,Cambridge University Press,2020,JS,16,1,4
+39,JavaScript: The Good Parts,Mark Lutz,McGraw Hill,2001,JS,7,7,3
+40,Learning Web Design,Andrew Ng,OUP Pakistan,2003,Web Development,12,5,3
+41,Full Stack Development with React,John Smith,Oxford,2000,Web Development,11,10,5
+42,Introduction to Data Science,Andrew Ng,OUP Pakistan,2024,Data Science,5,6,2
+43,Data Mining: Concepts and Techniques,James Kurose,OUP Pakistan,2019,Data Mining,2,3,5
+44,Big Data Analytics,Allen Downey,Pearson,2016,Data Science,2,3,4
+45,Big Data Analytics,Andrew Ng,Cambridge University Press,2011,Cloud Computing,14,6,5
+46,Distributed Systems,Allen Downey,Springer,2016,Networking/Distributed Systems,20,2,2
+47,Linux System Programming,Robert Martin,McGraw Hill,2013,Operating Systems,4,2,5
+48,Unix and Linux System Administration Handbook,James Kurose,Pearson,2021,Operating Systems,5,6,4
+49,Book on Mathematics #49,Mark Lutz,Pearson,2005,Machine Learning,16,3,1
+50,Computer Vision: Algorithms and Applications,Robert Martin,Pearson,2006,AI,12,4,5
+51,Natural Language Processing with Python,Andrew Ng,McGraw Hill,2002,AI,1,5,1
+52,Hands-On Machine Learning with Scikit-Learn and TensorFlow,John Smith,McGraw Hill,2011,Machine Learning,19,8,1
+53,Reinforcement Learning: An Introduction,James Kurose,Cambridge University Press,2008,Machine Learning,8,10,1
+54,Software Testing Fundamentals,Allen Downey,McGraw Hill,2014,Software Engineering,5,6,5
+55,Agile Software Development,Robert Martin,Cambridge University Press,2015,Software Engineering,15,1,1
+56,Computer Ethics,Mark Lutz,OUP Pakistan,2021,Programming Fundamentals,9,6,5
+57,DevOps Handbook,Andrew Ng,Pearson,2017,Software Engineering,12,4,4
+58,Continuous Delivery,Allen Downey,McGraw Hill,2017,Software Engineering,18,5,2
+59,Human-Computer Interaction,Andrew Ng,OUP Pakistan,2003,UX Design,8,8,4
+60,User Interface Design and Evaluation,James Kurose,MIT Press,2009,UX Design,4,7,5
+61,Android Programming: The Big Nerd Ranch Guide,John Smith,OUP Pakistan,2006,Mobile Development,11,8,1
+62,iOS Programming Fundamentals,Mark Lutz,Cambridge University Press,2017,Mobile Development,12,4,3
+63,Game Programming Patterns,James Kurose,MIT Press,2017,Mobile Development,12,1,1
+64,Artificial Neural Networks,Robert Martin,Pearson,2005,AI,6,9,1
+65,Introduction to Robotics,James Kurose,Cambridge University Press,2023,AI,10,5,5
+66,Embedded Systems Design,Andrew Ng,Pearson,2011,Embedded Systems,10,2,5
+67,Internet of Things: A Hands-On Approach,Thomas Anderson,Oxford,2005,IoT,12,6,4
+68,Wireless Communications and Networks,John Smith,OUP Pakistan,2023,Networking,14,7,2
+69,Computer Security: Principles and Practice,Andrew Ng,McGraw Hill,2023,Programming Fundamentals,13,7,1
+70,Ethical Hacking and Penetration Testing,Thomas Anderson,Oxford,2018,Cybersecurity,17,3,2
+71,Cybersecurity Essentials,Allen Downey,Springer,2009,Cybersecurity,17,7,5
+72,Programming in C++,Allen Downey,Pearson,2004,Programming,9,2,4
+73,Effective C++,Robert Martin,McGraw Hill,2009,Programming,19,10,3
+74,Programming in Python 3,Mark Lutz,Oxford,2018,Programming,5,4,4
+75,Programming for Data Science,Thomas Anderson,Oxford,2020,Data Science,17,7,4
+76,Numerical Methods for Engineers,Allen Downey,McGraw Hill,2006,Mathematics,15,9,3
+77,Computational Thinking,Robert Martin,OUP Pakistan,2007,Programming Fundamentals,3,1,3
+78,Parallel Computing,John Smith,Pearson,2018,Parallel Systems,1,7,1
+79,High Performance Computing,James Kurose,Pearson,2000,Programming,13,10,5
+80,Algorithm Design Manual,Mark Lutz,Cambridge University Press,2004,Design & Analysis of Algorithms,6,2,1
+81,Software Architecture in Practice,Thomas Anderson,Oxford,2003,Software Engineering,11,2,1
+82,Microservices Architecture,Thomas Anderson,Springer,2003,Software Engineering,19,10,4
+83,Web Scalability for Startup Engineers,Andrew Ng,Springer,2008,Web Development,11,1,2
+84,Introduction to Information Retrieval,Andrew Ng,Pearson,2003,Data Science,10,3,1
+85,Knowledge Representation and Reasoning,Mark Lutz,OUP Pakistan,2019,AI,12,8,3
+86,Expert Systems,Andrew Ng,McGraw Hill,2013,AI,14,8,1
+87,Fuzzy Logic with Engineering Applications,John Smith,McGraw Hill,2022,AI,7,1,3
+88,Quantum Computing for Computer Scientists,James Kurose,Cambridge University Press,2003,Quantum Computing,13,4,4
+89,Blockchain Basics,Thomas Anderson,MIT Press,2022,Blockchain,1,2,5
+90,Cryptocurrency Technologies,Andrew Ng,Cambridge University Press,2017,Blockchain,1,7,5
+91,Digital Image Processing,John Smith,Springer,2007,Image Processing,4,4,4
+92,Signals and Systems for Computer Engineers,Robert Martin,Cambridge University Press,2016,Programming Fundamentals,10,1,2
+93,Object-Oriented Analysis and Design,Robert Martin,Pearson,2018,OOP,7,9,5
+94,UML Distilled,James Kurose,MIT Press,2004,Software Engineering,3,4,3
+95,Programming Languages: Principles and Paradigms,John Smith,McGraw Hill,2020,Programming,20,1,2
+96,Formal Languages and Automata Theory,Allen Downey,Cambridge University Press,2008,Theory of Computation,5,4,5
+97,Logic in Computer Science,Robert Martin,Springer,2007,Programming Fundamentals,13,4,1
+98,Computer Simulation and Modeling,Thomas Anderson,Pearson,2011,Modeling,1,10,4
+99,Computational Intelligence,Thomas Anderson,Cambridge University Press,2000,AI,17,4,5
+100,Knowledge of Algorithms,John Smith,Pearson,2015,Design & Analysis of Algorithms,9,7,3
+101,Data Structures and Algorithms in Python,Robert Martin,McGraw Hill,2013,Mathematics,18,8,5
+102,Database System Concepts,Andrew Ng,Springer,2015,IoT,6,9,2
+103,Artificial Intelligence: A Modern Approach,Andrew Ng,McGraw Hill,2022,Cybersecurity,10,2,2
+104,Software Engineering: A Practitioner's Approach,Andrew Ng,Cambridge University Press,2005,IoT,13,2,1
+105,Computer Networks,Thomas Anderson,MIT Press,2001,Machine Learning,1,8,4
+106,Modern Operating Systems,Robert Martin,MIT Press,2012,Databases,2,8,2
+107,Discrete Mathematics and Its Applications,Robert Martin,OUP Pakistan,2015,Databases,1,9,1
+108,Introduction to Machine Learning,James Kurose,Pearson,2024,AI,10,6,5
+109,Compiler Design: Principles and Practice,Robert Martin,Springer,2011,Cybersecurity,6,9,5
+110,Digital Logic and Computer Design,Andrew Ng,MIT Press,2020,Programming,6,10,4
+111,"Web Technologies: HTML, CSS, and JavaScript",Thomas Anderson,Cambridge University Press,2019,Networking,1,1,5
+112,Object-Oriented Programming with Java,Andrew Ng,MIT Press,2004,Machine Learning,6,3,2
+113,Computer Graphics with OpenGL,Robert Martin,OUP Pakistan,2018,Databases,3,2,3
+114,Information Security Principles,James Kurose,Springer,2009,IoT,15,6,1
+115,Theory of Computation,Thomas Anderson,OUP Pakistan,2013,Cybersecurity,9,6,5
+116,Cloud Computing Concepts,Andrew Ng,Pearson,2014,Cybersecurity,12,9,2
+117,Mobile Application Development,James Kurose,MIT Press,2009,IoT,20,9,1
+118,Human Computer Interaction,James Kurose,McGraw Hill,2024,Cybersecurity,12,3,4
+119,Big Data Analytics,Andrew Ng,OUP Pakistan,2020,Cybersecurity,11,2,1
+120,Distributed Systems,Allen Downey,MIT Press,2007,Mathematics,14,10,3
+121,Data Structures and Algorithms in Python,Thomas Anderson,Springer,2014,Networking,1,1,3
+122,Database System Concepts,Allen Downey,OUP Pakistan,2009,Databases,2,7,3
+123,Artificial Intelligence: A Modern Approach,Mark Lutz,McGraw Hill,2004,Cybersecurity,6,4,2
+124,Software Engineering: A Practitioner's Approach,Robert Martin,McGraw Hill,2016,Programming,17,9,3
+125,Computer Networks,John Smith,OUP Pakistan,2021,Databases,12,7,3
+126,Modern Operating Systems,Thomas Anderson,Oxford,2023,Machine Learning,10,9,1
+127,Discrete Mathematics and Its Applications,James Kurose,OUP Pakistan,2012,Networking,8,4,2
+128,Introduction to Machine Learning,Mark Lutz,MIT Press,2021,Networking,9,10,2
+129,Compiler Design: Principles and Practice,Thomas Anderson,OUP Pakistan,2006,Machine Learning,1,3,2
+130,Digital Logic and Computer Design,Mark Lutz,OUP Pakistan,2015,Cybersecurity,17,1,1
+131,"Web Technologies: HTML, CSS, and JavaScript",Allen Downey,Oxford,2016,IoT,20,3,2
+132,Object-Oriented Programming with Java,James Kurose,OUP Pakistan,2012,Machine Learning,11,1,5
+133,Computer Graphics with OpenGL,James Kurose,Oxford,2003,Programming,10,3,3
+134,Information Security Principles,Allen Downey,Pearson,2014,Cybersecurity,16,7,2
+135,Theory of Computation,Andrew Ng,MIT Press,2019,Programming,7,10,3
+136,Cloud Computing Concepts,Mark Lutz,Cambridge University Press,2005,Networking,16,6,3
+137,Mobile Application Development,Andrew Ng,Springer,2003,Mathematics,1,7,3
+138,Human Computer Interaction,Robert Martin,Springer,2022,Mathematics,20,2,4
+139,Big Data Analytics,Mark Lutz,MIT Press,2023,IoT,1,6,5
+140,Distributed Systems,James Kurose,Pearson,2023,Machine Learning,3,3,1
+141,Data Structures and Algorithms in Python,James Kurose,Oxford,2021,Mathematics,10,4,3
+142,Database System Concepts,Andrew Ng,Cambridge University Press,2001,Mathematics,9,2,2
+143,Artificial Intelligence: A Modern Approach,Robert Martin,OUP Pakistan,2009,AI,19,2,4
+144,Software Engineering: A Practitioner's Approach,John Smith,Springer,2006,Databases,16,7,4
+145,Computer Networks,Allen Downey,OUP Pakistan,2018,Networking,20,9,5
+146,Modern Operating Systems,Thomas Anderson,Springer,2022,Cybersecurity,1,3,3
+147,Discrete Mathematics and Its Applications,Andrew Ng,OUP Pakistan,2009,Databases,7,2,3
+148,Introduction to Machine Learning,Thomas Anderson,Springer,2017,Networking,12,5,2
+149,Compiler Design: Principles and Practice,Andrew Ng,MIT Press,2020,Mathematics,13,1,3
+150,Digital Logic and Computer Design,Mark Lutz,Pearson,2013,IoT,6,5,4
+151,"Web Technologies: HTML, CSS, and JavaScript",Robert Martin,McGraw Hill,2021,Networking,19,7,5
+152,Object-Oriented Programming with Java,Andrew Ng,McGraw Hill,2012,Machine Learning,19,6,2
+153,Computer Graphics with OpenGL,John Smith,Springer,2011,IoT,17,1,1
+154,Information Security Principles,Allen Downey,McGraw Hill,2006,Mathematics,7,10,3
+155,Theory of Computation,Mark Lutz,Oxford,2018,Mathematics,12,2,4
+156,Cloud Computing Concepts,Allen Downey,Oxford,2016,Programming,20,2,1
+157,Mobile Application Development,Mark Lutz,Cambridge University Press,2005,IoT,17,6,4
+158,Human Computer Interaction,John Smith,Oxford,2000,Programming,15,9,2
+159,Big Data Analytics,Thomas Anderson,OUP Pakistan,2021,AI,13,10,1
+160,Distributed Systems,John Smith,Oxford,2007,Mathematics,17,4,1
+161,Data Structures and Algorithms in Python,Robert Martin,Springer,2006,Networking,6,6,3
+162,Database System Concepts,John Smith,OUP Pakistan,2020,AI,19,2,3
+163,Artificial Intelligence: A Modern Approach,Mark Lutz,OUP Pakistan,2000,AI,17,8,1
+164,Software Engineering: A Practitioner's Approach,Robert Martin,Pearson,2007,Mathematics,1,2,2
+165,Computer Networks,Thomas Anderson,Cambridge University Press,2013,Programming,13,3,4
+166,Modern Operating Systems,Thomas Anderson,Springer,2011,IoT,16,10,4
+167,Discrete Mathematics and Its Applications,James Kurose,Cambridge University Press,2008,Cybersecurity,5,1,1
+168,Introduction to Machine Learning,Mark Lutz,Oxford,2009,Mathematics,20,5,4
+169,Compiler Design: Principles and Practice,Thomas Anderson,Cambridge University Press,2001,Cybersecurity,1,10,3
+170,Digital Logic and Computer Design,Allen Downey,McGraw Hill,2014,Cybersecurity,11,7,4
+171,"Web Technologies: HTML, CSS, and JavaScript",John Smith,Pearson,2018,IoT,3,6,3
+172,Object-Oriented Programming with Java,Andrew Ng,MIT Press,2012,IoT,11,6,1
+173,Computer Graphics with OpenGL,Allen Downey,McGraw Hill,2023,Programming,9,4,2
+174,Information Security Principles,Mark Lutz,Oxford,2021,IoT,6,2,4
+175,Theory of Computation,James Kurose,OUP Pakistan,2021,IoT,18,8,2
+176,Cloud Computing Concepts,Mark Lutz,Pearson,2004,Mathematics,7,8,2
+177,Mobile Application Development,Mark Lutz,Cambridge University Press,2000,Databases,2,7,1
+178,Human Computer Interaction,Andrew Ng,OUP Pakistan,2016,AI,5,9,2
+179,Big Data Analytics,Thomas Anderson,Cambridge University Press,2022,Cybersecurity,17,9,5
+180,Distributed Systems,John Smith,OUP Pakistan,2024,Cybersecurity,14,8,4
+181,Data Structures and Algorithms in Python,Andrew Ng,OUP Pakistan,2020,IoT,8,5,1
+182,Database System Concepts,Thomas Anderson,Cambridge University Press,2006,IoT,1,8,5
+183,Artificial Intelligence: A Modern Approach,Robert Martin,MIT Press,2021,AI,7,8,1
+184,Software Engineering: A Practitioner's Approach,Allen Downey,Springer,2004,IoT,1,9,5
+185,Computer Networks,Robert Martin,Springer,2014,Machine Learning,18,6,5
+186,Modern Operating Systems,Andrew Ng,Cambridge University Press,2006,Cybersecurity,17,7,3
+187,Discrete Mathematics and Its Applications,Mark Lutz,Springer,2011,Cybersecurity,20,4,5
+188,Introduction to Machine Learning,John Smith,MIT Press,2024,Databases,7,1,4
+189,Compiler Design: Principles and Practice,James Kurose,MIT Press,2009,IoT,11,5,1
+190,Digital Logic and Computer Design,John Smith,McGraw Hill,2016,Cybersecurity,11,4,1
+191,"Web Technologies: HTML, CSS, and JavaScript",Andrew Ng,Springer,2002,Networking,9,4,1
+192,Object-Oriented Programming with Java,Mark Lutz,McGraw Hill,2013,Mathematics,12,8,2
+193,Computer Graphics with OpenGL,James Kurose,OUP Pakistan,2020,Networking,5,2,4
+194,Information Security Principles,Mark Lutz,Pearson,2020,AI,11,2,4
+195,Theory of Computation,Thomas Anderson,Springer,2000,Networking,15,4,1
+196,Cloud Computing Concepts,Allen Downey,McGraw Hill,2018,Machine Learning,10,10,4
+197,Mobile Application Development,Thomas Anderson,Cambridge University Press,2020,Mathematics,7,10,3
+198,Human Computer Interaction,Allen Downey,Oxford,2008,Databases,14,8,1
+199,Big Data Analytics,Thomas Anderson,Pearson,2017,Mathematics,18,1,4
+200,Distributed Systems,Robert Martin,MIT Press,2021,Databases,10,8,2
+201,Data Structures and Algorithms in Python,Thomas Anderson,OUP Pakistan,2007,Machine Learning,10,5,1
+202,Database System Concepts,Mark Lutz,McGraw Hill,2004,Machine Learning,18,3,5
+203,Artificial Intelligence: A Modern Approach,Thomas Anderson,McGraw Hill,2021,Networking,16,7,5
+204,Software Engineering: A Practitioner's Approach,John Smith,OUP Pakistan,2020,IoT,5,8,5
+205,Computer Networks,Mark Lutz,Oxford,2022,Machine Learning,15,10,5
+206,Modern Operating Systems,John Smith,Pearson,2023,Mathematics,8,8,1
+207,Discrete Mathematics and Its Applications,Thomas Anderson,Pearson,2003,AI,4,5,5
+208,Introduction to Machine Learning,James Kurose,McGraw Hill,2005,Machine Learning,14,3,1
+209,Compiler Design: Principles and Practice,Robert Martin,OUP Pakistan,2017,Networking,10,5,4
+210,Digital Logic and Computer Design,Thomas Anderson,Springer,2004,Cybersecurity,11,6,1
+211,"Web Technologies: HTML, CSS, and JavaScript",Robert Martin,Pearson,2014,Databases,14,9,2
+212,Object-Oriented Programming with Java,Thomas Anderson,OUP Pakistan,2024,Mathematics,14,8,1
+213,Computer Graphics with OpenGL,Thomas Anderson,Cambridge University Press,2020,AI,10,10,2
+214,Information Security Principles,Robert Martin,Cambridge University Press,2001,AI,12,6,3
+215,Theory of Computation,Allen Downey,Pearson,2017,Cybersecurity,18,4,3
+216,Cloud Computing Concepts,Thomas Anderson,OUP Pakistan,2015,Programming,14,5,3
+217,Mobile Application Development,Andrew Ng,Oxford,2000,Machine Learning,2,3,5
+218,Human Computer Interaction,Robert Martin,McGraw Hill,2016,Machine Learning,5,2,3
+219,Big Data Analytics,John Smith,Springer,2007,IoT,13,1,4
+220,Distributed Systems,James Kurose,Cambridge University Press,2023,AI,7,7,2
+221,Data Structures and Algorithms in Python,Thomas Anderson,McGraw Hill,2020,Machine Learning,3,10,2
+222,Database System Concepts,Mark Lutz,Cambridge University Press,2013,Programming,20,2,3
+223,Artificial Intelligence: A Modern Approach,Allen Downey,MIT Press,2017,Machine Learning,1,8,3
+224,Software Engineering: A Practitioner's Approach,John Smith,OUP Pakistan,2016,Mathematics,3,10,4
+225,Computer Networks,Allen Downey,Springer,2001,AI,8,9,5
+226,Modern Operating Systems,Allen Downey,Oxford,2019,Mathematics,16,3,5
+227,Discrete Mathematics and Its Applications,James Kurose,Pearson,2022,IoT,7,4,3
+228,Introduction to Machine Learning,Andrew Ng,Cambridge University Press,2015,AI,18,6,4
+229,Compiler Design: Principles and Practice,James Kurose,Springer,2016,Databases,7,10,1
+230,Digital Logic and Computer Design,Robert Martin,McGraw Hill,2016,Cybersecurity,6,5,2
+231,"Web Technologies: HTML, CSS, and JavaScript",Andrew Ng,Springer,2004,Cybersecurity,20,9,3
+232,Object-Oriented Programming with Java,Allen Downey,Springer,2007,Programming,8,3,5
+233,Computer Graphics with OpenGL,James Kurose,McGraw Hill,2012,IoT,9,7,2
+234,Information Security Principles,Thomas Anderson,Oxford,2014,Programming,16,5,5
+235,Theory of Computation,Thomas Anderson,OUP Pakistan,2010,Databases,13,6,4
+236,Cloud Computing Concepts,Andrew Ng,McGraw Hill,2000,Programming,18,6,3
+237,Mobile Application Development,Robert Martin,Springer,2000,Databases,5,1,1
+238,Human Computer Interaction,Allen Downey,Cambridge University Press,2022,AI,8,4,1
+239,Big Data Analytics,Allen Downey,Springer,2021,Cybersecurity,14,2,1
+240,Distributed Systems,Allen Downey,Pearson,2017,Databases,14,2,5
+241,Data Structures and Algorithms in Python,James Kurose,McGraw Hill,2019,AI,18,7,1
+242,Database System Concepts,Thomas Anderson,Pearson,2015,Machine Learning,18,1,5
+243,Artificial Intelligence: A Modern Approach,Allen Downey,Cambridge University Press,2024,Programming,3,7,2
+244,Software Engineering: A Practitioner's Approach,James Kurose,Oxford,2024,Cybersecurity,2,3,3
+245,Computer Networks,Thomas Anderson,Pearson,2022,AI,1,10,4
+246,Modern Operating Systems,John Smith,McGraw Hill,2018,Programming,14,10,3
+247,Discrete Mathematics and Its Applications,Mark Lutz,OUP Pakistan,2010,Machine Learning,4,1,3
+248,Introduction to Machine Learning,Thomas Anderson,Pearson,2015,Networking,5,6,2
+249,Compiler Design: Principles and Practice,James Kurose,Pearson,2010,Programming,13,5,3
+250,Digital Logic and Computer Design,John Smith,McGraw Hill,2006,Machine Learning,12,8,2
+251,"Web Technologies: HTML, CSS, and JavaScript",John Smith,Cambridge University Press,2002,Mathematics,4,6,1
+252,Object-Oriented Programming with Java,Allen Downey,OUP Pakistan,2001,Machine Learning,13,9,2
+253,Computer Graphics with OpenGL,Allen Downey,MIT Press,2008,Networking,4,2,1
+254,Information Security Principles,Allen Downey,Pearson,2007,Databases,19,9,5
+255,Theory of Computation,Mark Lutz,McGraw Hill,2010,Mathematics,9,3,1
+256,Cloud Computing Concepts,Allen Downey,Springer,2000,Machine Learning,16,1,1
+257,Mobile Application Development,Thomas Anderson,Pearson,2022,Mathematics,9,1,3
+258,Human Computer Interaction,Thomas Anderson,Oxford,2011,Programming,17,5,1
+259,Big Data Analytics,Thomas Anderson,McGraw Hill,2017,Mathematics,11,4,2
+260,Distributed Systems,Mark Lutz,Pearson,2007,IoT,2,1,4
+261,Data Structures and Algorithms in Python,John Smith,Oxford,2024,Machine Learning,16,6,4
+262,Database System Concepts,John Smith,Springer,2014,AI,3,10,3
+263,Artificial Intelligence: A Modern Approach,Allen Downey,MIT Press,2014,Programming,20,3,3
+264,Software Engineering: A Practitioner's Approach,John Smith,Pearson,2008,IoT,2,8,4
+265,Computer Networks,Allen Downey,MIT Press,2014,Databases,12,4,1
+266,Modern Operating Systems,John Smith,OUP Pakistan,2000,IoT,5,3,4
+267,Discrete Mathematics and Its Applications,Robert Martin,McGraw Hill,2017,Programming,2,8,1
+268,Introduction to Machine Learning,Allen Downey,Oxford,2020,Mathematics,15,8,4
+269,Compiler Design: Principles and Practice,John Smith,Springer,2024,Networking,6,3,4
+270,Digital Logic and Computer Design,Thomas Anderson,Springer,2019,Machine Learning,3,8,2
+271,"Web Technologies: HTML, CSS, and JavaScript",John Smith,MIT Press,2024,Machine Learning,3,4,5
+272,Object-Oriented Programming with Java,James Kurose,Pearson,2010,Mathematics,9,5,4
+273,Computer Graphics with OpenGL,Thomas Anderson,Cambridge University Press,2017,Programming,19,10,4
+274,Information Security Principles,James Kurose,OUP Pakistan,2018,Networking,8,8,5
+275,Theory of Computation,Andrew Ng,Springer,2017,Mathematics,7,4,5
+276,Cloud Computing Concepts,James Kurose,MIT Press,2024,Networking,8,8,5
+277,Mobile Application Development,Thomas Anderson,OUP Pakistan,2012,IoT,5,1,2
+278,Human Computer Interaction,Mark Lutz,MIT Press,2015,Mathematics,13,5,4
+279,Big Data Analytics,Robert Martin,MIT Press,2004,AI,4,1,5
+280,Distributed Systems,James Kurose,Springer,2024,Networking,13,4,2
+281,Data Structures and Algorithms in Python,Andrew Ng,OUP Pakistan,2014,AI,6,9,2
+282,Database System Concepts,James Kurose,Springer,2001,Programming,10,5,5
+283,Artificial Intelligence: A Modern Approach,John Smith,Springer,2012,Networking,12,6,3
+284,Software Engineering: A Practitioner's Approach,Allen Downey,Oxford,2005,Programming,5,8,1
+285,Computer Networks,Andrew Ng,Pearson,2000,Networking,17,3,2
+286,Modern Operating Systems,James Kurose,Oxford,2007,Mathematics,9,3,3
+287,Discrete Mathematics and Its Applications,Mark Lutz,OUP Pakistan,2000,AI,11,6,5
+288,Introduction to Machine Learning,Thomas Anderson,OUP Pakistan,2022,Networking,2,1,1
+289,Compiler Design: Principles and Practice,Mark Lutz,McGraw Hill,2000,Machine Learning,7,2,2
+290,Digital Logic and Computer Design,Allen Downey,Pearson,2001,IoT,17,2,3
+291,"Web Technologies: HTML, CSS, and JavaScript",Andrew Ng,Springer,2004,Networking,5,3,1
+292,Object-Oriented Programming with Java,John Smith,MIT Press,2002,AI,9,3,5
+293,Computer Graphics with OpenGL,Andrew Ng,McGraw Hill,2017,Machine Learning,17,10,2
+294,Information Security Principles,James Kurose,Pearson,2009,IoT,16,5,5
+295,Theory of Computation,Allen Downey,Oxford,2009,IoT,6,2,1
+296,Cloud Computing Concepts,Allen Downey,Springer,2012,AI,9,3,4
+297,Mobile Application Development,Robert Martin,Pearson,2012,Networking,5,10,3
+298,Human Computer Interaction,Allen Downey,OUP Pakistan,2017,AI,10,5,3
+299,Big Data Analytics,Andrew Ng,Cambridge University Press,2021,AI,4,4,3
+300,Distributed Systems,Robert Martin,Cambridge University Press,2005,Mathematics,11,3,1
+301,Data Structures and Algorithms in Python,Robert Martin,Cambridge University Press,2010,AI,10,3,5
+302,Database System Concepts,James Kurose,Springer,2020,Databases,20,8,1
+303,Artificial Intelligence: A Modern Approach,Allen Downey,Oxford,2011,AI,9,4,1
+304,Software Engineering: A Practitioner's Approach,James Kurose,OUP Pakistan,2004,IoT,12,1,2
+305,Computer Networks,John Smith,Oxford,2011,IoT,15,9,1
+306,Modern Operating Systems,Allen Downey,Oxford,2017,Cybersecurity,16,10,3
+307,Discrete Mathematics and Its Applications,Mark Lutz,Springer,2003,IoT,1,5,1
+308,Introduction to Machine Learning,Thomas Anderson,OUP Pakistan,2020,Databases,13,5,5
+309,Compiler Design: Principles and Practice,James Kurose,OUP Pakistan,2023,Cybersecurity,12,6,4
+310,Digital Logic and Computer Design,Allen Downey,OUP Pakistan,2011,Programming,12,10,3
+311,"Web Technologies: HTML, CSS, and JavaScript",James Kurose,McGraw Hill,2020,IoT,12,8,2
+312,Object-Oriented Programming with Java,John Smith,Oxford,2005,IoT,8,5,1
+313,Computer Graphics with OpenGL,Mark Lutz,Oxford,2024,Databases,17,10,4
+314,Information Security Principles,Mark Lutz,McGraw Hill,2024,Cybersecurity,5,8,5
+315,Theory of Computation,Thomas Anderson,Cambridge University Press,2012,Mathematics,16,10,3
+316,Cloud Computing Concepts,John Smith,MIT Press,2002,Machine Learning,5,1,1
+317,Mobile Application Development,Andrew Ng,MIT Press,2002,Networking,13,9,5
+318,Human Computer Interaction,James Kurose,McGraw Hill,2010,Cybersecurity,19,10,1
+319,Big Data Analytics,Allen Downey,OUP Pakistan,2009,Machine Learning,20,3,1
+320,Distributed Systems,Mark Lutz,Oxford,2024,Databases,10,7,4
+321,Data Structures and Algorithms in Python,James Kurose,Pearson,2021,Databases,11,4,3
+322,Database System Concepts,James Kurose,Oxford,2008,AI,4,3,2
+323,Artificial Intelligence: A Modern Approach,James Kurose,Oxford,2017,Cybersecurity,18,6,3
+324,Software Engineering: A Practitioner's Approach,John Smith,Oxford,2011,Programming,20,2,2
+325,Computer Networks,Allen Downey,Oxford,2015,Machine Learning,13,4,2
+326,Modern Operating Systems,Andrew Ng,Cambridge University Press,2002,Programming,7,4,4
+327,Discrete Mathematics and Its Applications,Andrew Ng,OUP Pakistan,2006,Cybersecurity,9,2,4
+328,Introduction to Machine Learning,Robert Martin,Springer,2011,Cybersecurity,8,5,5
+329,Compiler Design: Principles and Practice,John Smith,Pearson,2001,Databases,4,4,3
+330,Digital Logic and Computer Design,Mark Lutz,Springer,2007,AI,16,3,5
+331,"Web Technologies: HTML, CSS, and JavaScript",James Kurose,Oxford,2014,Machine Learning,14,2,2
+332,Object-Oriented Programming with Java,John Smith,McGraw Hill,2010,Programming,12,4,1
+333,Computer Graphics with OpenGL,Mark Lutz,McGraw Hill,2005,Networking,6,10,5
+334,Information Security Principles,John Smith,Oxford,2003,Programming,18,5,2
+335,Theory of Computation,Robert Martin,MIT Press,2006,Programming,2,2,2
+336,Cloud Computing Concepts,Andrew Ng,McGraw Hill,2001,Networking,2,3,2
+337,Mobile Application Development,Thomas Anderson,Oxford,2005,Networking,5,3,4
+338,Human Computer Interaction,Allen Downey,Cambridge University Press,2004,Cybersecurity,7,1,1
+339,Big Data Analytics,John Smith,McGraw Hill,2000,IoT,16,1,2
+340,Distributed Systems,Mark Lutz,McGraw Hill,2018,Programming,5,7,2
+341,Data Structures and Algorithms in Python,Robert Martin,McGraw Hill,2024,Databases,14,8,3
+342,Database System Concepts,John Smith,Springer,2003,Mathematics,3,4,5
+343,Artificial Intelligence: A Modern Approach,John Smith,Oxford,2018,IoT,5,8,1
+344,Software Engineering: A Practitioner's Approach,Andrew Ng,Springer,2012,Cybersecurity,4,2,5
+345,Computer Networks,Mark Lutz,Springer,2010,AI,17,7,4
+346,Modern Operating Systems,James Kurose,MIT Press,2013,IoT,9,8,3
+347,Discrete Mathematics and Its Applications,Thomas Anderson,McGraw Hill,2003,Programming,17,5,4
+348,Introduction to Machine Learning,James Kurose,MIT Press,2023,Databases,2,10,5
+349,Compiler Design: Principles and Practice,Robert Martin,OUP Pakistan,2009,Mathematics,14,7,4
+350,Digital Logic and Computer Design,Thomas Anderson,Springer,2010,Mathematics,13,3,1
+351,"Web Technologies: HTML, CSS, and JavaScript",Andrew Ng,Cambridge University Press,2007,IoT,12,9,2
+352,Object-Oriented Programming with Java,Mark Lutz,Springer,2006,Mathematics,4,4,1
+353,Computer Graphics with OpenGL,Thomas Anderson,OUP Pakistan,2019,Machine Learning,20,5,2
+354,Information Security Principles,Robert Martin,Oxford,2019,Networking,4,2,5
+355,Theory of Computation,Thomas Anderson,Oxford,2018,Mathematics,1,10,4
+356,Cloud Computing Concepts,Andrew Ng,OUP Pakistan,2006,Cybersecurity,16,5,1
+357,Mobile Application Development,Robert Martin,Pearson,2021,IoT,13,8,3
+358,Human Computer Interaction,Thomas Anderson,Cambridge University Press,2003,IoT,6,4,2
+359,Big Data Analytics,James Kurose,McGraw Hill,2015,IoT,18,5,2
+360,Distributed Systems,Andrew Ng,Springer,2022,Machine Learning,18,9,4
+361,Data Structures and Algorithms in Python,Thomas Anderson,MIT Press,2009,Cybersecurity,3,10,5
+362,Database System Concepts,Allen Downey,Oxford,2020,Cybersecurity,2,9,4
+363,Artificial Intelligence: A Modern Approach,Mark Lutz,Springer,2018,Databases,1,3,4
+364,Software Engineering: A Practitioner's Approach,Robert Martin,MIT Press,2024,Networking,18,7,3
+365,Computer Networks,Mark Lutz,Oxford,2022,Networking,3,1,1
+366,Modern Operating Systems,James Kurose,McGraw Hill,2008,Databases,16,1,1
+367,Discrete Mathematics and Its Applications,Mark Lutz,McGraw Hill,2016,Machine Learning,11,3,4
+368,Introduction to Machine Learning,John Smith,MIT Press,2011,Mathematics,15,1,3
+369,Compiler Design: Principles and Practice,Mark Lutz,MIT Press,2008,Cybersecurity,2,10,1
+370,Digital Logic and Computer Design,John Smith,McGraw Hill,2007,Cybersecurity,16,3,1
+371,"Web Technologies: HTML, CSS, and JavaScript",Mark Lutz,OUP Pakistan,2014,Cybersecurity,8,9,1
+372,Object-Oriented Programming with Java,Thomas Anderson,Springer,2020,Networking,20,2,1
+373,Computer Graphics with OpenGL,Allen Downey,OUP Pakistan,2005,Mathematics,15,7,3
+374,Information Security Principles,Andrew Ng,Pearson,2003,AI,12,7,4
+375,Theory of Computation,Allen Downey,OUP Pakistan,2015,IoT,7,9,3
+376,Cloud Computing Concepts,James Kurose,Oxford,2013,Mathematics,5,5,2
+377,Mobile Application Development,Allen Downey,Pearson,2010,Machine Learning,7,2,1
+378,Human Computer Interaction,Robert Martin,MIT Press,2012,Networking,16,1,1
+379,Big Data Analytics,Thomas Anderson,OUP Pakistan,2010,IoT,6,9,3
+380,Distributed Systems,Mark Lutz,McGraw Hill,2020,Databases,10,6,2
+381,Data Structures and Algorithms in Python,Andrew Ng,Springer,2016,Programming,14,6,5
+382,Database System Concepts,John Smith,Pearson,2006,AI,3,7,2
+383,Artificial Intelligence: A Modern Approach,Allen Downey,McGraw Hill,2021,Programming,13,10,2
+384,Software Engineering: A Practitioner's Approach,Andrew Ng,Cambridge University Press,2003,IoT,10,1,2
+385,Computer Networks,Thomas Anderson,OUP Pakistan,2014,Mathematics,1,7,4
+386,Modern Operating Systems,Thomas Anderson,Cambridge University Press,2001,Databases,19,8,3
+387,Discrete Mathematics and Its Applications,Andrew Ng,Oxford,2012,Databases,17,9,2
+388,Introduction to Machine Learning,Mark Lutz,MIT Press,2014,Mathematics,4,9,3
+389,Compiler Design: Principles and Practice,Andrew Ng,McGraw Hill,2002,Databases,17,10,4
+390,Digital Logic and Computer Design,Allen Downey,OUP Pakistan,2024,Mathematics,1,3,1
+391,"Web Technologies: HTML, CSS, and JavaScript",Mark Lutz,Pearson,2013,Machine Learning,3,10,1
+392,Object-Oriented Programming with Java,Robert Martin,Springer,2011,Mathematics,15,10,4
+393,Computer Graphics with OpenGL,Robert Martin,Pearson,2007,Networking,9,6,3
+394,Information Security Principles,James Kurose,Springer,2009,Machine Learning,11,4,4
+395,Theory of Computation,James Kurose,Pearson,2023,Cybersecurity,18,3,2
+396,Cloud Computing Concepts,James Kurose,McGraw Hill,2000,Programming,8,1,1
+397,Mobile Application Development,Mark Lutz,McGraw Hill,2019,Databases,6,4,5
+398,Human Computer Interaction,Mark Lutz,MIT Press,2021,Mathematics,1,7,5
+399,Big Data Analytics,Allen Downey,MIT Press,2022,Machine Learning,18,4,3
+400,Distributed Systems,John Smith,Pearson,2021,IoT,2,3,4
+401,Data Structures and Algorithms in Python,John Smith,OUP Pakistan,2021,Networking,15,6,3
+402,Database System Concepts,John Smith,OUP Pakistan,2015,Networking,9,9,3
+403,Artificial Intelligence: A Modern Approach,James Kurose,Oxford,2021,Networking,11,4,3
+404,Software Engineering: A Practitioner's Approach,Andrew Ng,Springer,2007,Databases,1,6,1
+405,Computer Networks,Allen Downey,OUP Pakistan,2015,Networking,7,8,1
+406,Modern Operating Systems,John Smith,Oxford,2019,Machine Learning,10,2,4
+407,Discrete Mathematics and Its Applications,James Kurose,MIT Press,2000,AI,12,2,4
+408,Introduction to Machine Learning,James Kurose,Springer,2011,Databases,5,3,3
+409,Compiler Design: Principles and Practice,Mark Lutz,Pearson,2013,Networking,5,9,2
+410,Digital Logic and Computer Design,James Kurose,OUP Pakistan,2002,Networking,4,6,5
+411,"Web Technologies: HTML, CSS, and JavaScript",James Kurose,MIT Press,2004,Programming,3,6,5
+412,Object-Oriented Programming with Java,Andrew Ng,Pearson,2015,Programming,14,1,4
+413,Computer Graphics with OpenGL,Robert Martin,OUP Pakistan,2008,Databases,16,10,5
+414,Information Security Principles,Allen Downey,MIT Press,2016,AI,20,3,3
+415,Theory of Computation,Allen Downey,OUP Pakistan,2016,IoT,18,3,5
+416,Cloud Computing Concepts,John Smith,McGraw Hill,2021,Networking,7,3,5
+417,Mobile Application Development,John Smith,OUP Pakistan,2024,Mathematics,7,8,4
+418,Human Computer Interaction,James Kurose,McGraw Hill,2013,Machine Learning,3,4,2
+419,Big Data Analytics,Robert Martin,Cambridge University Press,2000,IoT,14,6,5
+420,Distributed Systems,Andrew Ng,OUP Pakistan,2004,Programming,16,5,2
+421,Data Structures and Algorithms in Python,James Kurose,MIT Press,2015,IoT,18,7,1
+422,Database System Concepts,John Smith,Pearson,2002,Programming,9,1,5
+423,Artificial Intelligence: A Modern Approach,James Kurose,Oxford,2001,Machine Learning,5,10,2
+424,Software Engineering: A Practitioner's Approach,James Kurose,McGraw Hill,2006,Mathematics,11,3,4
+425,Computer Networks,James Kurose,Cambridge University Press,2023,Databases,11,10,5
+426,Modern Operating Systems,Mark Lutz,OUP Pakistan,2015,AI,17,1,3
+427,Discrete Mathematics and Its Applications,Thomas Anderson,Pearson,2007,Programming,7,10,2
+428,Introduction to Machine Learning,John Smith,OUP Pakistan,2008,Databases,2,10,5
+429,Compiler Design: Principles and Practice,Allen Downey,Oxford,2007,Machine Learning,5,3,1
+430,Digital Logic and Computer Design,John Smith,MIT Press,2021,IoT,12,6,1
+431,"Web Technologies: HTML, CSS, and JavaScript",Allen Downey,MIT Press,2008,Programming,3,5,1
+432,Object-Oriented Programming with Java,Robert Martin,Springer,2023,Mathematics,7,3,3
+433,Computer Graphics with OpenGL,John Smith,OUP Pakistan,2006,Machine Learning,17,3,2
+434,Information Security Principles,Mark Lutz,MIT Press,2003,Machine Learning,2,4,1
+435,Theory of Computation,Allen Downey,OUP Pakistan,2020,Machine Learning,18,3,2
+436,Cloud Computing Concepts,Andrew Ng,MIT Press,2011,Networking,18,8,4
+437,Mobile Application Development,Allen Downey,MIT Press,2016,Programming,18,2,1
+438,Human Computer Interaction,John Smith,MIT Press,2017,Networking,12,1,2
+439,Big Data Analytics,Allen Downey,Oxford,2020,Mathematics,4,7,2
+440,Distributed Systems,Mark Lutz,MIT Press,2004,Programming,20,5,1
+441,Data Structures and Algorithms in Python,Thomas Anderson,MIT Press,2016,AI,3,6,1
+442,Database System Concepts,James Kurose,OUP Pakistan,2014,Cybersecurity,10,4,1
+443,Artificial Intelligence: A Modern Approach,Allen Downey,Cambridge University Press,2001,Databases,13,3,1
+444,Software Engineering: A Practitioner's Approach,Thomas Anderson,MIT Press,2010,Machine Learning,10,10,2
+445,Computer Networks,Andrew Ng,McGraw Hill,2019,Networking,16,7,3
+446,Modern Operating Systems,Andrew Ng,Cambridge University Press,2017,Machine Learning,2,1,4
+447,Discrete Mathematics and Its Applications,James Kurose,Pearson,2001,IoT,18,4,5
+448,Introduction to Machine Learning,Mark Lutz,MIT Press,2012,Mathematics,16,9,3
+449,Compiler Design: Principles and Practice,Thomas Anderson,McGraw Hill,2007,Databases,1,3,4
+450,Digital Logic and Computer Design,Robert Martin,Oxford,2002,AI,14,3,5
+451,"Web Technologies: HTML, CSS, and JavaScript",Allen Downey,Pearson,2014,Cybersecurity,19,8,4
+452,Object-Oriented Programming with Java,Andrew Ng,OUP Pakistan,2008,IoT,3,10,5
+453,Computer Graphics with OpenGL,Thomas Anderson,Oxford,2006,Mathematics,10,1,3
+454,Information Security Principles,John Smith,Pearson,2007,IoT,7,10,4
+455,Theory of Computation,John Smith,MIT Press,2014,IoT,16,3,1
+456,Cloud Computing Concepts,Allen Downey,Pearson,2018,Programming,8,2,5
+457,Mobile Application Development,James Kurose,McGraw Hill,2002,AI,8,2,1
+458,Human Computer Interaction,Thomas Anderson,Springer,2020,Programming,13,4,5
+459,Big Data Analytics,Allen Downey,McGraw Hill,2001,Machine Learning,15,8,2
+460,Distributed Systems,Thomas Anderson,OUP Pakistan,2018,Databases,7,9,2
+461,Data Structures and Algorithms in Python,Andrew Ng,Oxford,2008,IoT,8,2,2
+462,Database System Concepts,Andrew Ng,Pearson,2024,Cybersecurity,8,5,3
+463,Artificial Intelligence: A Modern Approach,Thomas Anderson,Oxford,2020,Databases,8,10,4
+464,Software Engineering: A Practitioner's Approach,Allen Downey,Springer,2012,Databases,3,5,3
+465,Computer Networks,James Kurose,MIT Press,2018,Cybersecurity,6,4,2
+466,Modern Operating Systems,James Kurose,Springer,2020,AI,2,8,4
+467,Discrete Mathematics and Its Applications,Thomas Anderson,OUP Pakistan,2021,Mathematics,18,2,5
+468,Introduction to Machine Learning,Robert Martin,OUP Pakistan,2005,Databases,9,5,3
+469,Compiler Design: Principles and Practice,John Smith,Oxford,2010,Programming,18,5,3
+470,Digital Logic and Computer Design,James Kurose,Cambridge University Press,2021,Databases,8,4,4
+471,"Web Technologies: HTML, CSS, and JavaScript",John Smith,OUP Pakistan,2003,Cybersecurity,7,7,3
+472,Object-Oriented Programming with Java,Mark Lutz,Pearson,2011,Mathematics,11,10,3
+473,Computer Graphics with OpenGL,Mark Lutz,Cambridge University Press,2011,Mathematics,8,4,2
+474,Information Security Principles,John Smith,Oxford,2023,Networking,3,2,2
+475,Theory of Computation,Andrew Ng,MIT Press,2011,Machine Learning,15,2,4
+476,Cloud Computing Concepts,Andrew Ng,Pearson,2011,Machine Learning,9,7,3
+477,Mobile Application Development,Robert Martin,MIT Press,2023,AI,12,3,3
+478,Human Computer Interaction,James Kurose,MIT Press,2024,IoT,14,8,1
+479,Big Data Analytics,Allen Downey,Springer,2019,Machine Learning,14,2,4
+480,Distributed Systems,James Kurose,Cambridge University Press,2024,Networking,3,1,2
+481,Data Structures and Algorithms in Python,Allen Downey,McGraw Hill,2001,Mathematics,19,3,4
+482,Database System Concepts,John Smith,Pearson,2007,Databases,10,6,5
+483,Artificial Intelligence: A Modern Approach,John Smith,McGraw Hill,2021,Programming,9,1,4
+484,Software Engineering: A Practitioner's Approach,James Kurose,OUP Pakistan,2014,Mathematics,9,4,4
+485,Computer Networks,Thomas Anderson,McGraw Hill,2024,AI,14,7,2
+486,Modern Operating Systems,Allen Downey,Cambridge University Press,2019,AI,13,9,1
+487,Discrete Mathematics and Its Applications,Robert Martin,Springer,2010,AI,8,8,5
+488,Introduction to Machine Learning,Robert Martin,McGraw Hill,2007,Programming,17,2,5
+489,Compiler Design: Principles and Practice,Mark Lutz,McGraw Hill,2012,Programming,12,4,1
+490,Digital Logic and Computer Design,Robert Martin,Springer,2011,Cybersecurity,19,5,5
+491,"Web Technologies: HTML, CSS, and JavaScript",Allen Downey,Cambridge University Press,2006,Networking,6,10,3
+492,Object-Oriented Programming with Java,Allen Downey,Pearson,2015,Networking,3,10,1
+493,Computer Graphics with OpenGL,Thomas Anderson,McGraw Hill,2001,Networking,13,10,3
+494,Information Security Principles,Thomas Anderson,Pearson,2012,Networking,12,8,5
+495,Theory of Computation,Thomas Anderson,Springer,2024,Programming,6,1,5
+496,Cloud Computing Concepts,Thomas Anderson,Oxford,2014,Networking,5,9,1
+497,Mobile Application Development,Allen Downey,MIT Press,2005,Networking,2,6,3
+498,Human Computer Interaction,Allen Downey,Pearson,2014,Cybersecurity,16,6,2
+499,Big Data Analytics,John Smith,OUP Pakistan,2023,AI,12,4,4
+500,Distributed Systems,Mark Lutz,Pearson,2018,Machine Learning,5,4,5
+501,Data Structures and Algorithms in Python,Andrew Ng,McGraw Hill,2004,IoT,1,4,2
+502,Database System Concepts,James Kurose,Pearson,2016,Mathematics,13,7,5
+503,Artificial Intelligence: A Modern Approach,Robert Martin,Cambridge University Press,2011,Programming,7,2,2
+504,Software Engineering: A Practitioner's Approach,Robert Martin,Pearson,2020,AI,16,4,1
+505,Computer Networks,Andrew Ng,OUP Pakistan,2019,Machine Learning,5,6,4
+506,Modern Operating Systems,Mark Lutz,Oxford,2021,AI,20,5,3
+507,Discrete Mathematics and Its Applications,Allen Downey,Cambridge University Press,2015,Cybersecurity,11,7,1
+508,Introduction to Machine Learning,Andrew Ng,Pearson,2023,IoT,4,10,2
+509,Compiler Design: Principles and Practice,Andrew Ng,Springer,2008,AI,19,2,2
+510,Digital Logic and Computer Design,Robert Martin,MIT Press,2022,Mathematics,19,3,5
+511,"Web Technologies: HTML, CSS, and JavaScript",Thomas Anderson,Pearson,2008,IoT,6,9,4
+512,Object-Oriented Programming with Java,James Kurose,McGraw Hill,2005,Cybersecurity,12,1,1
+513,Computer Graphics with OpenGL,Andrew Ng,Oxford,2024,Machine Learning,2,6,5
+514,Information Security Principles,James Kurose,Oxford,2022,Programming,3,7,1
+515,Theory of Computation,Thomas Anderson,MIT Press,2019,Cybersecurity,4,9,3
+516,Cloud Computing Concepts,John Smith,Cambridge University Press,2003,Networking,1,8,3
+517,Mobile Application Development,Allen Downey,Pearson,2007,Machine Learning,10,8,2
+518,Human Computer Interaction,Mark Lutz,MIT Press,2000,Databases,5,10,1
+519,Big Data Analytics,James Kurose,Cambridge University Press,2016,Cybersecurity,16,10,1
+520,Distributed Systems,Mark Lutz,Springer,2007,Programming,9,7,4
+521,Data Structures and Algorithms in Python,Mark Lutz,Cambridge University Press,2011,Machine Learning,1,7,4
+522,Database System Concepts,James Kurose,Springer,2000,Machine Learning,15,6,2
+523,Artificial Intelligence: A Modern Approach,Robert Martin,OUP Pakistan,2017,Mathematics,12,2,3
+524,Software Engineering: A Practitioner's Approach,Andrew Ng,McGraw Hill,2020,Cybersecurity,20,3,4
+525,Computer Networks,Mark Lutz,Cambridge University Press,2022,Databases,1,3,2
+526,Modern Operating Systems,Mark Lutz,Pearson,2022,Cybersecurity,5,4,3
+527,Discrete Mathematics and Its Applications,Robert Martin,Springer,2019,IoT,1,10,4
+528,Introduction to Machine Learning,Andrew Ng,Springer,2022,Cybersecurity,16,5,1
+529,Compiler Design: Principles and Practice,Mark Lutz,Pearson,2004,Programming,4,8,2
+530,Digital Logic and Computer Design,Allen Downey,MIT Press,2002,Networking,17,7,2
+531,"Web Technologies: HTML, CSS, and JavaScript",James Kurose,McGraw Hill,2004,Cybersecurity,5,3,5
+532,Object-Oriented Programming with Java,Robert Martin,Oxford,2012,Machine Learning,5,1,4
+533,Computer Graphics with OpenGL,James Kurose,McGraw Hill,2020,Mathematics,3,7,4
+534,Information Security Principles,Allen Downey,Springer,2016,Programming,11,2,1
+535,Theory of Computation,John Smith,McGraw Hill,2004,Programming,19,2,4
+536,Cloud Computing Concepts,James Kurose,OUP Pakistan,2021,AI,13,3,1
+537,Mobile Application Development,Mark Lutz,Oxford,2018,Mathematics,19,8,4
+538,Human Computer Interaction,Thomas Anderson,OUP Pakistan,2010,Cybersecurity,1,1,1
+539,Big Data Analytics,Andrew Ng,MIT Press,2017,Machine Learning,13,8,3
+540,Distributed Systems,James Kurose,Pearson,2013,Mathematics,14,5,2
+541,Data Structures and Algorithms in Python,Allen Downey,Cambridge University Press,2004,Databases,20,4,4
+542,Database System Concepts,Thomas Anderson,OUP Pakistan,2010,Programming,5,4,5
+543,Artificial Intelligence: A Modern Approach,Andrew Ng,OUP Pakistan,2016,Cybersecurity,18,6,2
+544,Software Engineering: A Practitioner's Approach,Thomas Anderson,Oxford,2001,AI,13,9,2
+545,Computer Networks,John Smith,MIT Press,2021,Programming,13,7,5
+546,Modern Operating Systems,Robert Martin,OUP Pakistan,2006,Networking,11,6,5
+547,Discrete Mathematics and Its Applications,Allen Downey,Oxford,2022,Programming,3,10,3
+548,Introduction to Machine Learning,Andrew Ng,OUP Pakistan,2016,AI,3,4,2
+549,Compiler Design: Principles and Practice,Andrew Ng,Springer,2014,Mathematics,2,7,5
+550,Digital Logic and Computer Design,Thomas Anderson,Springer,2002,AI,7,8,1
+551,"Web Technologies: HTML, CSS, and JavaScript",Robert Martin,Springer,2003,Mathematics,20,9,5
+552,Object-Oriented Programming with Java,Andrew Ng,Oxford,2024,Networking,17,7,2
+553,Computer Graphics with OpenGL,James Kurose,OUP Pakistan,2020,Machine Learning,11,4,5
+554,Information Security Principles,Andrew Ng,Cambridge University Press,2013,Programming,18,2,4
+555,Theory of Computation,Robert Martin,OUP Pakistan,2023,Cybersecurity,16,6,4
+556,Cloud Computing Concepts,Andrew Ng,McGraw Hill,2004,IoT,6,10,1
+557,Mobile Application Development,James Kurose,McGraw Hill,2021,Machine Learning,13,2,1
+558,Human Computer Interaction,John Smith,Oxford,2007,Cybersecurity,6,10,2
+559,Big Data Analytics,John Smith,Cambridge University Press,2019,Databases,9,6,1
+560,Distributed Systems,Allen Downey,Springer,2021,Mathematics,14,9,2
+561,Data Structures and Algorithms in Python,Thomas Anderson,Oxford,2024,Networking,2,2,3
+562,Database System Concepts,John Smith,MIT Press,2013,IoT,8,4,2
+563,Artificial Intelligence: A Modern Approach,Thomas Anderson,Oxford,2022,Machine Learning,4,6,4
+564,Software Engineering: A Practitioner's Approach,Thomas Anderson,Cambridge University Press,2019,Networking,7,10,1
+565,Computer Networks,John Smith,Oxford,2011,Cybersecurity,14,3,5
+566,Modern Operating Systems,Robert Martin,McGraw Hill,2023,IoT,3,10,2
+567,Discrete Mathematics and Its Applications,Allen Downey,MIT Press,2005,Databases,2,8,5
+568,Introduction to Machine Learning,Allen Downey,MIT Press,2021,Cybersecurity,3,2,5
+569,Compiler Design: Principles and Practice,Robert Martin,Pearson,2006,Programming,18,4,4
+570,Digital Logic and Computer Design,Robert Martin,Cambridge University Press,2021,Networking,1,6,2
+571,"Web Technologies: HTML, CSS, and JavaScript",James Kurose,MIT Press,2019,Mathematics,5,9,4
+572,Object-Oriented Programming with Java,Andrew Ng,Oxford,2020,Machine Learning,1,9,4
+573,Computer Graphics with OpenGL,John Smith,MIT Press,2015,Mathematics,7,5,3
+574,Information Security Principles,Andrew Ng,Springer,2024,Cybersecurity,5,10,2
+575,Theory of Computation,Mark Lutz,McGraw Hill,2003,Databases,9,2,5
+576,Cloud Computing Concepts,Allen Downey,MIT Press,2001,Machine Learning,20,2,1
+577,Mobile Application Development,James Kurose,Pearson,2007,Databases,20,6,5
+578,Human Computer Interaction,Thomas Anderson,Pearson,2017,IoT,1,3,5
+579,Big Data Analytics,Mark Lutz,MIT Press,2002,Networking,17,7,5
+580,Distributed Systems,John Smith,Oxford,2023,Networking,8,4,3
+581,Data Structures and Algorithms in Python,John Smith,Springer,2010,Cybersecurity,6,5,4
+582,Database System Concepts,Andrew Ng,MIT Press,2009,Cybersecurity,12,3,2
+583,Artificial Intelligence: A Modern Approach,Andrew Ng,Cambridge University Press,2003,Mathematics,17,6,5
+584,Software Engineering: A Practitioner's Approach,James Kurose,Springer,2006,AI,8,2,5
+585,Computer Networks,Mark Lutz,Springer,2017,Machine Learning,13,2,1
+586,Modern Operating Systems,Robert Martin,Springer,2016,Databases,14,6,5
+587,Discrete Mathematics and Its Applications,Mark Lutz,Oxford,2011,Machine Learning,14,8,3
+588,Introduction to Machine Learning,John Smith,Springer,2021,Networking,12,7,1
+589,Compiler Design: Principles and Practice,Robert Martin,McGraw Hill,2002,AI,7,1,5
+590,Digital Logic and Computer Design,Allen Downey,OUP Pakistan,2002,Networking,5,10,4
+591,"Web Technologies: HTML, CSS, and JavaScript",Allen Downey,MIT Press,2000,AI,13,10,1
+592,Object-Oriented Programming with Java,Robert Martin,Oxford,2012,Databases,12,1,4
+593,Computer Graphics with OpenGL,James Kurose,MIT Press,2002,Cybersecurity,15,8,4
+594,Information Security Principles,Mark Lutz,Oxford,2017,AI,5,1,2
+595,Theory of Computation,John Smith,OUP Pakistan,2019,Databases,10,2,4
+596,Cloud Computing Concepts,Robert Martin,MIT Press,2024,Networking,17,2,3
+597,Mobile Application Development,Allen Downey,Springer,2005,Machine Learning,17,9,3
+598,Human Computer Interaction,Thomas Anderson,McGraw Hill,2007,AI,17,6,5
+599,Big Data Analytics,Allen Downey,Springer,2001,AI,14,1,4
+600,Distributed Systems,John Smith,Oxford,2013,IoT,18,10,5
+601,Data Structures and Algorithms in Python,James Kurose,Springer,2004,Networking,16,6,3
+602,Database System Concepts,Thomas Anderson,Cambridge University Press,2019,AI,3,10,3
+603,Artificial Intelligence: A Modern Approach,Allen Downey,Pearson,2004,Cybersecurity,19,6,2
+604,Software Engineering: A Practitioner's Approach,Allen Downey,McGraw Hill,2020,AI,16,1,3
+605,Computer Networks,Robert Martin,Pearson,2017,Machine Learning,17,2,5
+606,Modern Operating Systems,Allen Downey,Pearson,2001,Databases,19,8,1
+607,Discrete Mathematics and Its Applications,James Kurose,Cambridge University Press,2000,Programming,11,1,3
+608,Introduction to Machine Learning,Allen Downey,MIT Press,2004,Networking,20,5,3
+609,Compiler Design: Principles and Practice,John Smith,Oxford,2001,Programming,1,10,4
+610,Digital Logic and Computer Design,James Kurose,Pearson,2014,Programming,13,10,5
+611,"Web Technologies: HTML, CSS, and JavaScript",Thomas Anderson,OUP Pakistan,2010,AI,4,7,1
+612,Object-Oriented Programming with Java,Andrew Ng,Oxford,2004,Databases,13,1,2
+613,Computer Graphics with OpenGL,John Smith,Oxford,2017,Cybersecurity,8,3,5
+614,Information Security Principles,Andrew Ng,Pearson,2002,Databases,1,4,5
+615,Theory of Computation,Andrew Ng,Cambridge University Press,2024,Cybersecurity,6,6,4
+616,Cloud Computing Concepts,Mark Lutz,Pearson,2013,IoT,6,6,2
+617,Mobile Application Development,Andrew Ng,MIT Press,2006,Programming,14,5,3
+618,Human Computer Interaction,John Smith,McGraw Hill,2011,Networking,5,9,2
+619,Big Data Analytics,Allen Downey,McGraw Hill,2004,Networking,2,7,3
+620,Distributed Systems,Robert Martin,Oxford,2010,Networking,8,1,5
+621,Data Structures and Algorithms in Python,Thomas Anderson,Cambridge University Press,2004,IoT,16,3,5
+622,Database System Concepts,Mark Lutz,McGraw Hill,2011,Networking,6,2,1
+623,Artificial Intelligence: A Modern Approach,John Smith,Oxford,2008,AI,11,7,1
+624,Software Engineering: A Practitioner's Approach,John Smith,Oxford,2023,Databases,8,10,4
+625,Computer Networks,Mark Lutz,Springer,2024,Mathematics,16,4,3
+626,Modern Operating Systems,James Kurose,Pearson,2000,AI,8,2,1
+627,Discrete Mathematics and Its Applications,Andrew Ng,Springer,2024,IoT,20,4,5
+628,Introduction to Machine Learning,Robert Martin,OUP Pakistan,2022,Networking,5,8,5
+629,Compiler Design: Principles and Practice,Allen Downey,Cambridge University Press,2007,Networking,15,5,5
+630,Digital Logic and Computer Design,Robert Martin,Oxford,2015,IoT,13,6,3
+631,"Web Technologies: HTML, CSS, and JavaScript",Andrew Ng,Cambridge University Press,2020,Cybersecurity,11,4,2
+632,Object-Oriented Programming with Java,John Smith,OUP Pakistan,2024,Databases,18,5,1
+633,Computer Graphics with OpenGL,Allen Downey,Cambridge University Press,2009,Machine Learning,2,8,3
+634,Information Security Principles,Robert Martin,Cambridge University Press,2007,AI,11,6,3
+635,Theory of Computation,Mark Lutz,Springer,2015,Mathematics,6,2,2
+636,Cloud Computing Concepts,James Kurose,OUP Pakistan,2004,Cybersecurity,10,6,3
+637,Mobile Application Development,Mark Lutz,Pearson,2006,Programming,12,7,5
+638,Human Computer Interaction,Allen Downey,Springer,2004,AI,6,6,3
+639,Big Data Analytics,Andrew Ng,Cambridge University Press,2018,AI,16,4,3
+640,Distributed Systems,Robert Martin,McGraw Hill,2016,Machine Learning,17,3,1
+641,Data Structures and Algorithms in Python,Mark Lutz,Pearson,2024,Programming,18,5,1
+642,Database System Concepts,John Smith,Cambridge University Press,2000,Databases,11,9,2
+643,Artificial Intelligence: A Modern Approach,James Kurose,Pearson,2019,Networking,8,10,2
+644,Software Engineering: A Practitioner's Approach,Allen Downey,MIT Press,2022,Databases,7,1,1
+645,Computer Networks,Andrew Ng,MIT Press,2000,Databases,13,10,2
+646,Modern Operating Systems,Thomas Anderson,Cambridge University Press,2008,AI,4,5,4
+647,Discrete Mathematics and Its Applications,John Smith,OUP Pakistan,2017,Mathematics,1,8,2
+648,Introduction to Machine Learning,James Kurose,McGraw Hill,2006,Programming,12,10,1
+649,Compiler Design: Principles and Practice,James Kurose,Oxford,2021,Cybersecurity,15,4,3
+650,Digital Logic and Computer Design,James Kurose,Springer,2015,IoT,14,2,5
+651,"Web Technologies: HTML, CSS, and JavaScript",John Smith,Cambridge University Press,2024,Networking,7,5,5
+652,Object-Oriented Programming with Java,Allen Downey,Springer,2000,Cybersecurity,7,10,2
+653,Computer Graphics with OpenGL,Andrew Ng,OUP Pakistan,2008,Cybersecurity,11,5,2
+654,Information Security Principles,Thomas Anderson,Oxford,2010,Machine Learning,6,4,1
+655,Theory of Computation,James Kurose,OUP Pakistan,2001,Programming,8,10,3
+656,Cloud Computing Concepts,Mark Lutz,OUP Pakistan,2002,Databases,3,7,2
+657,Mobile Application Development,Allen Downey,McGraw Hill,2012,Networking,7,1,1
+658,Human Computer Interaction,Andrew Ng,Cambridge University Press,2000,Databases,17,10,3
+659,Big Data Analytics,Andrew Ng,Springer,2015,AI,19,4,4
+660,Distributed Systems,Allen Downey,Pearson,2001,Machine Learning,5,5,4
+661,Data Structures and Algorithms in Python,Thomas Anderson,Pearson,2001,IoT,7,5,3
+662,Database System Concepts,Thomas Anderson,Oxford,2012,IoT,11,8,4
+663,Artificial Intelligence: A Modern Approach,Thomas Anderson,Oxford,2022,Programming,17,8,2
+664,Software Engineering: A Practitioner's Approach,John Smith,Springer,2023,AI,12,7,1
+665,Computer Networks,Allen Downey,Pearson,2022,Databases,6,2,5
+666,Modern Operating Systems,James Kurose,Pearson,2017,Cybersecurity,14,3,4
+667,Discrete Mathematics and Its Applications,Allen Downey,Oxford,2010,Mathematics,2,9,4
+668,Introduction to Machine Learning,Robert Martin,Springer,2019,Cybersecurity,2,7,4
+669,Compiler Design: Principles and Practice,Allen Downey,Oxford,2003,Mathematics,6,9,2
+670,Digital Logic and Computer Design,Allen Downey,Pearson,2013,IoT,12,5,2
+671,"Web Technologies: HTML, CSS, and JavaScript",John Smith,MIT Press,2006,Mathematics,1,6,1
+672,Object-Oriented Programming with Java,Robert Martin,Pearson,2012,Databases,12,4,3
+673,Computer Graphics with OpenGL,Allen Downey,Pearson,2009,IoT,20,10,2
+674,Information Security Principles,John Smith,Springer,2005,IoT,19,7,2
+675,Theory of Computation,James Kurose,Springer,2013,Mathematics,6,7,4
+676,Cloud Computing Concepts,Robert Martin,OUP Pakistan,2016,Programming,5,5,3
+677,Mobile Application Development,Thomas Anderson,OUP Pakistan,2019,IoT,8,5,2
+678,Human Computer Interaction,Andrew Ng,MIT Press,2006,Programming,15,5,1
+679,Big Data Analytics,Robert Martin,MIT Press,2001,Programming,6,4,3
+680,Distributed Systems,James Kurose,Pearson,2021,Machine Learning,5,8,2
+681,Data Structures and Algorithms in Python,John Smith,Pearson,2010,Machine Learning,7,5,3
+682,Database System Concepts,John Smith,OUP Pakistan,2005,Networking,2,7,5
+683,Artificial Intelligence: A Modern Approach,Andrew Ng,Springer,2022,Networking,4,7,4
+684,Software Engineering: A Practitioner's Approach,Robert Martin,Oxford,2005,Databases,1,8,1
+685,Computer Networks,Allen Downey,MIT Press,2019,Programming,14,4,3
+686,Modern Operating Systems,John Smith,Oxford,2014,IoT,3,9,5
+687,Discrete Mathematics and Its Applications,John Smith,McGraw Hill,2016,Networking,2,2,3
+688,Introduction to Machine Learning,Robert Martin,MIT Press,2004,Programming,4,10,3
+689,Compiler Design: Principles and Practice,Thomas Anderson,Cambridge University Press,2018,Machine Learning,17,3,2
+690,Digital Logic and Computer Design,Thomas Anderson,Oxford,2020,Cybersecurity,7,7,4
+691,"Web Technologies: HTML, CSS, and JavaScript",Allen Downey,OUP Pakistan,2020,Mathematics,5,10,4
+692,Object-Oriented Programming with Java,Andrew Ng,OUP Pakistan,2008,IoT,11,7,2
+693,Computer Graphics with OpenGL,Andrew Ng,MIT Press,2002,Mathematics,11,7,4
+694,Information Security Principles,Mark Lutz,Cambridge University Press,2017,Cybersecurity,14,6,1
+695,Theory of Computation,Robert Martin,Pearson,2010,IoT,8,7,2
+696,Cloud Computing Concepts,James Kurose,MIT Press,2016,Databases,17,2,5
+697,Mobile Application Development,Andrew Ng,MIT Press,2016,Programming,5,7,2
+698,Human Computer Interaction,Robert Martin,Springer,2009,Mathematics,15,4,5
+699,Big Data Analytics,Thomas Anderson,Pearson,2012,Databases,8,9,2
+700,Distributed Systems,Andrew Ng,Springer,2012,Databases,17,7,1
+701,Data Structures and Algorithms in Python,James Kurose,Springer,2020,Databases,2,9,4
+702,Database System Concepts,Mark Lutz,Cambridge University Press,2007,Databases,8,9,5
+703,Artificial Intelligence: A Modern Approach,Andrew Ng,Springer,2008,Programming,13,1,1
+704,Software Engineering: A Practitioner's Approach,John Smith,OUP Pakistan,2023,Networking,9,2,4
+705,Computer Networks,Thomas Anderson,Cambridge University Press,2010,Machine Learning,13,3,5
+706,Modern Operating Systems,John Smith,Cambridge University Press,2006,Machine Learning,4,10,1
+707,Discrete Mathematics and Its Applications,Allen Downey,Cambridge University Press,2010,Mathematics,13,7,1
+708,Introduction to Machine Learning,Andrew Ng,Cambridge University Press,2003,Programming,2,3,5
+709,Compiler Design: Principles and Practice,Allen Downey,Pearson,2017,IoT,11,2,2
+710,Digital Logic and Computer Design,Allen Downey,MIT Press,2005,AI,15,9,4
+711,"Web Technologies: HTML, CSS, and JavaScript",Thomas Anderson,McGraw Hill,2003,Mathematics,16,5,5
+712,Object-Oriented Programming with Java,Thomas Anderson,Springer,2018,IoT,17,2,3
+713,Computer Graphics with OpenGL,James Kurose,Springer,2022,Machine Learning,19,10,4
+714,Information Security Principles,Mark Lutz,MIT Press,2017,IoT,1,1,2
+715,Theory of Computation,Mark Lutz,Oxford,2017,Machine Learning,13,5,1
+716,Cloud Computing Concepts,Allen Downey,Springer,2001,Databases,17,9,3
+717,Mobile Application Development,James Kurose,McGraw Hill,2002,Cybersecurity,9,7,1
+718,Human Computer Interaction,Mark Lutz,Cambridge University Press,2005,Cybersecurity,18,6,1
+719,Big Data Analytics,Allen Downey,MIT Press,2018,Cybersecurity,7,2,1
+720,Distributed Systems,James Kurose,Springer,2015,IoT,2,1,2
+721,Data Structures and Algorithms in Python,Mark Lutz,Cambridge University Press,2003,Networking,19,7,2
+722,Database System Concepts,Mark Lutz,Oxford,2002,IoT,10,7,3
+723,Artificial Intelligence: A Modern Approach,Robert Martin,Oxford,2023,Cybersecurity,10,10,1
+724,Software Engineering: A Practitioner's Approach,Thomas Anderson,OUP Pakistan,2010,Mathematics,9,10,2
+725,Computer Networks,James Kurose,Oxford,2022,AI,11,4,4
+726,Modern Operating Systems,James Kurose,OUP Pakistan,2009,Databases,16,3,2
+727,Discrete Mathematics and Its Applications,Robert Martin,OUP Pakistan,2005,AI,17,7,4
+728,Introduction to Machine Learning,Mark Lutz,MIT Press,2013,Programming,8,7,1
+729,Compiler Design: Principles and Practice,Mark Lutz,Oxford,2000,IoT,17,8,2
+730,Digital Logic and Computer Design,John Smith,Cambridge University Press,2019,AI,7,1,2
+731,"Web Technologies: HTML, CSS, and JavaScript",Robert Martin,Pearson,2018,Databases,9,9,4
+732,Object-Oriented Programming with Java,James Kurose,McGraw Hill,2024,Programming,17,5,2
+733,Computer Graphics with OpenGL,Robert Martin,McGraw Hill,2005,Programming,6,10,3
+734,Information Security Principles,Andrew Ng,Cambridge University Press,2021,AI,8,5,2
+735,Theory of Computation,John Smith,OUP Pakistan,2011,AI,15,10,3
+736,Cloud Computing Concepts,John Smith,Pearson,2016,Databases,12,7,1
+737,Mobile Application Development,James Kurose,Pearson,2002,Networking,16,10,1
+738,Human Computer Interaction,Mark Lutz,Pearson,2022,Programming,3,2,4
+739,Big Data Analytics,Andrew Ng,Cambridge University Press,2019,Programming,18,6,4
+740,Distributed Systems,Mark Lutz,McGraw Hill,2009,Programming,2,10,3
+741,Data Structures and Algorithms in Python,John Smith,Pearson,2020,Programming,4,5,4
+742,Database System Concepts,Thomas Anderson,Oxford,2010,Machine Learning,3,10,1
+743,Artificial Intelligence: A Modern Approach,John Smith,Pearson,2014,Mathematics,5,6,2
+744,Software Engineering: A Practitioner's Approach,Thomas Anderson,Oxford,2004,Cybersecurity,17,7,4
+745,Computer Networks,John Smith,McGraw Hill,2014,Programming,9,7,5
+746,Modern Operating Systems,Andrew Ng,Oxford,2015,Programming,1,5,3
+747,Discrete Mathematics and Its Applications,Andrew Ng,Cambridge University Press,2024,Databases,15,5,4
+748,Introduction to Machine Learning,James Kurose,MIT Press,2019,IoT,5,1,4
+749,Compiler Design: Principles and Practice,Thomas Anderson,McGraw Hill,2017,AI,20,9,1
+750,Digital Logic and Computer Design,Andrew Ng,Pearson,2010,Mathematics,3,10,2
+751,"Web Technologies: HTML, CSS, and JavaScript",Andrew Ng,OUP Pakistan,2016,Networking,12,8,1
+752,Object-Oriented Programming with Java,Thomas Anderson,MIT Press,2023,Programming,6,2,3
+753,Computer Graphics with OpenGL,Thomas Anderson,Springer,2016,Networking,5,7,5
+754,Information Security Principles,Allen Downey,OUP Pakistan,2013,Networking,6,9,4
+755,Theory of Computation,James Kurose,McGraw Hill,2004,IoT,18,9,3
+756,Cloud Computing Concepts,Thomas Anderson,MIT Press,2017,Cybersecurity,14,7,1
+757,Mobile Application Development,Robert Martin,Pearson,2003,Databases,18,2,4
+758,Human Computer Interaction,Mark Lutz,Pearson,2016,Mathematics,16,2,4
+759,Big Data Analytics,Thomas Anderson,Oxford,2010,AI,5,5,3
+760,Distributed Systems,James Kurose,McGraw Hill,2012,Networking,19,1,4
+761,Data Structures and Algorithms in Python,Robert Martin,MIT Press,2007,Networking,16,6,1
+762,Database System Concepts,James Kurose,MIT Press,2009,Databases,16,8,1
+763,Artificial Intelligence: A Modern Approach,James Kurose,Pearson,2006,Databases,2,5,4
+764,Software Engineering: A Practitioner's Approach,Thomas Anderson,MIT Press,2010,Machine Learning,1,7,3
+765,Computer Networks,Mark Lutz,OUP Pakistan,2003,Mathematics,16,2,3
+766,Modern Operating Systems,Robert Martin,Pearson,2005,IoT,20,8,1
+767,Discrete Mathematics and Its Applications,Allen Downey,OUP Pakistan,2014,IoT,1,9,4
+768,Introduction to Machine Learning,Allen Downey,Springer,2014,IoT,13,10,3
+769,Compiler Design: Principles and Practice,James Kurose,MIT Press,2016,Cybersecurity,12,7,2
+770,Digital Logic and Computer Design,Robert Martin,MIT Press,2003,Networking,1,6,4
+771,"Web Technologies: HTML, CSS, and JavaScript",Thomas Anderson,OUP Pakistan,2021,Machine Learning,13,8,5
+772,Object-Oriented Programming with Java,Thomas Anderson,Oxford,2018,Mathematics,10,1,4
+773,Computer Graphics with OpenGL,Thomas Anderson,MIT Press,2005,AI,13,8,3
+774,Information Security Principles,Thomas Anderson,Springer,2020,Databases,3,8,5
+775,Theory of Computation,Mark Lutz,Cambridge University Press,2005,Databases,7,5,5
+776,Cloud Computing Concepts,Allen Downey,MIT Press,2016,Networking,8,1,5
+777,Mobile Application Development,Andrew Ng,Oxford,2001,Cybersecurity,11,6,1
+778,Human Computer Interaction,Thomas Anderson,MIT Press,2021,Programming,2,8,1
+779,Big Data Analytics,Robert Martin,McGraw Hill,2019,AI,2,6,4
+780,Distributed Systems,Andrew Ng,Springer,2021,Cybersecurity,12,6,1
+781,Data Structures and Algorithms in Python,John Smith,Springer,2006,Databases,10,9,1
+782,Database System Concepts,James Kurose,Oxford,2021,Mathematics,16,9,1
+783,Artificial Intelligence: A Modern Approach,James Kurose,Pearson,2008,IoT,13,6,4
+784,Software Engineering: A Practitioner's Approach,James Kurose,OUP Pakistan,2016,Cybersecurity,19,1,4
+785,Computer Networks,Andrew Ng,MIT Press,2013,Databases,17,10,2
+786,Modern Operating Systems,Robert Martin,MIT Press,2017,Machine Learning,15,4,4
+787,Discrete Mathematics and Its Applications,Robert Martin,MIT Press,2023,AI,4,1,1
+788,Introduction to Machine Learning,Robert Martin,OUP Pakistan,2015,IoT,4,3,4
+789,Compiler Design: Principles and Practice,Andrew Ng,OUP Pakistan,2000,Databases,2,3,2
+790,Digital Logic and Computer Design,Robert Martin,Pearson,2015,Machine Learning,9,5,1
+791,"Web Technologies: HTML, CSS, and JavaScript",Robert Martin,Springer,2015,Machine Learning,19,5,4
+792,Object-Oriented Programming with Java,Mark Lutz,Cambridge University Press,2005,Machine Learning,10,2,5
+793,Computer Graphics with OpenGL,Allen Downey,Pearson,2017,Cybersecurity,5,6,5
+794,Information Security Principles,James Kurose,Oxford,2012,Cybersecurity,12,5,1
+795,Theory of Computation,Robert Martin,OUP Pakistan,2017,Mathematics,19,3,3
+796,Cloud Computing Concepts,Robert Martin,Cambridge University Press,2005,Databases,6,1,5
+797,Mobile Application Development,Thomas Anderson,Springer,2022,Cybersecurity,10,3,3
+798,Human Computer Interaction,John Smith,Cambridge University Press,2019,Databases,10,6,4
+799,Big Data Analytics,Allen Downey,OUP Pakistan,2024,Networking,9,5,1
+800,Distributed Systems,Robert Martin,Pearson,2006,Networking,18,9,5
+801,Data Structures and Algorithms in Python,Robert Martin,MIT Press,2006,Mathematics,6,5,4
+802,Database System Concepts,Andrew Ng,Pearson,2022,Databases,2,1,5
+803,Artificial Intelligence: A Modern Approach,James Kurose,OUP Pakistan,2017,AI,17,2,2
+804,Software Engineering: A Practitioner's Approach,Allen Downey,Cambridge University Press,2007,Mathematics,19,1,4
+805,Computer Networks,Andrew Ng,Springer,2010,Mathematics,13,3,4
+806,Modern Operating Systems,Allen Downey,Cambridge University Press,2007,Programming,10,1,5
+807,Discrete Mathematics and Its Applications,John Smith,MIT Press,2018,Databases,10,4,3
+808,Introduction to Machine Learning,Thomas Anderson,Cambridge University Press,2023,AI,13,2,2
+809,Compiler Design: Principles and Practice,Mark Lutz,Springer,2002,AI,15,6,3
+810,Digital Logic and Computer Design,Allen Downey,Oxford,2010,Mathematics,4,5,1
+811,"Web Technologies: HTML, CSS, and JavaScript",Robert Martin,OUP Pakistan,2010,Mathematics,14,4,2
+812,Object-Oriented Programming with Java,Thomas Anderson,Oxford,2004,Mathematics,5,3,1
+813,Computer Graphics with OpenGL,Mark Lutz,Oxford,2007,IoT,13,9,4
+814,Information Security Principles,James Kurose,OUP Pakistan,2006,Mathematics,8,2,4
+815,Theory of Computation,Andrew Ng,Springer,2020,IoT,10,10,3
+816,Cloud Computing Concepts,Robert Martin,MIT Press,2016,Databases,11,3,2
+817,Mobile Application Development,Thomas Anderson,Springer,2004,Machine Learning,11,10,2
+818,Human Computer Interaction,Allen Downey,Oxford,2004,AI,10,10,4
+819,Big Data Analytics,Allen Downey,Pearson,2022,Cybersecurity,13,6,3
+820,Distributed Systems,John Smith,OUP Pakistan,2023,Programming,11,10,1
+821,Data Structures and Algorithms in Python,Andrew Ng,Oxford,2006,Programming,13,3,3
+822,Database System Concepts,Thomas Anderson,Oxford,2020,Networking,8,8,2
+823,Artificial Intelligence: A Modern Approach,James Kurose,Pearson,2001,AI,10,2,4
+824,Software Engineering: A Practitioner's Approach,Allen Downey,Pearson,2010,Databases,6,10,5
+825,Computer Networks,John Smith,OUP Pakistan,2013,Networking,11,8,1
+826,Modern Operating Systems,Thomas Anderson,Pearson,2010,Databases,14,4,3
+827,Discrete Mathematics and Its Applications,John Smith,Springer,2024,Networking,9,8,2
+828,Introduction to Machine Learning,Robert Martin,McGraw Hill,2010,IoT,13,4,2
+829,Compiler Design: Principles and Practice,Andrew Ng,Oxford,2024,AI,7,4,3
+830,Digital Logic and Computer Design,John Smith,OUP Pakistan,2002,IoT,18,4,4
+831,"Web Technologies: HTML, CSS, and JavaScript",Allen Downey,Springer,2020,Networking,19,10,2
+832,Object-Oriented Programming with Java,Thomas Anderson,OUP Pakistan,2019,Databases,12,2,1
+833,Computer Graphics with OpenGL,Robert Martin,Springer,2003,Machine Learning,1,5,1
+834,Information Security Principles,Allen Downey,Oxford,2019,IoT,20,8,4
+835,Theory of Computation,Andrew Ng,Cambridge University Press,2003,AI,2,3,4
+836,Cloud Computing Concepts,James Kurose,Springer,2010,Machine Learning,2,3,2
+837,Mobile Application Development,Mark Lutz,Springer,2018,AI,3,5,1
+838,Human Computer Interaction,John Smith,McGraw Hill,2016,Databases,3,7,5
+839,Big Data Analytics,James Kurose,MIT Press,2015,AI,3,7,3
+840,Distributed Systems,Robert Martin,Pearson,2004,Programming,9,6,2
+841,Data Structures and Algorithms in Python,Robert Martin,Pearson,2011,Programming,20,3,1
+842,Database System Concepts,Robert Martin,OUP Pakistan,2016,IoT,5,9,3
+843,Artificial Intelligence: A Modern Approach,Allen Downey,Pearson,2008,AI,7,8,1
+844,Software Engineering: A Practitioner's Approach,Mark Lutz,Springer,2024,Databases,2,9,3
+845,Computer Networks,Mark Lutz,OUP Pakistan,2009,Machine Learning,7,10,5
+846,Modern Operating Systems,Thomas Anderson,OUP Pakistan,2002,Programming,9,8,2
+847,Discrete Mathematics and Its Applications,Allen Downey,OUP Pakistan,2014,Networking,8,8,2
+848,Introduction to Machine Learning,Andrew Ng,Springer,2010,Programming,20,7,2
+849,Compiler Design: Principles and Practice,Thomas Anderson,Pearson,2009,Programming,7,3,4
+850,Digital Logic and Computer Design,James Kurose,MIT Press,2012,Machine Learning,18,10,1
+851,"Web Technologies: HTML, CSS, and JavaScript",James Kurose,Oxford,2009,IoT,3,8,1
+852,Object-Oriented Programming with Java,Mark Lutz,Cambridge University Press,2023,IoT,11,3,2
+853,Computer Graphics with OpenGL,Robert Martin,Springer,2022,Programming,4,10,3
+854,Information Security Principles,Robert Martin,Pearson,2019,Mathematics,4,6,2
+855,Theory of Computation,Thomas Anderson,Springer,2004,Databases,3,9,2
+856,Cloud Computing Concepts,James Kurose,Pearson,2013,IoT,16,8,2
+857,Mobile Application Development,Mark Lutz,Springer,2006,Mathematics,5,3,4
+858,Human Computer Interaction,Thomas Anderson,MIT Press,2014,Databases,19,5,1
+859,Big Data Analytics,James Kurose,OUP Pakistan,2014,IoT,10,1,5
+860,Distributed Systems,Mark Lutz,OUP Pakistan,2000,IoT,19,3,4
+861,Data Structures and Algorithms in Python,James Kurose,MIT Press,2011,Machine Learning,1,7,2
+862,Database System Concepts,Mark Lutz,OUP Pakistan,2016,Machine Learning,7,2,3
+863,Artificial Intelligence: A Modern Approach,John Smith,MIT Press,2001,Mathematics,1,2,3
+864,Software Engineering: A Practitioner's Approach,Thomas Anderson,Springer,2013,Programming,4,6,3
+865,Computer Networks,Thomas Anderson,Oxford,2020,Networking,7,4,5
+866,Modern Operating Systems,Mark Lutz,MIT Press,2007,Networking,1,6,5
+867,Discrete Mathematics and Its Applications,Robert Martin,Pearson,2015,Databases,12,5,4
+868,Introduction to Machine Learning,Robert Martin,MIT Press,2013,Programming,20,9,2
+869,Compiler Design: Principles and Practice,Mark Lutz,MIT Press,2014,IoT,11,5,5
+870,Digital Logic and Computer Design,James Kurose,Pearson,2017,Databases,10,1,5
+871,"Web Technologies: HTML, CSS, and JavaScript",Mark Lutz,Cambridge University Press,2014,Programming,16,3,5
+872,Object-Oriented Programming with Java,Andrew Ng,McGraw Hill,2022,AI,3,3,2
+873,Computer Graphics with OpenGL,Robert Martin,OUP Pakistan,2002,Machine Learning,5,6,1
+874,Information Security Principles,James Kurose,McGraw Hill,2014,AI,9,5,1
+875,Theory of Computation,Andrew Ng,Pearson,2009,IoT,20,7,3
+876,Cloud Computing Concepts,Robert Martin,MIT Press,2015,Machine Learning,19,4,2
+877,Mobile Application Development,James Kurose,Oxford,2014,Programming,14,9,5
+878,Human Computer Interaction,Robert Martin,McGraw Hill,2001,IoT,3,4,5
+879,Big Data Analytics,Thomas Anderson,McGraw Hill,2007,AI,20,1,5
+880,Distributed Systems,James Kurose,Cambridge University Press,2018,Cybersecurity,4,4,5
+881,Data Structures and Algorithms in Python,James Kurose,OUP Pakistan,2005,Databases,13,8,1
+882,Database System Concepts,Allen Downey,OUP Pakistan,2008,Mathematics,3,4,3
+883,Artificial Intelligence: A Modern Approach,Thomas Anderson,MIT Press,2013,Cybersecurity,4,1,1
+884,Software Engineering: A Practitioner's Approach,John Smith,Cambridge University Press,2010,Programming,13,3,2
+885,Computer Networks,Robert Martin,OUP Pakistan,2023,Databases,2,7,4
+886,Modern Operating Systems,Mark Lutz,Cambridge University Press,2021,Programming,18,3,5
+887,Discrete Mathematics and Its Applications,Allen Downey,Springer,2008,Databases,14,6,3
+888,Introduction to Machine Learning,John Smith,Pearson,2020,Mathematics,15,9,5
+889,Compiler Design: Principles and Practice,Thomas Anderson,McGraw Hill,2019,Machine Learning,18,10,2
+890,Digital Logic and Computer Design,Allen Downey,Pearson,2014,Mathematics,7,9,3
+891,"Web Technologies: HTML, CSS, and JavaScript",Mark Lutz,Oxford,2009,Programming,18,2,5
+892,Object-Oriented Programming with Java,Thomas Anderson,MIT Press,2021,IoT,4,3,1
+893,Computer Graphics with OpenGL,Thomas Anderson,Cambridge University Press,2006,Networking,3,6,4
+894,Information Security Principles,Allen Downey,Oxford,2019,Programming,18,6,5
+895,Theory of Computation,Thomas Anderson,McGraw Hill,2007,Networking,15,10,1
+896,Cloud Computing Concepts,James Kurose,McGraw Hill,2012,AI,15,6,5
+897,Mobile Application Development,Andrew Ng,MIT Press,2024,Databases,3,2,3
+898,Human Computer Interaction,Thomas Anderson,OUP Pakistan,2016,Mathematics,10,7,4
+899,Big Data Analytics,Andrew Ng,Springer,2001,Cybersecurity,12,8,2
+900,Distributed Systems,Mark Lutz,McGraw Hill,2007,Networking,17,4,1
+901,Data Structures and Algorithms in Python,James Kurose,OUP Pakistan,2021,Machine Learning,9,2,3
+902,Database System Concepts,Allen Downey,Cambridge University Press,2004,Machine Learning,5,1,5
+903,Artificial Intelligence: A Modern Approach,Andrew Ng,MIT Press,2004,Programming,4,4,3
+904,Software Engineering: A Practitioner's Approach,Andrew Ng,Oxford,2021,Mathematics,18,4,2
+905,Computer Networks,James Kurose,Springer,2001,AI,10,8,5
+906,Modern Operating Systems,John Smith,Pearson,2024,Programming,5,4,4
+907,Discrete Mathematics and Its Applications,Robert Martin,OUP Pakistan,2004,Networking,20,5,1
+908,Introduction to Machine Learning,Allen Downey,McGraw Hill,2005,Networking,7,3,5
+909,Compiler Design: Principles and Practice,John Smith,Oxford,2018,Mathematics,1,5,5
+910,Digital Logic and Computer Design,Andrew Ng,McGraw Hill,2008,IoT,15,5,5
+911,"Web Technologies: HTML, CSS, and JavaScript",Allen Downey,OUP Pakistan,2017,Mathematics,6,5,2
+912,Object-Oriented Programming with Java,Allen Downey,McGraw Hill,2011,Networking,7,5,3
+913,Computer Graphics with OpenGL,James Kurose,Oxford,2023,Cybersecurity,9,10,1
+914,Information Security Principles,Andrew Ng,McGraw Hill,2017,IoT,4,4,2
+915,Theory of Computation,Thomas Anderson,Oxford,2008,Programming,13,8,4
+916,Cloud Computing Concepts,Mark Lutz,Pearson,2015,Databases,1,8,4
+917,Mobile Application Development,John Smith,McGraw Hill,2005,AI,14,7,2
+918,Human Computer Interaction,Mark Lutz,Oxford,2003,Machine Learning,15,10,5
+919,Big Data Analytics,Robert Martin,McGraw Hill,2022,Mathematics,10,10,1
+920,Distributed Systems,James Kurose,Oxford,2009,Machine Learning,2,1,2
+921,Data Structures and Algorithms in Python,Robert Martin,McGraw Hill,2012,Cybersecurity,12,8,5
+922,Database System Concepts,Andrew Ng,OUP Pakistan,2012,Mathematics,12,1,1
+923,Artificial Intelligence: A Modern Approach,Thomas Anderson,Cambridge University Press,2020,Machine Learning,6,10,4
+924,Software Engineering: A Practitioner's Approach,Allen Downey,OUP Pakistan,2003,Mathematics,6,4,1
+925,Computer Networks,Thomas Anderson,MIT Press,2022,Machine Learning,12,5,4
+926,Modern Operating Systems,Allen Downey,OUP Pakistan,2008,AI,18,1,2
+927,Discrete Mathematics and Its Applications,Thomas Anderson,Springer,2022,Cybersecurity,14,6,1
+928,Introduction to Machine Learning,John Smith,MIT Press,2007,Databases,5,4,4
+929,Compiler Design: Principles and Practice,Allen Downey,Pearson,2006,Networking,2,7,5
+930,Digital Logic and Computer Design,James Kurose,MIT Press,2020,Networking,10,2,5
+931,"Web Technologies: HTML, CSS, and JavaScript",John Smith,McGraw Hill,2024,Databases,2,6,1
+932,Object-Oriented Programming with Java,Andrew Ng,MIT Press,2003,Machine Learning,19,5,2
+933,Computer Graphics with OpenGL,Mark Lutz,MIT Press,2000,Mathematics,15,1,5
+934,Information Security Principles,John Smith,Oxford,2012,IoT,9,4,5
+935,Theory of Computation,Robert Martin,Cambridge University Press,2000,Networking,5,4,5
+936,Cloud Computing Concepts,John Smith,MIT Press,2019,Mathematics,6,2,2
+937,Mobile Application Development,Allen Downey,McGraw Hill,2024,AI,14,2,5
+938,Human Computer Interaction,Mark Lutz,Springer,2006,Networking,13,7,2
+939,Big Data Analytics,John Smith,OUP Pakistan,2006,Cybersecurity,6,10,3
+940,Distributed Systems,Allen Downey,Springer,2009,Mathematics,7,8,5
+941,Data Structures and Algorithms in Python,Andrew Ng,McGraw Hill,2014,AI,3,5,5
+942,Database System Concepts,James Kurose,Pearson,2022,Cybersecurity,2,10,3
+943,Artificial Intelligence: A Modern Approach,James Kurose,McGraw Hill,2021,Networking,5,4,5
+944,Software Engineering: A Practitioner's Approach,John Smith,MIT Press,2007,Cybersecurity,5,2,2
+945,Computer Networks,John Smith,McGraw Hill,2023,IoT,15,10,3
+946,Modern Operating Systems,Robert Martin,Springer,2015,Cybersecurity,14,7,2
+947,Discrete Mathematics and Its Applications,Andrew Ng,McGraw Hill,2018,AI,16,6,2
+948,Introduction to Machine Learning,Robert Martin,Pearson,2009,Programming,19,1,4
+949,Compiler Design: Principles and Practice,Robert Martin,OUP Pakistan,2004,Programming,16,2,3
+950,Digital Logic and Computer Design,John Smith,Cambridge University Press,2004,AI,17,6,5
+951,"Web Technologies: HTML, CSS, and JavaScript",Robert Martin,MIT Press,2011,IoT,11,1,4
+952,Object-Oriented Programming with Java,James Kurose,McGraw Hill,2016,Databases,20,4,4
+953,Computer Graphics with OpenGL,Allen Downey,McGraw Hill,2005,Databases,7,3,1
+954,Information Security Principles,James Kurose,MIT Press,2015,Programming,14,6,4
+955,Theory of Computation,James Kurose,MIT Press,2011,Databases,8,1,3
+956,Cloud Computing Concepts,James Kurose,Springer,2003,Machine Learning,13,10,4
+957,Mobile Application Development,John Smith,OUP Pakistan,2005,Databases,7,6,5
+958,Human Computer Interaction,Andrew Ng,Oxford,2019,IoT,18,1,4
+959,Big Data Analytics,Thomas Anderson,Oxford,2016,Databases,12,5,5
+960,Distributed Systems,James Kurose,Springer,2009,Programming,8,8,2
+961,Data Structures and Algorithms in Python,Mark Lutz,Pearson,2011,Networking,19,5,3
+962,Database System Concepts,Robert Martin,Cambridge University Press,2005,Mathematics,6,3,4
+963,Artificial Intelligence: A Modern Approach,Mark Lutz,Pearson,2013,AI,3,4,1
+964,Software Engineering: A Practitioner's Approach,James Kurose,Springer,2006,Networking,5,8,5
+965,Computer Networks,Thomas Anderson,OUP Pakistan,2019,Networking,10,4,2
+966,Modern Operating Systems,John Smith,MIT Press,2016,Mathematics,7,9,1
+967,Discrete Mathematics and Its Applications,Allen Downey,Oxford,2013,Databases,5,5,3
+968,Introduction to Machine Learning,John Smith,McGraw Hill,2016,Programming,5,2,5
+969,Compiler Design: Principles and Practice,James Kurose,MIT Press,2000,Machine Learning,2,6,1
+970,Digital Logic and Computer Design,James Kurose,McGraw Hill,2007,Databases,2,10,3
+971,"Web Technologies: HTML, CSS, and JavaScript",Robert Martin,Cambridge University Press,2000,AI,20,7,1
+972,Object-Oriented Programming with Java,John Smith,MIT Press,2009,Networking,1,1,2
+973,Computer Graphics with OpenGL,Andrew Ng,Cambridge University Press,2019,AI,8,10,1
+974,Information Security Principles,James Kurose,Springer,2014,AI,6,3,3
+975,Theory of Computation,Robert Martin,OUP Pakistan,2018,Mathematics,11,4,4
+976,Cloud Computing Concepts,John Smith,OUP Pakistan,2006,Cybersecurity,9,2,5
+977,Mobile Application Development,Andrew Ng,Springer,2022,Databases,7,3,1
+978,Human Computer Interaction,Robert Martin,OUP Pakistan,2019,Databases,9,8,3
+979,Big Data Analytics,Thomas Anderson,MIT Press,2024,AI,11,1,1
+980,Distributed Systems,Mark Lutz,Cambridge University Press,2007,IoT,9,1,4
+981,Data Structures and Algorithms in Python,Thomas Anderson,Springer,2008,Databases,5,8,2
+982,Database System Concepts,Mark Lutz,MIT Press,2016,Databases,8,2,1
+983,Artificial Intelligence: A Modern Approach,John Smith,Pearson,2006,Programming,1,8,3
+984,Software Engineering: A Practitioner's Approach,Thomas Anderson,Springer,2006,Machine Learning,3,6,3
+985,Computer Networks,Robert Martin,Springer,2003,Machine Learning,9,4,3
+986,Modern Operating Systems,James Kurose,Oxford,2010,IoT,10,10,1
+987,Discrete Mathematics and Its Applications,Mark Lutz,MIT Press,2018,Machine Learning,20,2,1
+988,Introduction to Machine Learning,Andrew Ng,Pearson,2014,Mathematics,11,3,2
+989,Compiler Design: Principles and Practice,Andrew Ng,Pearson,2008,Networking,16,7,5
+990,Digital Logic and Computer Design,Allen Downey,MIT Press,2012,Mathematics,12,8,2
+991,"Web Technologies: HTML, CSS, and JavaScript",Mark Lutz,Oxford,2011,Databases,7,7,2
+992,Object-Oriented Programming with Java,Mark Lutz,OUP Pakistan,2018,Machine Learning,11,3,5
+993,Computer Graphics with OpenGL,John Smith,Oxford,2020,Databases,18,7,2
+994,Information Security Principles,Thomas Anderson,McGraw Hill,2008,AI,19,2,2
+995,Theory of Computation,Andrew Ng,McGraw Hill,2024,Databases,20,6,1
+996,Cloud Computing Concepts,Mark Lutz,Cambridge University Press,2007,Machine Learning,14,9,1
+997,Mobile Application Development,Andrew Ng,Springer,2009,Cybersecurity,13,6,3
+998,Human Computer Interaction,Mark Lutz,Pearson,2003,AI,12,1,5
+999,Big Data Analytics,Andrew Ng,Oxford,2006,Databases,14,2,2
+1000,Distributed Systems,Thomas Anderson,Oxford,2022,Cybersecurity,1,5,4

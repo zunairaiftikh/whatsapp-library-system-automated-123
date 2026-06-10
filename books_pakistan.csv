@@ -1,0 +1,1001 @@
+id,title,author,publisher,year,category,rack_no,shelf_no,quantity
+1,Book on Databases #1,John Smith,Springer,2003,IoT,8,9,4
+2,Book on Programming #2,John Smith,MIT Press,2004,Programming,8,6,4
+3,Book on AI #3,James Kurose,Springer,2014,Networking,17,1,5
+4,Book on Programming #4,Allen Downey,MIT Press,2002,IoT,18,7,1
+5,Book on AI #5,Andrew Ng,Pearson,2009,Networking,19,6,5
+6,Book on Programming #6,Robert Martin,MIT Press,2014,Machine Learning,20,2,5
+7,Book on Mathematics #7,Andrew Ng,Oxford,2014,Programming,19,6,3
+8,Book on Databases #8,John Smith,Cambridge University Press,2007,IoT,15,2,1
+9,Book on Machine Learning #9,Mark Lutz,OUP Pakistan,2001,Cybersecurity,3,6,1
+10,Book on Cybersecurity #10,Allen Downey,Cambridge University Press,2023,Mathematics,7,7,4
+11,Book on AI #11,James Kurose,Springer,2023,AI,10,5,3
+12,Book on Networking #12,Robert Martin,Oxford,2011,Machine Learning,15,5,4
+13,Book on Mathematics #13,Andrew Ng,Oxford,2012,Cybersecurity,4,5,3
+14,Book on AI #14,James Kurose,Pearson,2002,Programming,7,7,2
+15,Book on Cybersecurity #15,John Smith,Pearson,2001,IoT,5,9,3
+16,Book on Machine Learning #16,Robert Martin,Pearson,2015,Mathematics,4,10,3
+17,Book on IoT #17,Robert Martin,McGraw Hill,2018,Networking,11,6,3
+18,Book on IoT #18,Robert Martin,McGraw Hill,2005,IoT,20,3,2
+19,Book on Mathematics #19,Mark Lutz,McGraw Hill,2023,Mathematics,10,1,1
+20,Book on Programming #20,Allen Downey,OUP Pakistan,2007,IoT,1,5,5
+21,Book on IoT #21,Robert Martin,OUP Pakistan,2021,Networking,13,9,2
+22,Book on IoT #22,Mark Lutz,OUP Pakistan,2020,AI,6,9,2
+23,Book on Mathematics #23,Allen Downey,Oxford,2006,IoT,16,10,5
+24,Book on Programming #24,Andrew Ng,Oxford,2009,Programming,10,10,3
+25,Book on Machine Learning #25,Thomas Anderson,McGraw Hill,2008,Programming,8,9,5
+26,Book on Databases #26,Robert Martin,OUP Pakistan,2006,IoT,18,7,5
+27,Book on Cybersecurity #27,James Kurose,Oxford,2020,Machine Learning,1,8,1
+28,Book on Mathematics #28,Robert Martin,MIT Press,2018,IoT,7,10,1
+29,Book on Cybersecurity #29,Thomas Anderson,McGraw Hill,2013,AI,12,3,2
+30,Book on Mathematics #30,Robert Martin,Cambridge University Press,2002,AI,15,1,1
+31,Book on Programming #31,Allen Downey,Pearson,2024,Programming,17,6,4
+32,Book on IoT #32,Allen Downey,Cambridge University Press,2009,Programming,2,8,5
+33,Book on Networking #33,John Smith,Cambridge University Press,2007,Networking,3,9,5
+34,Book on Databases #34,James Kurose,McGraw Hill,2016,AI,10,2,4
+35,Book on Mathematics #35,Mark Lutz,OUP Pakistan,2015,Programming,4,4,5
+36,Book on Networking #36,Allen Downey,Cambridge University Press,2016,Databases,6,10,1
+37,Book on Networking #37,Allen Downey,Cambridge University Press,2014,AI,15,3,1
+38,Book on Mathematics #38,Thomas Anderson,Cambridge University Press,2020,AI,16,1,4
+39,Book on Networking #39,Mark Lutz,McGraw Hill,2001,Networking,7,7,3
+40,Book on AI #40,Andrew Ng,OUP Pakistan,2003,Networking,12,5,3
+41,Book on Machine Learning #41,John Smith,Oxford,2000,IoT,11,10,5
+42,Book on AI #42,Andrew Ng,OUP Pakistan,2024,Cybersecurity,5,6,2
+43,Book on Databases #43,James Kurose,OUP Pakistan,2019,Databases,2,3,5
+44,Book on Programming #44,Allen Downey,Pearson,2016,Programming,2,3,4
+45,Book on Mathematics #45,Andrew Ng,Cambridge University Press,2011,Cybersecurity,14,6,5
+46,Book on Cybersecurity #46,Allen Downey,Springer,2016,Mathematics,20,2,2
+47,Book on Networking #47,Robert Martin,McGraw Hill,2013,Networking,4,2,5
+48,Book on IoT #48,James Kurose,Pearson,2021,IoT,5,6,4
+49,Book on Mathematics #49,Mark Lutz,Pearson,2005,Machine Learning,16,3,1
+50,Book on Mathematics #50,Robert Martin,Pearson,2006,Networking,12,4,5
+51,Book on Cybersecurity #51,Andrew Ng,McGraw Hill,2002,Databases,1,5,1
+52,Book on AI #52,John Smith,McGraw Hill,2011,Mathematics,19,8,1
+53,Book on AI #53,James Kurose,Cambridge University Press,2008,AI,8,10,1
+54,Book on Machine Learning #54,Allen Downey,McGraw Hill,2014,Machine Learning,5,6,5
+55,Book on AI #55,Robert Martin,Cambridge University Press,2015,Programming,15,1,1
+56,Book on AI #56,Mark Lutz,OUP Pakistan,2021,IoT,9,6,5
+57,Book on IoT #57,Andrew Ng,Pearson,2017,Networking,12,4,4
+58,Book on Programming #58,Allen Downey,McGraw Hill,2017,AI,18,5,2
+59,Book on Machine Learning #59,Andrew Ng,OUP Pakistan,2003,Machine Learning,8,8,4
+60,Book on IoT #60,James Kurose,MIT Press,2009,Mathematics,4,7,5
+61,Book on Networking #61,John Smith,OUP Pakistan,2006,AI,11,8,1
+62,Book on Cybersecurity #62,Mark Lutz,Cambridge University Press,2017,Programming,12,4,3
+63,Book on IoT #63,James Kurose,MIT Press,2017,Machine Learning,12,1,1
+64,Book on Mathematics #64,Robert Martin,Pearson,2005,Databases,6,9,1
+65,Book on AI #65,James Kurose,Cambridge University Press,2023,IoT,10,5,5
+66,Book on Cybersecurity #66,Andrew Ng,Pearson,2011,Networking,10,2,5
+67,Book on Mathematics #67,Thomas Anderson,Oxford,2005,Databases,12,6,4
+68,Book on Mathematics #68,John Smith,OUP Pakistan,2023,IoT,14,7,2
+69,Book on Mathematics #69,Andrew Ng,McGraw Hill,2023,Mathematics,13,7,1
+70,Book on Databases #70,Thomas Anderson,Oxford,2018,IoT,17,3,2
+71,Book on Databases #71,Allen Downey,Springer,2009,Cybersecurity,17,7,5
+72,Book on AI #72,Allen Downey,Pearson,2004,Databases,9,2,4
+73,Book on Mathematics #73,Robert Martin,McGraw Hill,2009,Programming,19,10,3
+74,Book on Networking #74,Mark Lutz,Oxford,2018,Programming,5,4,4
+75,Book on Machine Learning #75,Thomas Anderson,Oxford,2020,AI,17,7,4
+76,Book on Databases #76,Allen Downey,McGraw Hill,2006,Programming,15,9,3
+77,Book on Mathematics #77,Robert Martin,OUP Pakistan,2007,Databases,3,1,3
+78,Book on Programming #78,John Smith,Pearson,2018,Machine Learning,1,7,1
+79,Book on IoT #79,James Kurose,Pearson,2000,Programming,13,10,5
+80,Book on IoT #80,Mark Lutz,Cambridge University Press,2004,Networking,6,2,1
+81,Book on Cybersecurity #81,Thomas Anderson,Oxford,2003,IoT,11,2,1
+82,Book on IoT #82,Thomas Anderson,Springer,2003,Machine Learning,19,10,4
+83,Book on IoT #83,Andrew Ng,Springer,2008,Machine Learning,11,1,2
+84,Book on Machine Learning #84,Andrew Ng,Pearson,2003,Programming,10,3,1
+85,Book on Cybersecurity #85,Mark Lutz,OUP Pakistan,2019,Databases,12,8,3
+86,Book on Databases #86,Andrew Ng,McGraw Hill,2013,AI,14,8,1
+87,Book on IoT #87,John Smith,McGraw Hill,2022,AI,7,1,3
+88,Book on Mathematics #88,James Kurose,Cambridge University Press,2003,Programming,13,4,4
+89,Book on Cybersecurity #89,Thomas Anderson,MIT Press,2022,Mathematics,1,2,5
+90,Book on AI #90,Andrew Ng,Cambridge University Press,2017,IoT,1,7,5
+91,Book on Mathematics #91,John Smith,Springer,2007,Networking,4,4,4
+92,Book on Databases #92,Robert Martin,Cambridge University Press,2016,Cybersecurity,10,1,2
+93,Book on Databases #93,Robert Martin,Pearson,2018,Networking,7,9,5
+94,Book on Databases #94,James Kurose,MIT Press,2004,Machine Learning,3,4,3
+95,Book on Cybersecurity #95,John Smith,McGraw Hill,2020,IoT,20,1,2
+96,Book on Databases #96,Allen Downey,Cambridge University Press,2008,Machine Learning,5,4,5
+97,Book on AI #97,Robert Martin,Springer,2007,Mathematics,13,4,1
+98,Book on IoT #98,Thomas Anderson,Pearson,2011,AI,1,10,4
+99,Book on AI #99,Thomas Anderson,Cambridge University Press,2000,Machine Learning,17,4,5
+100,Book on AI #100,John Smith,Pearson,2015,IoT,9,7,3
+101,Book on IoT #101,Robert Martin,McGraw Hill,2013,Mathematics,18,8,5
+102,Book on Cybersecurity #102,Andrew Ng,Springer,2015,IoT,6,9,2
+103,Book on Databases #103,Andrew Ng,McGraw Hill,2022,Cybersecurity,10,2,2
+104,Book on Databases #104,Andrew Ng,Cambridge University Press,2005,IoT,13,2,1
+105,Book on AI #105,Thomas Anderson,MIT Press,2001,Machine Learning,1,8,4
+106,Book on IoT #106,Robert Martin,MIT Press,2012,Databases,2,8,2
+107,Book on AI #107,Robert Martin,OUP Pakistan,2015,Databases,1,9,1
+108,Book on Machine Learning #108,James Kurose,Pearson,2024,AI,10,6,5
+109,Book on Mathematics #109,Robert Martin,Springer,2011,Cybersecurity,6,9,5
+110,Book on Databases #110,Andrew Ng,MIT Press,2020,Programming,6,10,4
+111,Book on Cybersecurity #111,Thomas Anderson,Cambridge University Press,2019,Networking,1,1,5
+112,Book on Programming #112,Andrew Ng,MIT Press,2004,Machine Learning,6,3,2
+113,Book on Databases #113,Robert Martin,OUP Pakistan,2018,Databases,3,2,3
+114,Book on IoT #114,James Kurose,Springer,2009,IoT,15,6,1
+115,Book on AI #115,Thomas Anderson,OUP Pakistan,2013,Cybersecurity,9,6,5
+116,Book on IoT #116,Andrew Ng,Pearson,2014,Cybersecurity,12,9,2
+117,Book on Machine Learning #117,James Kurose,MIT Press,2009,IoT,20,9,1
+118,Book on Networking #118,James Kurose,McGraw Hill,2024,Cybersecurity,12,3,4
+119,Book on IoT #119,Andrew Ng,OUP Pakistan,2020,Cybersecurity,11,2,1
+120,Book on AI #120,Allen Downey,MIT Press,2007,Mathematics,14,10,3
+121,Book on Databases #121,Thomas Anderson,Springer,2014,Networking,1,1,3
+122,Book on Mathematics #122,Allen Downey,OUP Pakistan,2009,Databases,2,7,3
+123,Book on AI #123,Mark Lutz,McGraw Hill,2004,Cybersecurity,6,4,2
+124,Book on Databases #124,Robert Martin,McGraw Hill,2016,Programming,17,9,3
+125,Book on AI #125,John Smith,OUP Pakistan,2021,Databases,12,7,3
+126,Book on Mathematics #126,Thomas Anderson,Oxford,2023,Machine Learning,10,9,1
+127,Book on Programming #127,James Kurose,OUP Pakistan,2012,Networking,8,4,2
+128,Book on Networking #128,Mark Lutz,MIT Press,2021,Networking,9,10,2
+129,Book on Programming #129,Thomas Anderson,OUP Pakistan,2006,Machine Learning,1,3,2
+130,Book on Cybersecurity #130,Mark Lutz,OUP Pakistan,2015,Cybersecurity,17,1,1
+131,Book on Machine Learning #131,Allen Downey,Oxford,2016,IoT,20,3,2
+132,Book on Cybersecurity #132,James Kurose,OUP Pakistan,2012,Machine Learning,11,1,5
+133,Book on Databases #133,James Kurose,Oxford,2003,Programming,10,3,3
+134,Book on Mathematics #134,Allen Downey,Pearson,2014,Cybersecurity,16,7,2
+135,Book on AI #135,Andrew Ng,MIT Press,2019,Programming,7,10,3
+136,Book on AI #136,Mark Lutz,Cambridge University Press,2005,Networking,16,6,3
+137,Book on AI #137,Andrew Ng,Springer,2003,Mathematics,1,7,3
+138,Book on Machine Learning #138,Robert Martin,Springer,2022,Mathematics,20,2,4
+139,Book on Cybersecurity #139,Mark Lutz,MIT Press,2023,IoT,1,6,5
+140,Book on IoT #140,James Kurose,Pearson,2023,Machine Learning,3,3,1
+141,Book on Cybersecurity #141,James Kurose,Oxford,2021,Mathematics,10,4,3
+142,Book on Machine Learning #142,Andrew Ng,Cambridge University Press,2001,Mathematics,9,2,2
+143,Book on Cybersecurity #143,Robert Martin,OUP Pakistan,2009,AI,19,2,4
+144,Book on Networking #144,John Smith,Springer,2006,Databases,16,7,4
+145,Book on Networking #145,Allen Downey,OUP Pakistan,2018,Networking,20,9,5
+146,Book on Databases #146,Thomas Anderson,Springer,2022,Cybersecurity,1,3,3
+147,Book on Machine Learning #147,Andrew Ng,OUP Pakistan,2009,Databases,7,2,3
+148,Book on Mathematics #148,Thomas Anderson,Springer,2017,Networking,12,5,2
+149,Book on AI #149,Andrew Ng,MIT Press,2020,Mathematics,13,1,3
+150,Book on Programming #150,Mark Lutz,Pearson,2013,IoT,6,5,4
+151,Book on Programming #151,Robert Martin,McGraw Hill,2021,Networking,19,7,5
+152,Book on AI #152,Andrew Ng,McGraw Hill,2012,Machine Learning,19,6,2
+153,Book on Databases #153,John Smith,Springer,2011,IoT,17,1,1
+154,Book on Cybersecurity #154,Allen Downey,McGraw Hill,2006,Mathematics,7,10,3
+155,Book on IoT #155,Mark Lutz,Oxford,2018,Mathematics,12,2,4
+156,Book on IoT #156,Allen Downey,Oxford,2016,Programming,20,2,1
+157,Book on Machine Learning #157,Mark Lutz,Cambridge University Press,2005,IoT,17,6,4
+158,Book on Cybersecurity #158,John Smith,Oxford,2000,Programming,15,9,2
+159,Book on Programming #159,Thomas Anderson,OUP Pakistan,2021,AI,13,10,1
+160,Book on Programming #160,John Smith,Oxford,2007,Mathematics,17,4,1
+161,Book on AI #161,Robert Martin,Springer,2006,Networking,6,6,3
+162,Book on Machine Learning #162,John Smith,OUP Pakistan,2020,AI,19,2,3
+163,Book on Networking #163,Mark Lutz,OUP Pakistan,2000,AI,17,8,1
+164,Book on AI #164,Robert Martin,Pearson,2007,Mathematics,1,2,2
+165,Book on Networking #165,Thomas Anderson,Cambridge University Press,2013,Programming,13,3,4
+166,Book on Machine Learning #166,Thomas Anderson,Springer,2011,IoT,16,10,4
+167,Book on Mathematics #167,James Kurose,Cambridge University Press,2008,Cybersecurity,5,1,1
+168,Book on AI #168,Mark Lutz,Oxford,2009,Mathematics,20,5,4
+169,Book on AI #169,Thomas Anderson,Cambridge University Press,2001,Cybersecurity,1,10,3
+170,Book on AI #170,Allen Downey,McGraw Hill,2014,Cybersecurity,11,7,4
+171,Book on IoT #171,John Smith,Pearson,2018,IoT,3,6,3
+172,Book on Machine Learning #172,Andrew Ng,MIT Press,2012,IoT,11,6,1
+173,Book on Databases #173,Allen Downey,McGraw Hill,2023,Programming,9,4,2
+174,Book on IoT #174,Mark Lutz,Oxford,2021,IoT,6,2,4
+175,Book on Programming #175,James Kurose,OUP Pakistan,2021,IoT,18,8,2
+176,Book on Mathematics #176,Mark Lutz,Pearson,2004,Mathematics,7,8,2
+177,Book on AI #177,Mark Lutz,Cambridge University Press,2000,Databases,2,7,1
+178,Book on Machine Learning #178,Andrew Ng,OUP Pakistan,2016,AI,5,9,2
+179,Book on Mathematics #179,Thomas Anderson,Cambridge University Press,2022,Cybersecurity,17,9,5
+180,Book on AI #180,John Smith,OUP Pakistan,2024,Cybersecurity,14,8,4
+181,Book on Cybersecurity #181,Andrew Ng,OUP Pakistan,2020,IoT,8,5,1
+182,Book on Networking #182,Thomas Anderson,Cambridge University Press,2006,IoT,1,8,5
+183,Book on IoT #183,Robert Martin,MIT Press,2021,AI,7,8,1
+184,Book on Programming #184,Allen Downey,Springer,2004,IoT,1,9,5
+185,Book on Databases #185,Robert Martin,Springer,2014,Machine Learning,18,6,5
+186,Book on Programming #186,Andrew Ng,Cambridge University Press,2006,Cybersecurity,17,7,3
+187,Book on Cybersecurity #187,Mark Lutz,Springer,2011,Cybersecurity,20,4,5
+188,Book on AI #188,John Smith,MIT Press,2024,Databases,7,1,4
+189,Book on IoT #189,James Kurose,MIT Press,2009,IoT,11,5,1
+190,Book on Mathematics #190,John Smith,McGraw Hill,2016,Cybersecurity,11,4,1
+191,Book on Cybersecurity #191,Andrew Ng,Springer,2002,Networking,9,4,1
+192,Book on Cybersecurity #192,Mark Lutz,McGraw Hill,2013,Mathematics,12,8,2
+193,Book on AI #193,James Kurose,OUP Pakistan,2020,Networking,5,2,4
+194,Book on AI #194,Mark Lutz,Pearson,2020,AI,11,2,4
+195,Book on AI #195,Thomas Anderson,Springer,2000,Networking,15,4,1
+196,Book on Mathematics #196,Allen Downey,McGraw Hill,2018,Machine Learning,10,10,4
+197,Book on Programming #197,Thomas Anderson,Cambridge University Press,2020,Mathematics,7,10,3
+198,Book on IoT #198,Allen Downey,Oxford,2008,Databases,14,8,1
+199,Book on Databases #199,Thomas Anderson,Pearson,2017,Mathematics,18,1,4
+200,Book on Machine Learning #200,Robert Martin,MIT Press,2021,Databases,10,8,2
+201,Book on Mathematics #201,Thomas Anderson,OUP Pakistan,2007,Machine Learning,10,5,1
+202,Book on Databases #202,Mark Lutz,McGraw Hill,2004,Machine Learning,18,3,5
+203,Book on IoT #203,Thomas Anderson,McGraw Hill,2021,Networking,16,7,5
+204,Book on Networking #204,John Smith,OUP Pakistan,2020,IoT,5,8,5
+205,Book on Databases #205,Mark Lutz,Oxford,2022,Machine Learning,15,10,5
+206,Book on Mathematics #206,John Smith,Pearson,2023,Mathematics,8,8,1
+207,Book on Mathematics #207,Thomas Anderson,Pearson,2003,AI,4,5,5
+208,Book on Mathematics #208,James Kurose,McGraw Hill,2005,Machine Learning,14,3,1
+209,Book on Databases #209,Robert Martin,OUP Pakistan,2017,Networking,10,5,4
+210,Book on Programming #210,Thomas Anderson,Springer,2004,Cybersecurity,11,6,1
+211,Book on IoT #211,Robert Martin,Pearson,2014,Databases,14,9,2
+212,Book on IoT #212,Thomas Anderson,OUP Pakistan,2024,Mathematics,14,8,1
+213,Book on Databases #213,Thomas Anderson,Cambridge University Press,2020,AI,10,10,2
+214,Book on AI #214,Robert Martin,Cambridge University Press,2001,AI,12,6,3
+215,Book on Programming #215,Allen Downey,Pearson,2017,Cybersecurity,18,4,3
+216,Book on Databases #216,Thomas Anderson,OUP Pakistan,2015,Programming,14,5,3
+217,Book on AI #217,Andrew Ng,Oxford,2000,Machine Learning,2,3,5
+218,Book on Databases #218,Robert Martin,McGraw Hill,2016,Machine Learning,5,2,3
+219,Book on Networking #219,John Smith,Springer,2007,IoT,13,1,4
+220,Book on Mathematics #220,James Kurose,Cambridge University Press,2023,AI,7,7,2
+221,Book on Programming #221,Thomas Anderson,McGraw Hill,2020,Machine Learning,3,10,2
+222,Book on Cybersecurity #222,Mark Lutz,Cambridge University Press,2013,Programming,20,2,3
+223,Book on Programming #223,Allen Downey,MIT Press,2017,Machine Learning,1,8,3
+224,Book on Programming #224,John Smith,OUP Pakistan,2016,Mathematics,3,10,4
+225,Book on IoT #225,Allen Downey,Springer,2001,AI,8,9,5
+226,Book on AI #226,Allen Downey,Oxford,2019,Mathematics,16,3,5
+227,Book on Networking #227,James Kurose,Pearson,2022,IoT,7,4,3
+228,Book on AI #228,Andrew Ng,Cambridge University Press,2015,AI,18,6,4
+229,Book on Networking #229,James Kurose,Springer,2016,Databases,7,10,1
+230,Book on AI #230,Robert Martin,McGraw Hill,2016,Cybersecurity,6,5,2
+231,Book on Programming #231,Andrew Ng,Springer,2004,Cybersecurity,20,9,3
+232,Book on Databases #232,Allen Downey,Springer,2007,Programming,8,3,5
+233,Book on Cybersecurity #233,James Kurose,McGraw Hill,2012,IoT,9,7,2
+234,Book on Machine Learning #234,Thomas Anderson,Oxford,2014,Programming,16,5,5
+235,Book on Cybersecurity #235,Thomas Anderson,OUP Pakistan,2010,Databases,13,6,4
+236,Book on AI #236,Andrew Ng,McGraw Hill,2000,Programming,18,6,3
+237,Book on Networking #237,Robert Martin,Springer,2000,Databases,5,1,1
+238,Book on Programming #238,Allen Downey,Cambridge University Press,2022,AI,8,4,1
+239,Book on Networking #239,Allen Downey,Springer,2021,Cybersecurity,14,2,1
+240,Book on Programming #240,Allen Downey,Pearson,2017,Databases,14,2,5
+241,Book on Databases #241,James Kurose,McGraw Hill,2019,AI,18,7,1
+242,Book on Databases #242,Thomas Anderson,Pearson,2015,Machine Learning,18,1,5
+243,Book on Mathematics #243,Allen Downey,Cambridge University Press,2024,Programming,3,7,2
+244,Book on Mathematics #244,James Kurose,Oxford,2024,Cybersecurity,2,3,3
+245,Book on Networking #245,Thomas Anderson,Pearson,2022,AI,1,10,4
+246,Book on Networking #246,John Smith,McGraw Hill,2018,Programming,14,10,3
+247,Book on Mathematics #247,Mark Lutz,OUP Pakistan,2010,Machine Learning,4,1,3
+248,Book on Machine Learning #248,Thomas Anderson,Pearson,2015,Networking,5,6,2
+249,Book on Databases #249,James Kurose,Pearson,2010,Programming,13,5,3
+250,Book on Databases #250,John Smith,McGraw Hill,2006,Machine Learning,12,8,2
+251,Book on Machine Learning #251,John Smith,Cambridge University Press,2002,Mathematics,4,6,1
+252,Book on Networking #252,Allen Downey,OUP Pakistan,2001,Machine Learning,13,9,2
+253,Book on Cybersecurity #253,Allen Downey,MIT Press,2008,Networking,4,2,1
+254,Book on Programming #254,Allen Downey,Pearson,2007,Databases,19,9,5
+255,Book on Networking #255,Mark Lutz,McGraw Hill,2010,Mathematics,9,3,1
+256,Book on Programming #256,Allen Downey,Springer,2000,Machine Learning,16,1,1
+257,Book on Mathematics #257,Thomas Anderson,Pearson,2022,Mathematics,9,1,3
+258,Book on Databases #258,Thomas Anderson,Oxford,2011,Programming,17,5,1
+259,Book on IoT #259,Thomas Anderson,McGraw Hill,2017,Mathematics,11,4,2
+260,Book on Programming #260,Mark Lutz,Pearson,2007,IoT,2,1,4
+261,Book on Mathematics #261,John Smith,Oxford,2024,Machine Learning,16,6,4
+262,Book on Databases #262,John Smith,Springer,2014,AI,3,10,3
+263,Book on Cybersecurity #263,Allen Downey,MIT Press,2014,Programming,20,3,3
+264,Book on Programming #264,John Smith,Pearson,2008,IoT,2,8,4
+265,Book on Networking #265,Allen Downey,MIT Press,2014,Databases,12,4,1
+266,Book on Mathematics #266,John Smith,OUP Pakistan,2000,IoT,5,3,4
+267,Book on Mathematics #267,Robert Martin,McGraw Hill,2017,Programming,2,8,1
+268,Book on Networking #268,Allen Downey,Oxford,2020,Mathematics,15,8,4
+269,Book on Networking #269,John Smith,Springer,2024,Networking,6,3,4
+270,Book on Mathematics #270,Thomas Anderson,Springer,2019,Machine Learning,3,8,2
+271,Book on IoT #271,John Smith,MIT Press,2024,Machine Learning,3,4,5
+272,Book on Networking #272,James Kurose,Pearson,2010,Mathematics,9,5,4
+273,Book on Cybersecurity #273,Thomas Anderson,Cambridge University Press,2017,Programming,19,10,4
+274,Book on Networking #274,James Kurose,OUP Pakistan,2018,Networking,8,8,5
+275,Book on IoT #275,Andrew Ng,Springer,2017,Mathematics,7,4,5
+276,Book on Programming #276,James Kurose,MIT Press,2024,Networking,8,8,5
+277,Book on Cybersecurity #277,Thomas Anderson,OUP Pakistan,2012,IoT,5,1,2
+278,Book on AI #278,Mark Lutz,MIT Press,2015,Mathematics,13,5,4
+279,Book on AI #279,Robert Martin,MIT Press,2004,AI,4,1,5
+280,Book on AI #280,James Kurose,Springer,2024,Networking,13,4,2
+281,Book on Networking #281,Andrew Ng,OUP Pakistan,2014,AI,6,9,2
+282,Book on AI #282,James Kurose,Springer,2001,Programming,10,5,5
+283,Book on Programming #283,John Smith,Springer,2012,Networking,12,6,3
+284,Book on IoT #284,Allen Downey,Oxford,2005,Programming,5,8,1
+285,Book on Cybersecurity #285,Andrew Ng,Pearson,2000,Networking,17,3,2
+286,Book on IoT #286,James Kurose,Oxford,2007,Mathematics,9,3,3
+287,Book on Mathematics #287,Mark Lutz,OUP Pakistan,2000,AI,11,6,5
+288,Book on Machine Learning #288,Thomas Anderson,OUP Pakistan,2022,Networking,2,1,1
+289,Book on AI #289,Mark Lutz,McGraw Hill,2000,Machine Learning,7,2,2
+290,Book on AI #290,Allen Downey,Pearson,2001,IoT,17,2,3
+291,Book on Programming #291,Andrew Ng,Springer,2004,Networking,5,3,1
+292,Book on IoT #292,John Smith,MIT Press,2002,AI,9,3,5
+293,Book on Machine Learning #293,Andrew Ng,McGraw Hill,2017,Machine Learning,17,10,2
+294,Book on Networking #294,James Kurose,Pearson,2009,IoT,16,5,5
+295,Book on Mathematics #295,Allen Downey,Oxford,2009,IoT,6,2,1
+296,Book on Cybersecurity #296,Allen Downey,Springer,2012,AI,9,3,4
+297,Book on Cybersecurity #297,Robert Martin,Pearson,2012,Networking,5,10,3
+298,Book on Mathematics #298,Allen Downey,OUP Pakistan,2017,AI,10,5,3
+299,Book on Cybersecurity #299,Andrew Ng,Cambridge University Press,2021,AI,4,4,3
+300,Book on Programming #300,Robert Martin,Cambridge University Press,2005,Mathematics,11,3,1
+301,Book on Cybersecurity #301,Robert Martin,Cambridge University Press,2010,AI,10,3,5
+302,Book on AI #302,James Kurose,Springer,2020,Databases,20,8,1
+303,Book on Mathematics #303,Allen Downey,Oxford,2011,AI,9,4,1
+304,Book on IoT #304,James Kurose,OUP Pakistan,2004,IoT,12,1,2
+305,Book on AI #305,John Smith,Oxford,2011,IoT,15,9,1
+306,Book on Databases #306,Allen Downey,Oxford,2017,Cybersecurity,16,10,3
+307,Book on AI #307,Mark Lutz,Springer,2003,IoT,1,5,1
+308,Book on Cybersecurity #308,Thomas Anderson,OUP Pakistan,2020,Databases,13,5,5
+309,Book on Machine Learning #309,James Kurose,OUP Pakistan,2023,Cybersecurity,12,6,4
+310,Book on Networking #310,Allen Downey,OUP Pakistan,2011,Programming,12,10,3
+311,Book on IoT #311,James Kurose,McGraw Hill,2020,IoT,12,8,2
+312,Book on IoT #312,John Smith,Oxford,2005,IoT,8,5,1
+313,Book on Mathematics #313,Mark Lutz,Oxford,2024,Databases,17,10,4
+314,Book on Networking #314,Mark Lutz,McGraw Hill,2024,Cybersecurity,5,8,5
+315,Book on Machine Learning #315,Thomas Anderson,Cambridge University Press,2012,Mathematics,16,10,3
+316,Book on IoT #316,John Smith,MIT Press,2002,Machine Learning,5,1,1
+317,Book on Databases #317,Andrew Ng,MIT Press,2002,Networking,13,9,5
+318,Book on Cybersecurity #318,James Kurose,McGraw Hill,2010,Cybersecurity,19,10,1
+319,Book on Machine Learning #319,Allen Downey,OUP Pakistan,2009,Machine Learning,20,3,1
+320,Book on IoT #320,Mark Lutz,Oxford,2024,Databases,10,7,4
+321,Book on Networking #321,James Kurose,Pearson,2021,Databases,11,4,3
+322,Book on Databases #322,James Kurose,Oxford,2008,AI,4,3,2
+323,Book on Machine Learning #323,James Kurose,Oxford,2017,Cybersecurity,18,6,3
+324,Book on IoT #324,John Smith,Oxford,2011,Programming,20,2,2
+325,Book on Databases #325,Allen Downey,Oxford,2015,Machine Learning,13,4,2
+326,Book on Machine Learning #326,Andrew Ng,Cambridge University Press,2002,Programming,7,4,4
+327,Book on IoT #327,Andrew Ng,OUP Pakistan,2006,Cybersecurity,9,2,4
+328,Book on Cybersecurity #328,Robert Martin,Springer,2011,Cybersecurity,8,5,5
+329,Book on AI #329,John Smith,Pearson,2001,Databases,4,4,3
+330,Book on Machine Learning #330,Mark Lutz,Springer,2007,AI,16,3,5
+331,Book on AI #331,James Kurose,Oxford,2014,Machine Learning,14,2,2
+332,Book on Programming #332,John Smith,McGraw Hill,2010,Programming,12,4,1
+333,Book on IoT #333,Mark Lutz,McGraw Hill,2005,Networking,6,10,5
+334,Book on Cybersecurity #334,John Smith,Oxford,2003,Programming,18,5,2
+335,Book on IoT #335,Robert Martin,MIT Press,2006,Programming,2,2,2
+336,Book on Machine Learning #336,Andrew Ng,McGraw Hill,2001,Networking,2,3,2
+337,Book on Cybersecurity #337,Thomas Anderson,Oxford,2005,Networking,5,3,4
+338,Book on Machine Learning #338,Allen Downey,Cambridge University Press,2004,Cybersecurity,7,1,1
+339,Book on AI #339,John Smith,McGraw Hill,2000,IoT,16,1,2
+340,Book on Mathematics #340,Mark Lutz,McGraw Hill,2018,Programming,5,7,2
+341,Book on AI #341,Robert Martin,McGraw Hill,2024,Databases,14,8,3
+342,Book on Programming #342,John Smith,Springer,2003,Mathematics,3,4,5
+343,Book on Databases #343,John Smith,Oxford,2018,IoT,5,8,1
+344,Book on IoT #344,Andrew Ng,Springer,2012,Cybersecurity,4,2,5
+345,Book on Programming #345,Mark Lutz,Springer,2010,AI,17,7,4
+346,Book on Cybersecurity #346,James Kurose,MIT Press,2013,IoT,9,8,3
+347,Book on AI #347,Thomas Anderson,McGraw Hill,2003,Programming,17,5,4
+348,Book on Networking #348,James Kurose,MIT Press,2023,Databases,2,10,5
+349,Book on AI #349,Robert Martin,OUP Pakistan,2009,Mathematics,14,7,4
+350,Book on IoT #350,Thomas Anderson,Springer,2010,Mathematics,13,3,1
+351,Book on AI #351,Andrew Ng,Cambridge University Press,2007,IoT,12,9,2
+352,Book on Mathematics #352,Mark Lutz,Springer,2006,Mathematics,4,4,1
+353,Book on IoT #353,Thomas Anderson,OUP Pakistan,2019,Machine Learning,20,5,2
+354,Book on Networking #354,Robert Martin,Oxford,2019,Networking,4,2,5
+355,Book on Machine Learning #355,Thomas Anderson,Oxford,2018,Mathematics,1,10,4
+356,Book on Cybersecurity #356,Andrew Ng,OUP Pakistan,2006,Cybersecurity,16,5,1
+357,Book on Databases #357,Robert Martin,Pearson,2021,IoT,13,8,3
+358,Book on Machine Learning #358,Thomas Anderson,Cambridge University Press,2003,IoT,6,4,2
+359,Book on Mathematics #359,James Kurose,McGraw Hill,2015,IoT,18,5,2
+360,Book on Machine Learning #360,Andrew Ng,Springer,2022,Machine Learning,18,9,4
+361,Book on Mathematics #361,Thomas Anderson,MIT Press,2009,Cybersecurity,3,10,5
+362,Book on IoT #362,Allen Downey,Oxford,2020,Cybersecurity,2,9,4
+363,Book on Databases #363,Mark Lutz,Springer,2018,Databases,1,3,4
+364,Book on Programming #364,Robert Martin,MIT Press,2024,Networking,18,7,3
+365,Book on Programming #365,Mark Lutz,Oxford,2022,Networking,3,1,1
+366,Book on Mathematics #366,James Kurose,McGraw Hill,2008,Databases,16,1,1
+367,Book on IoT #367,Mark Lutz,McGraw Hill,2016,Machine Learning,11,3,4
+368,Book on Mathematics #368,John Smith,MIT Press,2011,Mathematics,15,1,3
+369,Book on Cybersecurity #369,Mark Lutz,MIT Press,2008,Cybersecurity,2,10,1
+370,Book on Networking #370,John Smith,McGraw Hill,2007,Cybersecurity,16,3,1
+371,Book on Cybersecurity #371,Mark Lutz,OUP Pakistan,2014,Cybersecurity,8,9,1
+372,Book on Mathematics #372,Thomas Anderson,Springer,2020,Networking,20,2,1
+373,Book on Cybersecurity #373,Allen Downey,OUP Pakistan,2005,Mathematics,15,7,3
+374,Book on Networking #374,Andrew Ng,Pearson,2003,AI,12,7,4
+375,Book on Programming #375,Allen Downey,OUP Pakistan,2015,IoT,7,9,3
+376,Book on Databases #376,James Kurose,Oxford,2013,Mathematics,5,5,2
+377,Book on IoT #377,Allen Downey,Pearson,2010,Machine Learning,7,2,1
+378,Book on Mathematics #378,Robert Martin,MIT Press,2012,Networking,16,1,1
+379,Book on AI #379,Thomas Anderson,OUP Pakistan,2010,IoT,6,9,3
+380,Book on Machine Learning #380,Mark Lutz,McGraw Hill,2020,Databases,10,6,2
+381,Book on IoT #381,Andrew Ng,Springer,2016,Programming,14,6,5
+382,Book on AI #382,John Smith,Pearson,2006,AI,3,7,2
+383,Book on AI #383,Allen Downey,McGraw Hill,2021,Programming,13,10,2
+384,Book on AI #384,Andrew Ng,Cambridge University Press,2003,IoT,10,1,2
+385,Book on IoT #385,Thomas Anderson,OUP Pakistan,2014,Mathematics,1,7,4
+386,Book on AI #386,Thomas Anderson,Cambridge University Press,2001,Databases,19,8,3
+387,Book on IoT #387,Andrew Ng,Oxford,2012,Databases,17,9,2
+388,Book on Databases #388,Mark Lutz,MIT Press,2014,Mathematics,4,9,3
+389,Book on Machine Learning #389,Andrew Ng,McGraw Hill,2002,Databases,17,10,4
+390,Book on IoT #390,Allen Downey,OUP Pakistan,2024,Mathematics,1,3,1
+391,Book on IoT #391,Mark Lutz,Pearson,2013,Machine Learning,3,10,1
+392,Book on Machine Learning #392,Robert Martin,Springer,2011,Mathematics,15,10,4
+393,Book on Mathematics #393,Robert Martin,Pearson,2007,Networking,9,6,3
+394,Book on IoT #394,James Kurose,Springer,2009,Machine Learning,11,4,4
+395,Book on Programming #395,James Kurose,Pearson,2023,Cybersecurity,18,3,2
+396,Book on Programming #396,James Kurose,McGraw Hill,2000,Programming,8,1,1
+397,Book on AI #397,Mark Lutz,McGraw Hill,2019,Databases,6,4,5
+398,Book on Networking #398,Mark Lutz,MIT Press,2021,Mathematics,1,7,5
+399,Book on IoT #399,Allen Downey,MIT Press,2022,Machine Learning,18,4,3
+400,Book on Machine Learning #400,John Smith,Pearson,2021,IoT,2,3,4
+401,Book on Machine Learning #401,John Smith,OUP Pakistan,2021,Networking,15,6,3
+402,Book on AI #402,John Smith,OUP Pakistan,2015,Networking,9,9,3
+403,Book on Cybersecurity #403,James Kurose,Oxford,2021,Networking,11,4,3
+404,Book on Cybersecurity #404,Andrew Ng,Springer,2007,Databases,1,6,1
+405,Book on Networking #405,Allen Downey,OUP Pakistan,2015,Networking,7,8,1
+406,Book on Programming #406,John Smith,Oxford,2019,Machine Learning,10,2,4
+407,Book on IoT #407,James Kurose,MIT Press,2000,AI,12,2,4
+408,Book on Networking #408,James Kurose,Springer,2011,Databases,5,3,3
+409,Book on Cybersecurity #409,Mark Lutz,Pearson,2013,Networking,5,9,2
+410,Book on Databases #410,James Kurose,OUP Pakistan,2002,Networking,4,6,5
+411,Book on IoT #411,James Kurose,MIT Press,2004,Programming,3,6,5
+412,Book on IoT #412,Andrew Ng,Pearson,2015,Programming,14,1,4
+413,Book on Programming #413,Robert Martin,OUP Pakistan,2008,Databases,16,10,5
+414,Book on Networking #414,Allen Downey,MIT Press,2016,AI,20,3,3
+415,Book on Cybersecurity #415,Allen Downey,OUP Pakistan,2016,IoT,18,3,5
+416,Book on Programming #416,John Smith,McGraw Hill,2021,Networking,7,3,5
+417,Book on IoT #417,John Smith,OUP Pakistan,2024,Mathematics,7,8,4
+418,Book on Databases #418,James Kurose,McGraw Hill,2013,Machine Learning,3,4,2
+419,Book on IoT #419,Robert Martin,Cambridge University Press,2000,IoT,14,6,5
+420,Book on AI #420,Andrew Ng,OUP Pakistan,2004,Programming,16,5,2
+421,Book on Mathematics #421,James Kurose,MIT Press,2015,IoT,18,7,1
+422,Book on AI #422,John Smith,Pearson,2002,Programming,9,1,5
+423,Book on Networking #423,James Kurose,Oxford,2001,Machine Learning,5,10,2
+424,Book on Databases #424,James Kurose,McGraw Hill,2006,Mathematics,11,3,4
+425,Book on Databases #425,James Kurose,Cambridge University Press,2023,Databases,11,10,5
+426,Book on Databases #426,Mark Lutz,OUP Pakistan,2015,AI,17,1,3
+427,Book on Programming #427,Thomas Anderson,Pearson,2007,Programming,7,10,2
+428,Book on Programming #428,John Smith,OUP Pakistan,2008,Databases,2,10,5
+429,Book on Cybersecurity #429,Allen Downey,Oxford,2007,Machine Learning,5,3,1
+430,Book on Databases #430,John Smith,MIT Press,2021,IoT,12,6,1
+431,Book on Cybersecurity #431,Allen Downey,MIT Press,2008,Programming,3,5,1
+432,Book on Machine Learning #432,Robert Martin,Springer,2023,Mathematics,7,3,3
+433,Book on Mathematics #433,John Smith,OUP Pakistan,2006,Machine Learning,17,3,2
+434,Book on AI #434,Mark Lutz,MIT Press,2003,Machine Learning,2,4,1
+435,Book on Databases #435,Allen Downey,OUP Pakistan,2020,Machine Learning,18,3,2
+436,Book on AI #436,Andrew Ng,MIT Press,2011,Networking,18,8,4
+437,Book on Machine Learning #437,Allen Downey,MIT Press,2016,Programming,18,2,1
+438,Book on IoT #438,John Smith,MIT Press,2017,Networking,12,1,2
+439,Book on Networking #439,Allen Downey,Oxford,2020,Mathematics,4,7,2
+440,Book on Networking #440,Mark Lutz,MIT Press,2004,Programming,20,5,1
+441,Book on Cybersecurity #441,Thomas Anderson,MIT Press,2016,AI,3,6,1
+442,Book on IoT #442,James Kurose,OUP Pakistan,2014,Cybersecurity,10,4,1
+443,Book on IoT #443,Allen Downey,Cambridge University Press,2001,Databases,13,3,1
+444,Book on Machine Learning #444,Thomas Anderson,MIT Press,2010,Machine Learning,10,10,2
+445,Book on Networking #445,Andrew Ng,McGraw Hill,2019,Networking,16,7,3
+446,Book on Machine Learning #446,Andrew Ng,Cambridge University Press,2017,Machine Learning,2,1,4
+447,Book on Networking #447,James Kurose,Pearson,2001,IoT,18,4,5
+448,Book on IoT #448,Mark Lutz,MIT Press,2012,Mathematics,16,9,3
+449,Book on Mathematics #449,Thomas Anderson,McGraw Hill,2007,Databases,1,3,4
+450,Book on Programming #450,Robert Martin,Oxford,2002,AI,14,3,5
+451,Book on Mathematics #451,Allen Downey,Pearson,2014,Cybersecurity,19,8,4
+452,Book on Machine Learning #452,Andrew Ng,OUP Pakistan,2008,IoT,3,10,5
+453,Book on Databases #453,Thomas Anderson,Oxford,2006,Mathematics,10,1,3
+454,Book on Databases #454,John Smith,Pearson,2007,IoT,7,10,4
+455,Book on Cybersecurity #455,John Smith,MIT Press,2014,IoT,16,3,1
+456,Book on AI #456,Allen Downey,Pearson,2018,Programming,8,2,5
+457,Book on Mathematics #457,James Kurose,McGraw Hill,2002,AI,8,2,1
+458,Book on Networking #458,Thomas Anderson,Springer,2020,Programming,13,4,5
+459,Book on AI #459,Allen Downey,McGraw Hill,2001,Machine Learning,15,8,2
+460,Book on Networking #460,Thomas Anderson,OUP Pakistan,2018,Databases,7,9,2
+461,Book on IoT #461,Andrew Ng,Oxford,2008,IoT,8,2,2
+462,Book on Cybersecurity #462,Andrew Ng,Pearson,2024,Cybersecurity,8,5,3
+463,Book on IoT #463,Thomas Anderson,Oxford,2020,Databases,8,10,4
+464,Book on AI #464,Allen Downey,Springer,2012,Databases,3,5,3
+465,Book on Machine Learning #465,James Kurose,MIT Press,2018,Cybersecurity,6,4,2
+466,Book on AI #466,James Kurose,Springer,2020,AI,2,8,4
+467,Book on Databases #467,Thomas Anderson,OUP Pakistan,2021,Mathematics,18,2,5
+468,Book on AI #468,Robert Martin,OUP Pakistan,2005,Databases,9,5,3
+469,Book on Cybersecurity #469,John Smith,Oxford,2010,Programming,18,5,3
+470,Book on Networking #470,James Kurose,Cambridge University Press,2021,Databases,8,4,4
+471,Book on Databases #471,John Smith,OUP Pakistan,2003,Cybersecurity,7,7,3
+472,Book on Databases #472,Mark Lutz,Pearson,2011,Mathematics,11,10,3
+473,Book on AI #473,Mark Lutz,Cambridge University Press,2011,Mathematics,8,4,2
+474,Book on Networking #474,John Smith,Oxford,2023,Networking,3,2,2
+475,Book on IoT #475,Andrew Ng,MIT Press,2011,Machine Learning,15,2,4
+476,Book on Programming #476,Andrew Ng,Pearson,2011,Machine Learning,9,7,3
+477,Book on Cybersecurity #477,Robert Martin,MIT Press,2023,AI,12,3,3
+478,Book on Machine Learning #478,James Kurose,MIT Press,2024,IoT,14,8,1
+479,Book on Databases #479,Allen Downey,Springer,2019,Machine Learning,14,2,4
+480,Book on IoT #480,James Kurose,Cambridge University Press,2024,Networking,3,1,2
+481,Book on Cybersecurity #481,Allen Downey,McGraw Hill,2001,Mathematics,19,3,4
+482,Book on Databases #482,John Smith,Pearson,2007,Databases,10,6,5
+483,Book on Networking #483,John Smith,McGraw Hill,2021,Programming,9,1,4
+484,Book on Mathematics #484,James Kurose,OUP Pakistan,2014,Mathematics,9,4,4
+485,Book on IoT #485,Thomas Anderson,McGraw Hill,2024,AI,14,7,2
+486,Book on AI #486,Allen Downey,Cambridge University Press,2019,AI,13,9,1
+487,Book on IoT #487,Robert Martin,Springer,2010,AI,8,8,5
+488,Book on Cybersecurity #488,Robert Martin,McGraw Hill,2007,Programming,17,2,5
+489,Book on Programming #489,Mark Lutz,McGraw Hill,2012,Programming,12,4,1
+490,Book on Machine Learning #490,Robert Martin,Springer,2011,Cybersecurity,19,5,5
+491,Book on Cybersecurity #491,Allen Downey,Cambridge University Press,2006,Networking,6,10,3
+492,Book on Networking #492,Allen Downey,Pearson,2015,Networking,3,10,1
+493,Book on Machine Learning #493,Thomas Anderson,McGraw Hill,2001,Networking,13,10,3
+494,Book on Cybersecurity #494,Thomas Anderson,Pearson,2012,Networking,12,8,5
+495,Book on AI #495,Thomas Anderson,Springer,2024,Programming,6,1,5
+496,Book on Databases #496,Thomas Anderson,Oxford,2014,Networking,5,9,1
+497,Book on Cybersecurity #497,Allen Downey,MIT Press,2005,Networking,2,6,3
+498,Book on Networking #498,Allen Downey,Pearson,2014,Cybersecurity,16,6,2
+499,Book on Machine Learning #499,John Smith,OUP Pakistan,2023,AI,12,4,4
+500,Book on Mathematics #500,Mark Lutz,Pearson,2018,Machine Learning,5,4,5
+501,Book on AI #501,Andrew Ng,McGraw Hill,2004,IoT,1,4,2
+502,Book on Cybersecurity #502,James Kurose,Pearson,2016,Mathematics,13,7,5
+503,Book on IoT #503,Robert Martin,Cambridge University Press,2011,Programming,7,2,2
+504,Book on Cybersecurity #504,Robert Martin,Pearson,2020,AI,16,4,1
+505,Book on AI #505,Andrew Ng,OUP Pakistan,2019,Machine Learning,5,6,4
+506,Book on Databases #506,Mark Lutz,Oxford,2021,AI,20,5,3
+507,Book on Networking #507,Allen Downey,Cambridge University Press,2015,Cybersecurity,11,7,1
+508,Book on Cybersecurity #508,Andrew Ng,Pearson,2023,IoT,4,10,2
+509,Book on Databases #509,Andrew Ng,Springer,2008,AI,19,2,2
+510,Book on AI #510,Robert Martin,MIT Press,2022,Mathematics,19,3,5
+511,Book on Networking #511,Thomas Anderson,Pearson,2008,IoT,6,9,4
+512,Book on Machine Learning #512,James Kurose,McGraw Hill,2005,Cybersecurity,12,1,1
+513,Book on Programming #513,Andrew Ng,Oxford,2024,Machine Learning,2,6,5
+514,Book on Databases #514,James Kurose,Oxford,2022,Programming,3,7,1
+515,Book on IoT #515,Thomas Anderson,MIT Press,2019,Cybersecurity,4,9,3
+516,Book on Programming #516,John Smith,Cambridge University Press,2003,Networking,1,8,3
+517,Book on Programming #517,Allen Downey,Pearson,2007,Machine Learning,10,8,2
+518,Book on Networking #518,Mark Lutz,MIT Press,2000,Databases,5,10,1
+519,Book on Mathematics #519,James Kurose,Cambridge University Press,2016,Cybersecurity,16,10,1
+520,Book on Networking #520,Mark Lutz,Springer,2007,Programming,9,7,4
+521,Book on Programming #521,Mark Lutz,Cambridge University Press,2011,Machine Learning,1,7,4
+522,Book on AI #522,James Kurose,Springer,2000,Machine Learning,15,6,2
+523,Book on Databases #523,Robert Martin,OUP Pakistan,2017,Mathematics,12,2,3
+524,Book on Mathematics #524,Andrew Ng,McGraw Hill,2020,Cybersecurity,20,3,4
+525,Book on Programming #525,Mark Lutz,Cambridge University Press,2022,Databases,1,3,2
+526,Book on Networking #526,Mark Lutz,Pearson,2022,Cybersecurity,5,4,3
+527,Book on IoT #527,Robert Martin,Springer,2019,IoT,1,10,4
+528,Book on Cybersecurity #528,Andrew Ng,Springer,2022,Cybersecurity,16,5,1
+529,Book on Cybersecurity #529,Mark Lutz,Pearson,2004,Programming,4,8,2
+530,Book on Programming #530,Allen Downey,MIT Press,2002,Networking,17,7,2
+531,Book on Mathematics #531,James Kurose,McGraw Hill,2004,Cybersecurity,5,3,5
+532,Book on AI #532,Robert Martin,Oxford,2012,Machine Learning,5,1,4
+533,Book on Programming #533,James Kurose,McGraw Hill,2020,Mathematics,3,7,4
+534,Book on IoT #534,Allen Downey,Springer,2016,Programming,11,2,1
+535,Book on Mathematics #535,John Smith,McGraw Hill,2004,Programming,19,2,4
+536,Book on AI #536,James Kurose,OUP Pakistan,2021,AI,13,3,1
+537,Book on Mathematics #537,Mark Lutz,Oxford,2018,Mathematics,19,8,4
+538,Book on Programming #538,Thomas Anderson,OUP Pakistan,2010,Cybersecurity,1,1,1
+539,Book on AI #539,Andrew Ng,MIT Press,2017,Machine Learning,13,8,3
+540,Book on Databases #540,James Kurose,Pearson,2013,Mathematics,14,5,2
+541,Book on Machine Learning #541,Allen Downey,Cambridge University Press,2004,Databases,20,4,4
+542,Book on Cybersecurity #542,Thomas Anderson,OUP Pakistan,2010,Programming,5,4,5
+543,Book on Programming #543,Andrew Ng,OUP Pakistan,2016,Cybersecurity,18,6,2
+544,Book on Mathematics #544,Thomas Anderson,Oxford,2001,AI,13,9,2
+545,Book on IoT #545,John Smith,MIT Press,2021,Programming,13,7,5
+546,Book on IoT #546,Robert Martin,OUP Pakistan,2006,Networking,11,6,5
+547,Book on Programming #547,Allen Downey,Oxford,2022,Programming,3,10,3
+548,Book on Databases #548,Andrew Ng,OUP Pakistan,2016,AI,3,4,2
+549,Book on Cybersecurity #549,Andrew Ng,Springer,2014,Mathematics,2,7,5
+550,Book on Networking #550,Thomas Anderson,Springer,2002,AI,7,8,1
+551,Book on AI #551,Robert Martin,Springer,2003,Mathematics,20,9,5
+552,Book on Mathematics #552,Andrew Ng,Oxford,2024,Networking,17,7,2
+553,Book on Databases #553,James Kurose,OUP Pakistan,2020,Machine Learning,11,4,5
+554,Book on Mathematics #554,Andrew Ng,Cambridge University Press,2013,Programming,18,2,4
+555,Book on Networking #555,Robert Martin,OUP Pakistan,2023,Cybersecurity,16,6,4
+556,Book on Machine Learning #556,Andrew Ng,McGraw Hill,2004,IoT,6,10,1
+557,Book on IoT #557,James Kurose,McGraw Hill,2021,Machine Learning,13,2,1
+558,Book on Mathematics #558,John Smith,Oxford,2007,Cybersecurity,6,10,2
+559,Book on IoT #559,John Smith,Cambridge University Press,2019,Databases,9,6,1
+560,Book on Cybersecurity #560,Allen Downey,Springer,2021,Mathematics,14,9,2
+561,Book on IoT #561,Thomas Anderson,Oxford,2024,Networking,2,2,3
+562,Book on Networking #562,John Smith,MIT Press,2013,IoT,8,4,2
+563,Book on Mathematics #563,Thomas Anderson,Oxford,2022,Machine Learning,4,6,4
+564,Book on Machine Learning #564,Thomas Anderson,Cambridge University Press,2019,Networking,7,10,1
+565,Book on Programming #565,John Smith,Oxford,2011,Cybersecurity,14,3,5
+566,Book on Cybersecurity #566,Robert Martin,McGraw Hill,2023,IoT,3,10,2
+567,Book on Mathematics #567,Allen Downey,MIT Press,2005,Databases,2,8,5
+568,Book on Networking #568,Allen Downey,MIT Press,2021,Cybersecurity,3,2,5
+569,Book on Networking #569,Robert Martin,Pearson,2006,Programming,18,4,4
+570,Book on Mathematics #570,Robert Martin,Cambridge University Press,2021,Networking,1,6,2
+571,Book on Networking #571,James Kurose,MIT Press,2019,Mathematics,5,9,4
+572,Book on Machine Learning #572,Andrew Ng,Oxford,2020,Machine Learning,1,9,4
+573,Book on Networking #573,John Smith,MIT Press,2015,Mathematics,7,5,3
+574,Book on Mathematics #574,Andrew Ng,Springer,2024,Cybersecurity,5,10,2
+575,Book on Machine Learning #575,Mark Lutz,McGraw Hill,2003,Databases,9,2,5
+576,Book on Databases #576,Allen Downey,MIT Press,2001,Machine Learning,20,2,1
+577,Book on AI #577,James Kurose,Pearson,2007,Databases,20,6,5
+578,Book on IoT #578,Thomas Anderson,Pearson,2017,IoT,1,3,5
+579,Book on IoT #579,Mark Lutz,MIT Press,2002,Networking,17,7,5
+580,Book on AI #580,John Smith,Oxford,2023,Networking,8,4,3
+581,Book on AI #581,John Smith,Springer,2010,Cybersecurity,6,5,4
+582,Book on Mathematics #582,Andrew Ng,MIT Press,2009,Cybersecurity,12,3,2
+583,Book on Networking #583,Andrew Ng,Cambridge University Press,2003,Mathematics,17,6,5
+584,Book on Programming #584,James Kurose,Springer,2006,AI,8,2,5
+585,Book on Machine Learning #585,Mark Lutz,Springer,2017,Machine Learning,13,2,1
+586,Book on Cybersecurity #586,Robert Martin,Springer,2016,Databases,14,6,5
+587,Book on Machine Learning #587,Mark Lutz,Oxford,2011,Machine Learning,14,8,3
+588,Book on Databases #588,John Smith,Springer,2021,Networking,12,7,1
+589,Book on AI #589,Robert Martin,McGraw Hill,2002,AI,7,1,5
+590,Book on Machine Learning #590,Allen Downey,OUP Pakistan,2002,Networking,5,10,4
+591,Book on Networking #591,Allen Downey,MIT Press,2000,AI,13,10,1
+592,Book on Machine Learning #592,Robert Martin,Oxford,2012,Databases,12,1,4
+593,Book on Machine Learning #593,James Kurose,MIT Press,2002,Cybersecurity,15,8,4
+594,Book on Databases #594,Mark Lutz,Oxford,2017,AI,5,1,2
+595,Book on AI #595,John Smith,OUP Pakistan,2019,Databases,10,2,4
+596,Book on Mathematics #596,Robert Martin,MIT Press,2024,Networking,17,2,3
+597,Book on Cybersecurity #597,Allen Downey,Springer,2005,Machine Learning,17,9,3
+598,Book on AI #598,Thomas Anderson,McGraw Hill,2007,AI,17,6,5
+599,Book on AI #599,Allen Downey,Springer,2001,AI,14,1,4
+600,Book on AI #600,John Smith,Oxford,2013,IoT,18,10,5
+601,Book on Programming #601,James Kurose,Springer,2004,Networking,16,6,3
+602,Book on Mathematics #602,Thomas Anderson,Cambridge University Press,2019,AI,3,10,3
+603,Book on Networking #603,Allen Downey,Pearson,2004,Cybersecurity,19,6,2
+604,Book on Databases #604,Allen Downey,McGraw Hill,2020,AI,16,1,3
+605,Book on IoT #605,Robert Martin,Pearson,2017,Machine Learning,17,2,5
+606,Book on Programming #606,Allen Downey,Pearson,2001,Databases,19,8,1
+607,Book on Machine Learning #607,James Kurose,Cambridge University Press,2000,Programming,11,1,3
+608,Book on Mathematics #608,Allen Downey,MIT Press,2004,Networking,20,5,3
+609,Book on Networking #609,John Smith,Oxford,2001,Programming,1,10,4
+610,Book on Mathematics #610,James Kurose,Pearson,2014,Programming,13,10,5
+611,Book on Mathematics #611,Thomas Anderson,OUP Pakistan,2010,AI,4,7,1
+612,Book on Machine Learning #612,Andrew Ng,Oxford,2004,Databases,13,1,2
+613,Book on IoT #613,John Smith,Oxford,2017,Cybersecurity,8,3,5
+614,Book on Networking #614,Andrew Ng,Pearson,2002,Databases,1,4,5
+615,Book on Cybersecurity #615,Andrew Ng,Cambridge University Press,2024,Cybersecurity,6,6,4
+616,Book on Networking #616,Mark Lutz,Pearson,2013,IoT,6,6,2
+617,Book on IoT #617,Andrew Ng,MIT Press,2006,Programming,14,5,3
+618,Book on Programming #618,John Smith,McGraw Hill,2011,Networking,5,9,2
+619,Book on Mathematics #619,Allen Downey,McGraw Hill,2004,Networking,2,7,3
+620,Book on IoT #620,Robert Martin,Oxford,2010,Networking,8,1,5
+621,Book on Databases #621,Thomas Anderson,Cambridge University Press,2004,IoT,16,3,5
+622,Book on AI #622,Mark Lutz,McGraw Hill,2011,Networking,6,2,1
+623,Book on Programming #623,John Smith,Oxford,2008,AI,11,7,1
+624,Book on Cybersecurity #624,John Smith,Oxford,2023,Databases,8,10,4
+625,Book on Machine Learning #625,Mark Lutz,Springer,2024,Mathematics,16,4,3
+626,Book on AI #626,James Kurose,Pearson,2000,AI,8,2,1
+627,Book on IoT #627,Andrew Ng,Springer,2024,IoT,20,4,5
+628,Book on Cybersecurity #628,Robert Martin,OUP Pakistan,2022,Networking,5,8,5
+629,Book on IoT #629,Allen Downey,Cambridge University Press,2007,Networking,15,5,5
+630,Book on Databases #630,Robert Martin,Oxford,2015,IoT,13,6,3
+631,Book on Programming #631,Andrew Ng,Cambridge University Press,2020,Cybersecurity,11,4,2
+632,Book on Mathematics #632,John Smith,OUP Pakistan,2024,Databases,18,5,1
+633,Book on Networking #633,Allen Downey,Cambridge University Press,2009,Machine Learning,2,8,3
+634,Book on AI #634,Robert Martin,Cambridge University Press,2007,AI,11,6,3
+635,Book on Machine Learning #635,Mark Lutz,Springer,2015,Mathematics,6,2,2
+636,Book on Networking #636,James Kurose,OUP Pakistan,2004,Cybersecurity,10,6,3
+637,Book on Networking #637,Mark Lutz,Pearson,2006,Programming,12,7,5
+638,Book on IoT #638,Allen Downey,Springer,2004,AI,6,6,3
+639,Book on Databases #639,Andrew Ng,Cambridge University Press,2018,AI,16,4,3
+640,Book on Networking #640,Robert Martin,McGraw Hill,2016,Machine Learning,17,3,1
+641,Book on Networking #641,Mark Lutz,Pearson,2024,Programming,18,5,1
+642,Book on Cybersecurity #642,John Smith,Cambridge University Press,2000,Databases,11,9,2
+643,Book on Machine Learning #643,James Kurose,Pearson,2019,Networking,8,10,2
+644,Book on Databases #644,Allen Downey,MIT Press,2022,Databases,7,1,1
+645,Book on Networking #645,Andrew Ng,MIT Press,2000,Databases,13,10,2
+646,Book on Machine Learning #646,Thomas Anderson,Cambridge University Press,2008,AI,4,5,4
+647,Book on Machine Learning #647,John Smith,OUP Pakistan,2017,Mathematics,1,8,2
+648,Book on Databases #648,James Kurose,McGraw Hill,2006,Programming,12,10,1
+649,Book on Networking #649,James Kurose,Oxford,2021,Cybersecurity,15,4,3
+650,Book on AI #650,James Kurose,Springer,2015,IoT,14,2,5
+651,Book on Cybersecurity #651,John Smith,Cambridge University Press,2024,Networking,7,5,5
+652,Book on Networking #652,Allen Downey,Springer,2000,Cybersecurity,7,10,2
+653,Book on Mathematics #653,Andrew Ng,OUP Pakistan,2008,Cybersecurity,11,5,2
+654,Book on Cybersecurity #654,Thomas Anderson,Oxford,2010,Machine Learning,6,4,1
+655,Book on Databases #655,James Kurose,OUP Pakistan,2001,Programming,8,10,3
+656,Book on Programming #656,Mark Lutz,OUP Pakistan,2002,Databases,3,7,2
+657,Book on Mathematics #657,Allen Downey,McGraw Hill,2012,Networking,7,1,1
+658,Book on IoT #658,Andrew Ng,Cambridge University Press,2000,Databases,17,10,3
+659,Book on Mathematics #659,Andrew Ng,Springer,2015,AI,19,4,4
+660,Book on Databases #660,Allen Downey,Pearson,2001,Machine Learning,5,5,4
+661,Book on IoT #661,Thomas Anderson,Pearson,2001,IoT,7,5,3
+662,Book on Networking #662,Thomas Anderson,Oxford,2012,IoT,11,8,4
+663,Book on Networking #663,Thomas Anderson,Oxford,2022,Programming,17,8,2
+664,Book on Machine Learning #664,John Smith,Springer,2023,AI,12,7,1
+665,Book on Networking #665,Allen Downey,Pearson,2022,Databases,6,2,5
+666,Book on AI #666,James Kurose,Pearson,2017,Cybersecurity,14,3,4
+667,Book on Mathematics #667,Allen Downey,Oxford,2010,Mathematics,2,9,4
+668,Book on Databases #668,Robert Martin,Springer,2019,Cybersecurity,2,7,4
+669,Book on Programming #669,Allen Downey,Oxford,2003,Mathematics,6,9,2
+670,Book on Machine Learning #670,Allen Downey,Pearson,2013,IoT,12,5,2
+671,Book on AI #671,John Smith,MIT Press,2006,Mathematics,1,6,1
+672,Book on Mathematics #672,Robert Martin,Pearson,2012,Databases,12,4,3
+673,Book on Cybersecurity #673,Allen Downey,Pearson,2009,IoT,20,10,2
+674,Book on Cybersecurity #674,John Smith,Springer,2005,IoT,19,7,2
+675,Book on Databases #675,James Kurose,Springer,2013,Mathematics,6,7,4
+676,Book on IoT #676,Robert Martin,OUP Pakistan,2016,Programming,5,5,3
+677,Book on Programming #677,Thomas Anderson,OUP Pakistan,2019,IoT,8,5,2
+678,Book on AI #678,Andrew Ng,MIT Press,2006,Programming,15,5,1
+679,Book on IoT #679,Robert Martin,MIT Press,2001,Programming,6,4,3
+680,Book on Networking #680,James Kurose,Pearson,2021,Machine Learning,5,8,2
+681,Book on Machine Learning #681,John Smith,Pearson,2010,Machine Learning,7,5,3
+682,Book on Databases #682,John Smith,OUP Pakistan,2005,Networking,2,7,5
+683,Book on Programming #683,Andrew Ng,Springer,2022,Networking,4,7,4
+684,Book on IoT #684,Robert Martin,Oxford,2005,Databases,1,8,1
+685,Book on Cybersecurity #685,Allen Downey,MIT Press,2019,Programming,14,4,3
+686,Book on Databases #686,John Smith,Oxford,2014,IoT,3,9,5
+687,Book on Machine Learning #687,John Smith,McGraw Hill,2016,Networking,2,2,3
+688,Book on Cybersecurity #688,Robert Martin,MIT Press,2004,Programming,4,10,3
+689,Book on AI #689,Thomas Anderson,Cambridge University Press,2018,Machine Learning,17,3,2
+690,Book on Machine Learning #690,Thomas Anderson,Oxford,2020,Cybersecurity,7,7,4
+691,Book on IoT #691,Allen Downey,OUP Pakistan,2020,Mathematics,5,10,4
+692,Book on Databases #692,Andrew Ng,OUP Pakistan,2008,IoT,11,7,2
+693,Book on Databases #693,Andrew Ng,MIT Press,2002,Mathematics,11,7,4
+694,Book on Programming #694,Mark Lutz,Cambridge University Press,2017,Cybersecurity,14,6,1
+695,Book on IoT #695,Robert Martin,Pearson,2010,IoT,8,7,2
+696,Book on Machine Learning #696,James Kurose,MIT Press,2016,Databases,17,2,5
+697,Book on Networking #697,Andrew Ng,MIT Press,2016,Programming,5,7,2
+698,Book on Programming #698,Robert Martin,Springer,2009,Mathematics,15,4,5
+699,Book on Networking #699,Thomas Anderson,Pearson,2012,Databases,8,9,2
+700,Book on IoT #700,Andrew Ng,Springer,2012,Databases,17,7,1
+701,Book on Networking #701,James Kurose,Springer,2020,Databases,2,9,4
+702,Book on Databases #702,Mark Lutz,Cambridge University Press,2007,Databases,8,9,5
+703,Book on AI #703,Andrew Ng,Springer,2008,Programming,13,1,1
+704,Book on Machine Learning #704,John Smith,OUP Pakistan,2023,Networking,9,2,4
+705,Book on Mathematics #705,Thomas Anderson,Cambridge University Press,2010,Machine Learning,13,3,5
+706,Book on IoT #706,John Smith,Cambridge University Press,2006,Machine Learning,4,10,1
+707,Book on Machine Learning #707,Allen Downey,Cambridge University Press,2010,Mathematics,13,7,1
+708,Book on AI #708,Andrew Ng,Cambridge University Press,2003,Programming,2,3,5
+709,Book on Databases #709,Allen Downey,Pearson,2017,IoT,11,2,2
+710,Book on Mathematics #710,Allen Downey,MIT Press,2005,AI,15,9,4
+711,Book on AI #711,Thomas Anderson,McGraw Hill,2003,Mathematics,16,5,5
+712,Book on IoT #712,Thomas Anderson,Springer,2018,IoT,17,2,3
+713,Book on IoT #713,James Kurose,Springer,2022,Machine Learning,19,10,4
+714,Book on Databases #714,Mark Lutz,MIT Press,2017,IoT,1,1,2
+715,Book on Databases #715,Mark Lutz,Oxford,2017,Machine Learning,13,5,1
+716,Book on Networking #716,Allen Downey,Springer,2001,Databases,17,9,3
+717,Book on Networking #717,James Kurose,McGraw Hill,2002,Cybersecurity,9,7,1
+718,Book on Machine Learning #718,Mark Lutz,Cambridge University Press,2005,Cybersecurity,18,6,1
+719,Book on AI #719,Allen Downey,MIT Press,2018,Cybersecurity,7,2,1
+720,Book on Networking #720,James Kurose,Springer,2015,IoT,2,1,2
+721,Book on Databases #721,Mark Lutz,Cambridge University Press,2003,Networking,19,7,2
+722,Book on Networking #722,Mark Lutz,Oxford,2002,IoT,10,7,3
+723,Book on Machine Learning #723,Robert Martin,Oxford,2023,Cybersecurity,10,10,1
+724,Book on Machine Learning #724,Thomas Anderson,OUP Pakistan,2010,Mathematics,9,10,2
+725,Book on Databases #725,James Kurose,Oxford,2022,AI,11,4,4
+726,Book on IoT #726,James Kurose,OUP Pakistan,2009,Databases,16,3,2
+727,Book on IoT #727,Robert Martin,OUP Pakistan,2005,AI,17,7,4
+728,Book on Networking #728,Mark Lutz,MIT Press,2013,Programming,8,7,1
+729,Book on Networking #729,Mark Lutz,Oxford,2000,IoT,17,8,2
+730,Book on Programming #730,John Smith,Cambridge University Press,2019,AI,7,1,2
+731,Book on AI #731,Robert Martin,Pearson,2018,Databases,9,9,4
+732,Book on Cybersecurity #732,James Kurose,McGraw Hill,2024,Programming,17,5,2
+733,Book on AI #733,Robert Martin,McGraw Hill,2005,Programming,6,10,3
+734,Book on Databases #734,Andrew Ng,Cambridge University Press,2021,AI,8,5,2
+735,Book on Mathematics #735,John Smith,OUP Pakistan,2011,AI,15,10,3
+736,Book on Cybersecurity #736,John Smith,Pearson,2016,Databases,12,7,1
+737,Book on Networking #737,James Kurose,Pearson,2002,Networking,16,10,1
+738,Book on Machine Learning #738,Mark Lutz,Pearson,2022,Programming,3,2,4
+739,Book on Databases #739,Andrew Ng,Cambridge University Press,2019,Programming,18,6,4
+740,Book on Cybersecurity #740,Mark Lutz,McGraw Hill,2009,Programming,2,10,3
+741,Book on Cybersecurity #741,John Smith,Pearson,2020,Programming,4,5,4
+742,Book on AI #742,Thomas Anderson,Oxford,2010,Machine Learning,3,10,1
+743,Book on IoT #743,John Smith,Pearson,2014,Mathematics,5,6,2
+744,Book on AI #744,Thomas Anderson,Oxford,2004,Cybersecurity,17,7,4
+745,Book on IoT #745,John Smith,McGraw Hill,2014,Programming,9,7,5
+746,Book on Mathematics #746,Andrew Ng,Oxford,2015,Programming,1,5,3
+747,Book on Databases #747,Andrew Ng,Cambridge University Press,2024,Databases,15,5,4
+748,Book on Databases #748,James Kurose,MIT Press,2019,IoT,5,1,4
+749,Book on AI #749,Thomas Anderson,McGraw Hill,2017,AI,20,9,1
+750,Book on AI #750,Andrew Ng,Pearson,2010,Mathematics,3,10,2
+751,Book on AI #751,Andrew Ng,OUP Pakistan,2016,Networking,12,8,1
+752,Book on IoT #752,Thomas Anderson,MIT Press,2023,Programming,6,2,3
+753,Book on Machine Learning #753,Thomas Anderson,Springer,2016,Networking,5,7,5
+754,Book on Databases #754,Allen Downey,OUP Pakistan,2013,Networking,6,9,4
+755,Book on Cybersecurity #755,James Kurose,McGraw Hill,2004,IoT,18,9,3
+756,Book on Mathematics #756,Thomas Anderson,MIT Press,2017,Cybersecurity,14,7,1
+757,Book on AI #757,Robert Martin,Pearson,2003,Databases,18,2,4
+758,Book on Databases #758,Mark Lutz,Pearson,2016,Mathematics,16,2,4
+759,Book on Databases #759,Thomas Anderson,Oxford,2010,AI,5,5,3
+760,Book on Mathematics #760,James Kurose,McGraw Hill,2012,Networking,19,1,4
+761,Book on Programming #761,Robert Martin,MIT Press,2007,Networking,16,6,1
+762,Book on Cybersecurity #762,James Kurose,MIT Press,2009,Databases,16,8,1
+763,Book on Programming #763,James Kurose,Pearson,2006,Databases,2,5,4
+764,Book on Programming #764,Thomas Anderson,MIT Press,2010,Machine Learning,1,7,3
+765,Book on AI #765,Mark Lutz,OUP Pakistan,2003,Mathematics,16,2,3
+766,Book on Programming #766,Robert Martin,Pearson,2005,IoT,20,8,1
+767,Book on Databases #767,Allen Downey,OUP Pakistan,2014,IoT,1,9,4
+768,Book on Mathematics #768,Allen Downey,Springer,2014,IoT,13,10,3
+769,Book on IoT #769,James Kurose,MIT Press,2016,Cybersecurity,12,7,2
+770,Book on Networking #770,Robert Martin,MIT Press,2003,Networking,1,6,4
+771,Book on IoT #771,Thomas Anderson,OUP Pakistan,2021,Machine Learning,13,8,5
+772,Book on AI #772,Thomas Anderson,Oxford,2018,Mathematics,10,1,4
+773,Book on Mathematics #773,Thomas Anderson,MIT Press,2005,AI,13,8,3
+774,Book on Mathematics #774,Thomas Anderson,Springer,2020,Databases,3,8,5
+775,Book on Databases #775,Mark Lutz,Cambridge University Press,2005,Databases,7,5,5
+776,Book on IoT #776,Allen Downey,MIT Press,2016,Networking,8,1,5
+777,Book on Machine Learning #777,Andrew Ng,Oxford,2001,Cybersecurity,11,6,1
+778,Book on Mathematics #778,Thomas Anderson,MIT Press,2021,Programming,2,8,1
+779,Book on Cybersecurity #779,Robert Martin,McGraw Hill,2019,AI,2,6,4
+780,Book on Networking #780,Andrew Ng,Springer,2021,Cybersecurity,12,6,1
+781,Book on Mathematics #781,John Smith,Springer,2006,Databases,10,9,1
+782,Book on Programming #782,James Kurose,Oxford,2021,Mathematics,16,9,1
+783,Book on IoT #783,James Kurose,Pearson,2008,IoT,13,6,4
+784,Book on IoT #784,James Kurose,OUP Pakistan,2016,Cybersecurity,19,1,4
+785,Book on Cybersecurity #785,Andrew Ng,MIT Press,2013,Databases,17,10,2
+786,Book on Machine Learning #786,Robert Martin,MIT Press,2017,Machine Learning,15,4,4
+787,Book on Programming #787,Robert Martin,MIT Press,2023,AI,4,1,1
+788,Book on Networking #788,Robert Martin,OUP Pakistan,2015,IoT,4,3,4
+789,Book on AI #789,Andrew Ng,OUP Pakistan,2000,Databases,2,3,2
+790,Book on AI #790,Robert Martin,Pearson,2015,Machine Learning,9,5,1
+791,Book on Networking #791,Robert Martin,Springer,2015,Machine Learning,19,5,4
+792,Book on Machine Learning #792,Mark Lutz,Cambridge University Press,2005,Machine Learning,10,2,5
+793,Book on Cybersecurity #793,Allen Downey,Pearson,2017,Cybersecurity,5,6,5
+794,Book on IoT #794,James Kurose,Oxford,2012,Cybersecurity,12,5,1
+795,Book on Networking #795,Robert Martin,OUP Pakistan,2017,Mathematics,19,3,3
+796,Book on Mathematics #796,Robert Martin,Cambridge University Press,2005,Databases,6,1,5
+797,Book on Databases #797,Thomas Anderson,Springer,2022,Cybersecurity,10,3,3
+798,Book on Machine Learning #798,John Smith,Cambridge University Press,2019,Databases,10,6,4
+799,Book on Networking #799,Allen Downey,OUP Pakistan,2024,Networking,9,5,1
+800,Book on Machine Learning #800,Robert Martin,Pearson,2006,Networking,18,9,5
+801,Book on Databases #801,Robert Martin,MIT Press,2006,Mathematics,6,5,4
+802,Book on AI #802,Andrew Ng,Pearson,2022,Databases,2,1,5
+803,Book on Machine Learning #803,James Kurose,OUP Pakistan,2017,AI,17,2,2
+804,Book on Machine Learning #804,Allen Downey,Cambridge University Press,2007,Mathematics,19,1,4
+805,Book on Mathematics #805,Andrew Ng,Springer,2010,Mathematics,13,3,4
+806,Book on Databases #806,Allen Downey,Cambridge University Press,2007,Programming,10,1,5
+807,Book on Machine Learning #807,John Smith,MIT Press,2018,Databases,10,4,3
+808,Book on Networking #808,Thomas Anderson,Cambridge University Press,2023,AI,13,2,2
+809,Book on Databases #809,Mark Lutz,Springer,2002,AI,15,6,3
+810,Book on AI #810,Allen Downey,Oxford,2010,Mathematics,4,5,1
+811,Book on Programming #811,Robert Martin,OUP Pakistan,2010,Mathematics,14,4,2
+812,Book on Machine Learning #812,Thomas Anderson,Oxford,2004,Mathematics,5,3,1
+813,Book on Programming #813,Mark Lutz,Oxford,2007,IoT,13,9,4
+814,Book on Databases #814,James Kurose,OUP Pakistan,2006,Mathematics,8,2,4
+815,Book on AI #815,Andrew Ng,Springer,2020,IoT,10,10,3
+816,Book on Databases #816,Robert Martin,MIT Press,2016,Databases,11,3,2
+817,Book on Databases #817,Thomas Anderson,Springer,2004,Machine Learning,11,10,2
+818,Book on Mathematics #818,Allen Downey,Oxford,2004,AI,10,10,4
+819,Book on Programming #819,Allen Downey,Pearson,2022,Cybersecurity,13,6,3
+820,Book on Cybersecurity #820,John Smith,OUP Pakistan,2023,Programming,11,10,1
+821,Book on Programming #821,Andrew Ng,Oxford,2006,Programming,13,3,3
+822,Book on Databases #822,Thomas Anderson,Oxford,2020,Networking,8,8,2
+823,Book on IoT #823,James Kurose,Pearson,2001,AI,10,2,4
+824,Book on AI #824,Allen Downey,Pearson,2010,Databases,6,10,5
+825,Book on AI #825,John Smith,OUP Pakistan,2013,Networking,11,8,1
+826,Book on Mathematics #826,Thomas Anderson,Pearson,2010,Databases,14,4,3
+827,Book on Databases #827,John Smith,Springer,2024,Networking,9,8,2
+828,Book on Databases #828,Robert Martin,McGraw Hill,2010,IoT,13,4,2
+829,Book on Cybersecurity #829,Andrew Ng,Oxford,2024,AI,7,4,3
+830,Book on Programming #830,John Smith,OUP Pakistan,2002,IoT,18,4,4
+831,Book on AI #831,Allen Downey,Springer,2020,Networking,19,10,2
+832,Book on Programming #832,Thomas Anderson,OUP Pakistan,2019,Databases,12,2,1
+833,Book on Networking #833,Robert Martin,Springer,2003,Machine Learning,1,5,1
+834,Book on Programming #834,Allen Downey,Oxford,2019,IoT,20,8,4
+835,Book on Databases #835,Andrew Ng,Cambridge University Press,2003,AI,2,3,4
+836,Book on Mathematics #836,James Kurose,Springer,2010,Machine Learning,2,3,2
+837,Book on Cybersecurity #837,Mark Lutz,Springer,2018,AI,3,5,1
+838,Book on AI #838,John Smith,McGraw Hill,2016,Databases,3,7,5
+839,Book on Machine Learning #839,James Kurose,MIT Press,2015,AI,3,7,3
+840,Book on Machine Learning #840,Robert Martin,Pearson,2004,Programming,9,6,2
+841,Book on Networking #841,Robert Martin,Pearson,2011,Programming,20,3,1
+842,Book on Programming #842,Robert Martin,OUP Pakistan,2016,IoT,5,9,3
+843,Book on Databases #843,Allen Downey,Pearson,2008,AI,7,8,1
+844,Book on Programming #844,Mark Lutz,Springer,2024,Databases,2,9,3
+845,Book on IoT #845,Mark Lutz,OUP Pakistan,2009,Machine Learning,7,10,5
+846,Book on Networking #846,Thomas Anderson,OUP Pakistan,2002,Programming,9,8,2
+847,Book on Databases #847,Allen Downey,OUP Pakistan,2014,Networking,8,8,2
+848,Book on Cybersecurity #848,Andrew Ng,Springer,2010,Programming,20,7,2
+849,Book on Programming #849,Thomas Anderson,Pearson,2009,Programming,7,3,4
+850,Book on Databases #850,James Kurose,MIT Press,2012,Machine Learning,18,10,1
+851,Book on IoT #851,James Kurose,Oxford,2009,IoT,3,8,1
+852,Book on Mathematics #852,Mark Lutz,Cambridge University Press,2023,IoT,11,3,2
+853,Book on Machine Learning #853,Robert Martin,Springer,2022,Programming,4,10,3
+854,Book on Networking #854,Robert Martin,Pearson,2019,Mathematics,4,6,2
+855,Book on Mathematics #855,Thomas Anderson,Springer,2004,Databases,3,9,2
+856,Book on Networking #856,James Kurose,Pearson,2013,IoT,16,8,2
+857,Book on Mathematics #857,Mark Lutz,Springer,2006,Mathematics,5,3,4
+858,Book on Programming #858,Thomas Anderson,MIT Press,2014,Databases,19,5,1
+859,Book on Databases #859,James Kurose,OUP Pakistan,2014,IoT,10,1,5
+860,Book on Networking #860,Mark Lutz,OUP Pakistan,2000,IoT,19,3,4
+861,Book on Machine Learning #861,James Kurose,MIT Press,2011,Machine Learning,1,7,2
+862,Book on Databases #862,Mark Lutz,OUP Pakistan,2016,Machine Learning,7,2,3
+863,Book on Mathematics #863,John Smith,MIT Press,2001,Mathematics,1,2,3
+864,Book on Mathematics #864,Thomas Anderson,Springer,2013,Programming,4,6,3
+865,Book on Databases #865,Thomas Anderson,Oxford,2020,Networking,7,4,5
+866,Book on AI #866,Mark Lutz,MIT Press,2007,Networking,1,6,5
+867,Book on Mathematics #867,Robert Martin,Pearson,2015,Databases,12,5,4
+868,Book on Programming #868,Robert Martin,MIT Press,2013,Programming,20,9,2
+869,Book on Programming #869,Mark Lutz,MIT Press,2014,IoT,11,5,5
+870,Book on Cybersecurity #870,James Kurose,Pearson,2017,Databases,10,1,5
+871,Book on Machine Learning #871,Mark Lutz,Cambridge University Press,2014,Programming,16,3,5
+872,Book on Mathematics #872,Andrew Ng,McGraw Hill,2022,AI,3,3,2
+873,Book on IoT #873,Robert Martin,OUP Pakistan,2002,Machine Learning,5,6,1
+874,Book on Cybersecurity #874,James Kurose,McGraw Hill,2014,AI,9,5,1
+875,Book on Networking #875,Andrew Ng,Pearson,2009,IoT,20,7,3
+876,Book on Machine Learning #876,Robert Martin,MIT Press,2015,Machine Learning,19,4,2
+877,Book on Programming #877,James Kurose,Oxford,2014,Programming,14,9,5
+878,Book on Databases #878,Robert Martin,McGraw Hill,2001,IoT,3,4,5
+879,Book on Programming #879,Thomas Anderson,McGraw Hill,2007,AI,20,1,5
+880,Book on IoT #880,James Kurose,Cambridge University Press,2018,Cybersecurity,4,4,5
+881,Book on Programming #881,James Kurose,OUP Pakistan,2005,Databases,13,8,1
+882,Book on Databases #882,Allen Downey,OUP Pakistan,2008,Mathematics,3,4,3
+883,Book on Cybersecurity #883,Thomas Anderson,MIT Press,2013,Cybersecurity,4,1,1
+884,Book on AI #884,John Smith,Cambridge University Press,2010,Programming,13,3,2
+885,Book on Mathematics #885,Robert Martin,OUP Pakistan,2023,Databases,2,7,4
+886,Book on Mathematics #886,Mark Lutz,Cambridge University Press,2021,Programming,18,3,5
+887,Book on Machine Learning #887,Allen Downey,Springer,2008,Databases,14,6,3
+888,Book on Databases #888,John Smith,Pearson,2020,Mathematics,15,9,5
+889,Book on Databases #889,Thomas Anderson,McGraw Hill,2019,Machine Learning,18,10,2
+890,Book on Databases #890,Allen Downey,Pearson,2014,Mathematics,7,9,3
+891,Book on Machine Learning #891,Mark Lutz,Oxford,2009,Programming,18,2,5
+892,Book on Programming #892,Thomas Anderson,MIT Press,2021,IoT,4,3,1
+893,Book on Databases #893,Thomas Anderson,Cambridge University Press,2006,Networking,3,6,4
+894,Book on IoT #894,Allen Downey,Oxford,2019,Programming,18,6,5
+895,Book on Networking #895,Thomas Anderson,McGraw Hill,2007,Networking,15,10,1
+896,Book on Machine Learning #896,James Kurose,McGraw Hill,2012,AI,15,6,5
+897,Book on Databases #897,Andrew Ng,MIT Press,2024,Databases,3,2,3
+898,Book on Machine Learning #898,Thomas Anderson,OUP Pakistan,2016,Mathematics,10,7,4
+899,Book on Cybersecurity #899,Andrew Ng,Springer,2001,Cybersecurity,12,8,2
+900,Book on Databases #900,Mark Lutz,McGraw Hill,2007,Networking,17,4,1
+901,Book on Databases #901,James Kurose,OUP Pakistan,2021,Machine Learning,9,2,3
+902,Book on AI #902,Allen Downey,Cambridge University Press,2004,Machine Learning,5,1,5
+903,Book on Mathematics #903,Andrew Ng,MIT Press,2004,Programming,4,4,3
+904,Book on Programming #904,Andrew Ng,Oxford,2021,Mathematics,18,4,2
+905,Book on AI #905,James Kurose,Springer,2001,AI,10,8,5
+906,Book on Cybersecurity #906,John Smith,Pearson,2024,Programming,5,4,4
+907,Book on Machine Learning #907,Robert Martin,OUP Pakistan,2004,Networking,20,5,1
+908,Book on Cybersecurity #908,Allen Downey,McGraw Hill,2005,Networking,7,3,5
+909,Book on IoT #909,John Smith,Oxford,2018,Mathematics,1,5,5
+910,Book on Networking #910,Andrew Ng,McGraw Hill,2008,IoT,15,5,5
+911,Book on IoT #911,Allen Downey,OUP Pakistan,2017,Mathematics,6,5,2
+912,Book on Programming #912,Allen Downey,McGraw Hill,2011,Networking,7,5,3
+913,Book on Networking #913,James Kurose,Oxford,2023,Cybersecurity,9,10,1
+914,Book on Cybersecurity #914,Andrew Ng,McGraw Hill,2017,IoT,4,4,2
+915,Book on Machine Learning #915,Thomas Anderson,Oxford,2008,Programming,13,8,4
+916,Book on Mathematics #916,Mark Lutz,Pearson,2015,Databases,1,8,4
+917,Book on Mathematics #917,John Smith,McGraw Hill,2005,AI,14,7,2
+918,Book on AI #918,Mark Lutz,Oxford,2003,Machine Learning,15,10,5
+919,Book on Mathematics #919,Robert Martin,McGraw Hill,2022,Mathematics,10,10,1
+920,Book on Cybersecurity #920,James Kurose,Oxford,2009,Machine Learning,2,1,2
+921,Book on Networking #921,Robert Martin,McGraw Hill,2012,Cybersecurity,12,8,5
+922,Book on Programming #922,Andrew Ng,OUP Pakistan,2012,Mathematics,12,1,1
+923,Book on Databases #923,Thomas Anderson,Cambridge University Press,2020,Machine Learning,6,10,4
+924,Book on Cybersecurity #924,Allen Downey,OUP Pakistan,2003,Mathematics,6,4,1
+925,Book on Databases #925,Thomas Anderson,MIT Press,2022,Machine Learning,12,5,4
+926,Book on Machine Learning #926,Allen Downey,OUP Pakistan,2008,AI,18,1,2
+927,Book on Databases #927,Thomas Anderson,Springer,2022,Cybersecurity,14,6,1
+928,Book on Networking #928,John Smith,MIT Press,2007,Databases,5,4,4
+929,Book on Databases #929,Allen Downey,Pearson,2006,Networking,2,7,5
+930,Book on Mathematics #930,James Kurose,MIT Press,2020,Networking,10,2,5
+931,Book on Cybersecurity #931,John Smith,McGraw Hill,2024,Databases,2,6,1
+932,Book on IoT #932,Andrew Ng,MIT Press,2003,Machine Learning,19,5,2
+933,Book on Networking #933,Mark Lutz,MIT Press,2000,Mathematics,15,1,5
+934,Book on AI #934,John Smith,Oxford,2012,IoT,9,4,5
+935,Book on IoT #935,Robert Martin,Cambridge University Press,2000,Networking,5,4,5
+936,Book on Programming #936,John Smith,MIT Press,2019,Mathematics,6,2,2
+937,Book on Cybersecurity #937,Allen Downey,McGraw Hill,2024,AI,14,2,5
+938,Book on Networking #938,Mark Lutz,Springer,2006,Networking,13,7,2
+939,Book on Networking #939,John Smith,OUP Pakistan,2006,Cybersecurity,6,10,3
+940,Book on Networking #940,Allen Downey,Springer,2009,Mathematics,7,8,5
+941,Book on Networking #941,Andrew Ng,McGraw Hill,2014,AI,3,5,5
+942,Book on IoT #942,James Kurose,Pearson,2022,Cybersecurity,2,10,3
+943,Book on Networking #943,James Kurose,McGraw Hill,2021,Networking,5,4,5
+944,Book on Cybersecurity #944,John Smith,MIT Press,2007,Cybersecurity,5,2,2
+945,Book on Mathematics #945,John Smith,McGraw Hill,2023,IoT,15,10,3
+946,Book on AI #946,Robert Martin,Springer,2015,Cybersecurity,14,7,2
+947,Book on Machine Learning #947,Andrew Ng,McGraw Hill,2018,AI,16,6,2
+948,Book on Programming #948,Robert Martin,Pearson,2009,Programming,19,1,4
+949,Book on Networking #949,Robert Martin,OUP Pakistan,2004,Programming,16,2,3
+950,Book on Networking #950,John Smith,Cambridge University Press,2004,AI,17,6,5
+951,Book on AI #951,Robert Martin,MIT Press,2011,IoT,11,1,4
+952,Book on Mathematics #952,James Kurose,McGraw Hill,2016,Databases,20,4,4
+953,Book on Machine Learning #953,Allen Downey,McGraw Hill,2005,Databases,7,3,1
+954,Book on Machine Learning #954,James Kurose,MIT Press,2015,Programming,14,6,4
+955,Book on Mathematics #955,James Kurose,MIT Press,2011,Databases,8,1,3
+956,Book on Machine Learning #956,James Kurose,Springer,2003,Machine Learning,13,10,4
+957,Book on AI #957,John Smith,OUP Pakistan,2005,Databases,7,6,5
+958,Book on Networking #958,Andrew Ng,Oxford,2019,IoT,18,1,4
+959,Book on Cybersecurity #959,Thomas Anderson,Oxford,2016,Databases,12,5,5
+960,Book on Databases #960,James Kurose,Springer,2009,Programming,8,8,2
+961,Book on Mathematics #961,Mark Lutz,Pearson,2011,Networking,19,5,3
+962,Book on Networking #962,Robert Martin,Cambridge University Press,2005,Mathematics,6,3,4
+963,Book on IoT #963,Mark Lutz,Pearson,2013,AI,3,4,1
+964,Book on Machine Learning #964,James Kurose,Springer,2006,Networking,5,8,5
+965,Book on Databases #965,Thomas Anderson,OUP Pakistan,2019,Networking,10,4,2
+966,Book on Mathematics #966,John Smith,MIT Press,2016,Mathematics,7,9,1
+967,Book on Cybersecurity #967,Allen Downey,Oxford,2013,Databases,5,5,3
+968,Book on Cybersecurity #968,John Smith,McGraw Hill,2016,Programming,5,2,5
+969,Book on Networking #969,James Kurose,MIT Press,2000,Machine Learning,2,6,1
+970,Book on Cybersecurity #970,James Kurose,McGraw Hill,2007,Databases,2,10,3
+971,Book on Networking #971,Robert Martin,Cambridge University Press,2000,AI,20,7,1
+972,Book on Databases #972,John Smith,MIT Press,2009,Networking,1,1,2
+973,Book on IoT #973,Andrew Ng,Cambridge University Press,2019,AI,8,10,1
+974,Book on Cybersecurity #974,James Kurose,Springer,2014,AI,6,3,3
+975,Book on Databases #975,Robert Martin,OUP Pakistan,2018,Mathematics,11,4,4
+976,Book on Programming #976,John Smith,OUP Pakistan,2006,Cybersecurity,9,2,5
+977,Book on Networking #977,Andrew Ng,Springer,2022,Databases,7,3,1
+978,Book on AI #978,Robert Martin,OUP Pakistan,2019,Databases,9,8,3
+979,Book on Networking #979,Thomas Anderson,MIT Press,2024,AI,11,1,1
+980,Book on Machine Learning #980,Mark Lutz,Cambridge University Press,2007,IoT,9,1,4
+981,Book on Mathematics #981,Thomas Anderson,Springer,2008,Databases,5,8,2
+982,Book on Programming #982,Mark Lutz,MIT Press,2016,Databases,8,2,1
+983,Book on Databases #983,John Smith,Pearson,2006,Programming,1,8,3
+984,Book on Databases #984,Thomas Anderson,Springer,2006,Machine Learning,3,6,3
+985,Book on AI #985,Robert Martin,Springer,2003,Machine Learning,9,4,3
+986,Book on Cybersecurity #986,James Kurose,Oxford,2010,IoT,10,10,1
+987,Book on Programming #987,Mark Lutz,MIT Press,2018,Machine Learning,20,2,1
+988,Book on AI #988,Andrew Ng,Pearson,2014,Mathematics,11,3,2
+989,Book on Machine Learning #989,Andrew Ng,Pearson,2008,Networking,16,7,5
+990,Book on IoT #990,Allen Downey,MIT Press,2012,Mathematics,12,8,2
+991,Book on Networking #991,Mark Lutz,Oxford,2011,Databases,7,7,2
+992,Book on Mathematics #992,Mark Lutz,OUP Pakistan,2018,Machine Learning,11,3,5
+993,Book on Networking #993,John Smith,Oxford,2020,Databases,18,7,2
+994,Book on Databases #994,Thomas Anderson,McGraw Hill,2008,AI,19,2,2
+995,Book on Mathematics #995,Andrew Ng,McGraw Hill,2024,Databases,20,6,1
+996,Book on Databases #996,Mark Lutz,Cambridge University Press,2007,Machine Learning,14,9,1
+997,Book on AI #997,Andrew Ng,Springer,2009,Cybersecurity,13,6,3
+998,Book on Mathematics #998,Mark Lutz,Pearson,2003,AI,12,1,5
+999,Book on Mathematics #999,Andrew Ng,Oxford,2006,Databases,14,2,2
+1000,Book on Programming #1000,Thomas Anderson,Oxford,2022,Cybersecurity,1,5,4

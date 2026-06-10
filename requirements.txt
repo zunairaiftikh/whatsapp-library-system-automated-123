@@ -1,0 +1,9 @@
+Flask
+SQLAlchemy
+pymysql
+mysql-connector-python
+typing_extensions
+cryptography
+flask-cors
+requests
+
